@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29 21:16:16",
+  "date": "2026-11-30 09:49:22",
   "items": [
     {
       "english": {
@@ -432,6 +432,22 @@
       },
       "twName": "角色特效：罪．萬惡",
       "twDesc": "為你的角色添加罪．萬惡特效。"
+    },
+    {
+      "english": {
+        "name": "Siren Character Effect",
+        "description": "Adds the Siren Character Effect to your character."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvU2lyZW5DaGFyYWN0ZXJFZmZlY3QifV0/ec53ae5651/SirenCharacterEffect.png",
+      "link": "https://www.pathofexile.com/shop/item/SirenCharacterEffect",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 210,
+        "discount": 130
+      },
+      "twName": "角色特效：魑魅海妖",
+      "twDesc": "為你的角色添加魑魅海妖。"
     },
     {
       "english": {
@@ -4917,19 +4933,6 @@
       "price": {
         "discount": 140,
         "original": 190
-      }
-    },
-    {
-      "english": {
-        "name": "Siren Character Effect",
-        "description": "Adds the Siren Character Effect to your character."
-      },
-      "link": "https://www.pathofexile.com/shop/item/SirenCharacterEffect",
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvU2lyZW5DaGFyYWN0ZXJFZmZlY3QifV0/ec53ae5651/SirenCharacterEffect.png",
-      "source": "poe1",
-      "price": {
-        "discount": 130,
-        "original": 210
       }
     },
     {
