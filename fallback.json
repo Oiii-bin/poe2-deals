@@ -1,245 +1,1379 @@
 {
-  "date": "2026-12-03 08:58:38",
+  "date": "2026-12-04 08:17:16",
   "items": [
     {
       "english": {
-        "name": "Divergence Centipede Pet",
-        "description": "This centipede will accompany you on your travels."
+        "name": "Automaton Wings",
+        "description": "Adds the Automaton Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvUGV0cy9EaXZlcmdlbmNlQ2VudGlwZWRlUGV0In1d/72411d6018/DivergenceCentipedePet.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceCentipedePet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9BdXRvbWF0b25XaW5ncyJ9XQ/c04cdd75e7/AutomatonWings.png",
+      "link": "https://www.pathofexile.com/shop/item/AutomatonWings",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 30,
-        "discount": 20
+        "original": 320,
+        "discount": 200
       },
-      "twName": "寵物：分歧蜈蚣",
-      "twDesc": "這隻分歧蜈蚣會跟隨你踏遍鬼島。"
+      "twName": "背飾：機甲戰士機翼",
+      "twDesc": "在你的背後附加一個機甲戰士機翼。"
     },
     {
       "english": {
-        "name": "Heritage Scarab Pet",
-        "description": "This scuttling scarab will follow you on your travels."
+        "name": "Blood Guard Wings",
+        "description": "Adds the Blood Guard Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvUGV0cy9IZXJpdGFnZUJlZXRsZVBldCJ9XQ/29bfb4285d/HeritageBeetlePet.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageScarabPet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9CbG9vZEd1YXJkV2luZ3MifV0/45618f4019/BloodGuardWings.png",
+      "link": "https://www.pathofexile.com/shop/item/BloodGuardWings",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 30,
-        "discount": 20
+        "original": 320,
+        "discount": 200
       },
-      "twName": "寵物：傳承甲蟲",
-      "twDesc": "這隻傳承甲蟲會跟隨你踏遍鬼島。"
+      "twName": "背飾：浴血衛士羽翼",
+      "twDesc": "在你的背後附加一個浴血衛士羽翼。"
     },
     {
       "english": {
-        "name": "Divergence Curios",
-        "description": "Adds a Divergence Curios decoration to your personal Hideout."
+        "name": "Faith Guard Wings",
+        "description": "Adds the Faith Guard Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9EaXZlcmdlbmNlQ3VyaW9zIn1d/643ebaceed/DivergenceCurios.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceCurios",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9GYWl0aEd1YXJkV2luZ3MifV0/95490bc4f6/FaithGuardWings.png",
+      "link": "https://www.pathofexile.com/shop/item/FaithGuardWings",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 50,
-        "discount": 35
+        "original": 320,
+        "discount": 200
       },
-      "twName": "裝飾物：異種分歧珍品",
-      "twDesc": "為你的藏身處添加一個異種分歧珍品。"
+      "twName": "背飾：信仰衛士羽翼",
+      "twDesc": "在你的背後附加一個信仰衛士羽翼。"
     },
     {
       "english": {
-        "name": "Divergence Curios (Guild)",
-        "description": "Adds a Divergence Curios decoration to your Guild Hideout."
+        "name": "Harlequin Wings",
+        "description": "Adds the Harlequin Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9EaXZlcmdlbmNlQ3VyaW9zIn1d/643ebaceed/DivergenceCurios.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceCuriosGuild",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9IYXJsZXF1aW5XaW5ncyJ9XQ/5dae059420/HarlequinWings.png",
+      "link": "https://www.pathofexile.com/shop/item/HarlequinWings",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 50,
-        "discount": 35
+        "original": 320,
+        "discount": 200
       },
-      "twName": "裝飾物：異種分歧珍品 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
+      "twName": "背飾：狂歡小丑之翼",
+      "twDesc": "在你的背後附加狂歡小丑之翼。"
     },
     {
       "english": {
-        "name": "Heritage Curios",
-        "description": "Adds a Heritage Curios decoration to your personal Hideout."
+        "name": "Ivory Chaos Cloak",
+        "description": "Adds the Ivory Chaos Cloak to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9IZXJpdGFnZUN1cmlvcyJ9XQ/837f73819a/HeritageCurios.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageCurios",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Jdm9yeUNoYW9zQ2xvYWsifV0/3d23d5282d/IvoryChaosCloak.png",
+      "link": "https://www.pathofexile.com/shop/item/IvoryChaosCloak",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 50,
-        "discount": 35
+        "original": 320,
+        "discount": 200
       },
-      "twName": "裝飾物：世代傳承珍品",
-      "twDesc": "為你的藏身處添加一個世代傳承珍品。"
+      "twName": "背飾：混沌象牙披風",
+      "twDesc": "在你的背後附加一個混沌象牙披風。"
     },
     {
       "english": {
-        "name": "Heritage Curios (Guild)",
-        "description": "Adds a Heritage Curios decoration to your Guild Hideout."
+        "name": "Ringmaster Wings",
+        "description": "Adds the Ringmaster Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9IZXJpdGFnZUN1cmlvcyJ9XQ/837f73819a/HeritageCurios.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageCuriosGuild",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9SaW5nbWFzdGVyV2luZ3MifV0/e8d776ae2a/RingmasterWings.png",
+      "link": "https://www.pathofexile.com/shop/item/RingmasterWings",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 50,
-        "discount": 35
+        "original": 320,
+        "discount": 200
       },
-      "twName": "裝飾物：世代傳承珍品 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
+      "twName": "背飾：猛獸馴師之翼",
+      "twDesc": "在你的背後附加猛獸馴師之翼。"
     },
     {
       "english": {
-        "name": "Harmony Stash Bundle",
-        "description": "Contains the Harmony Stash and Harmony Guild Stash Decorations."
+        "name": "Wasteland Wings",
+        "description": "Adds the Wasteland Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9IYXJtb255U3Rhc2hCdW5kbGUifV0/727848d4b9/HarmonyStashBundle.png",
-      "link": "https://www.pathofexile.com/shop/item/HarmonyStashBundle",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9XYXN0ZWxhbmRXaW5ncyJ9XQ/2a05d5eed7/WastelandWings.png",
+      "link": "https://www.pathofexile.com/shop/item/WastelandWings",
       "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 200
+      },
+      "twName": "背飾：荒地勇者羽翼",
+      "twDesc": "在你的背後附加一個荒地勇者羽翼。"
+    },
+    {
+      "english": {
+        "name": "Wild Wings",
+        "description": "Adds the Wild Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9XaWxkV2luZ3MifV0/07a3741bb8/WildWings.png",
+      "link": "https://www.pathofexile.com/shop/item/WildWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 200
+      },
+      "twName": "背飾：荒野狂徒之翼",
+      "twDesc": "在你的背後附加一個荒野狂徒之翼。"
+    },
+    {
+      "english": {
+        "name": "Wrangler Wings",
+        "description": "Adds the Wrangler Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9XcmFuZ2xlcldpbmdzIn1d/03970d8be9/WranglerWings.png",
+      "link": "https://www.pathofexile.com/shop/item/WranglerWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 200
+      },
+      "twName": "背飾：邊境牧者之翼",
+      "twDesc": "在你的背後附加一個邊境牧者之翼。"
+    },
+    {
+      "english": {
+        "name": "Slither Wings",
+        "description": "Adds the Slither Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TbGl0aGVyV2luZ3MifV0/91411b352d/SlitherWings.png",
+      "link": "https://www.pathofexile.com/shop/item/SlitherWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 205
+      },
+      "twName": "背飾：滑翔翼",
+      "twDesc": "在你的背後附加滑翔翼。"
+    },
+    {
+      "english": {
+        "name": "Seraph Grace Wings",
+        "description": "Adds the Seraph Grace Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TZXJhcGhHcmFjZVdpbmdzIn1d/eba7aac58d/SeraphGraceWings.png",
+      "link": "https://www.pathofexile.com/shop/item/SeraphGraceWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 210
+      },
+      "twName": "背飾：典雅聖權羽翼",
+      "twDesc": "在你的背後附加一個典雅聖權羽翼。"
+    },
+    {
+      "english": {
+        "name": "Seraph Spirit Wings",
+        "description": "Adds the Seraph Spirit Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TZXJhcGhTcGlyaXRXaW5ncyJ9XQ/28c9a0c4b2/SeraphSpiritWings.png",
+      "link": "https://www.pathofexile.com/shop/item/SeraphSpiritWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 210
+      },
+      "twName": "背飾：幻靈神使之翼",
+      "twDesc": "在你的背後附加一個幻靈神使之翼。"
+    },
+    {
+      "english": {
+        "name": "Gloom Wings",
+        "description": "Adds the Gloom Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9HbG9vbVdpbmdzIn1d/456d4a0eb8/GloomWings.png",
+      "link": "https://www.pathofexile.com/shop/item/GloomWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 390,
+        "discount": 260
+      },
+      "twName": "背飾：滅世烏翼",
+      "twDesc": "在你的身體護具加上一對滅世烏翼。"
+    },
+    {
+      "english": {
+        "name": "Mana Tank Back Attachment",
+        "description": "Adds the Mana Tank Back Attachment to your body armour. Its effect scales with your percentage of current mana."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvTWFuYVRhbmsiLCJyZWFsbSI6InBvZTIifV0/fe5d9156dd/ManaTank.webp",
+      "link": "https://pathofexile2.com/shop/item/mana-tank-back-attachment",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
+        "original": 120,
+        "discount": 80
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：魔能靈罐",
+      "twDesc": "在你的背後附加魔能靈罐。效果受你當前魔力的百分比影響。"
+    },
+    {
+      "english": {
+        "name": "Gryffon Wings",
+        "description": "Adds the Gryffon Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9HcnlmZm9uV2luZ3MifV0/3789db557e/GryffonWings.png",
+      "link": "https://www.pathofexile.com/shop/item/GryffonWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 310,
+        "discount": 210
+      },
+      "twName": "背飾：傲氣獅鷲之翼",
+      "twDesc": "在你的背後附加傲氣獅鷲之翼。"
+    },
+    {
+      "english": {
+        "name": "Sphinx Wings",
+        "description": "Adds the Sphinx Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TcGhpbnhXaW5ncyJ9XQ/3d5059b0e5/SphinxWings.png",
+      "link": "https://www.pathofexile.com/shop/item/SphinxWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 310,
+        "discount": 210
+      },
+      "twName": "背飾：獅身人面之翼",
+      "twDesc": "在你的背後附加獅身人面之翼。"
+    },
+    {
+      "english": {
+        "name": "Seraph Battle Wings",
+        "description": "Adds the Seraph Battle Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TZXJhcGhCYXR0bGVXaW5ncyJ9XQ/38fb424471/SeraphBattleWings.png",
+      "link": "https://www.pathofexile.com/shop/item/SeraphBattleWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 335,
+        "discount": 230
+      },
+      "twName": "背飾：聖權戰翼",
+      "twDesc": "在你的背後附加一個聖權戰翼。"
+    },
+    {
+      "english": {
+        "name": "Black Wings",
+        "description": "Adds the Black Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9CbGFja1dpbmdzIn1d/3aa14e922f/BlackWings.png",
+      "link": "https://www.pathofexile.com/shop/item/BlackWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 220
+      },
+      "twName": "背飾：太極．陰邪之翼",
+      "twDesc": "在你的背後附加太極．陰邪之翼。"
+    },
+    {
+      "english": {
+        "name": "Corsair Back Attachment",
+        "description": "Adds the Corsair Back Attachment to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Db3JzYWlyQmFja0F0dGFjaG1lbnQifV0/b6cd9d406d/CorsairBackAttachment.png",
+      "link": "https://www.pathofexile.com/shop/item/CorsairBackAttachment",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 220
+      },
+      "twName": "背飾：怨靈海盜配件",
+      "twDesc": "在你的背後附加一個怨靈海盜配件。"
+    },
+    {
+      "english": {
+        "name": "Dragonfly Wings",
+        "description": "Adds the Dragonfly Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EcmFnb25mbHlXaW5ncyJ9XQ/c91c86ac5a/DragonflyWings.png",
+      "link": "https://www.pathofexile.com/shop/item/DragonflyWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 220
+      },
+      "twName": "背飾：青娘子翅膀",
+      "twDesc": "在你的背後附加一個青娘子翅膀。"
+    },
+    {
+      "english": {
+        "name": "Ice Wings",
+        "description": "Adds the Ice Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9JY2VXaW5ncyJ9XQ/584a64a390/IceWings.png",
+      "link": "https://www.pathofexile.com/shop/item/IceWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 220
+      },
+      "twName": "背飾：凜凍寒冰羽翼",
+      "twDesc": "在你的背後附加一個凜凍寒冰羽翼。"
+    },
+    {
+      "english": {
+        "name": "Lightning Wings",
+        "description": "Adds the Lightning Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9MaWdodG5pbmdCYWNrV2luZ3MifV0/b1dcc16201/LightningBackWings.png",
+      "link": "https://www.pathofexile.com/shop/item/LightningWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 220
+      },
+      "twName": "背飾：雷霆之翼",
+      "twDesc": "在你的背後附加一個雷霆之翼。"
+    },
+    {
+      "english": {
+        "name": "Mystic Wings",
+        "description": "Adds the Mystic Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9NeXN0aWNXaW5ncyJ9XQ/7c17f9c993/MysticWings.png",
+      "link": "https://www.pathofexile.com/shop/item/MysticWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 220
+      },
+      "twName": "背飾：秘境邪巫之翼",
+      "twDesc": "在你的背後附加一個秘境邪巫之翼。"
+    },
+    {
+      "english": {
+        "name": "Pure Light Wings",
+        "description": "Adds the Pure Light Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9QdXJlTGlnaHRXaW5ncyJ9XQ/b23df5ddc1/PureLightWings.png",
+      "link": "https://www.pathofexile.com/shop/item/PureLightWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 220
+      },
+      "twName": "背飾：淨光羽翼",
+      "twDesc": "在你的背後附加淨光羽翼。"
+    },
+    {
+      "english": {
+        "name": "Ultimate Chaos Wings",
+        "description": "Adds the Ultimate Chaos Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9VbHRpbWF0ZUNoYW9zV2luZ3MifV0/f33d4e1a49/UltimateChaosWings.png",
+      "link": "https://www.pathofexile.com/shop/item/UltimateChaosWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 220
+      },
+      "twName": "背飾：最終混沌羽翼",
+      "twDesc": "在你的背後附加最終混沌羽翼。"
+    },
+    {
+      "english": {
+        "name": "Void Wings",
+        "description": "Adds the Void Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Wb2lkV2luZ3MifV0/800167dec1/VoidWings.png",
+      "link": "https://www.pathofexile.com/shop/item/VoidWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 220
+      },
+      "twName": "背飾：虛空異觸",
+      "twDesc": "在你的背後附加一個虛空異觸。"
+    },
+    {
+      "english": {
+        "name": "White Wings",
+        "description": "Adds the White Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9XaGl0ZVdpbmdzIn1d/2073fc15b3/WhiteWings.png",
+      "link": "https://www.pathofexile.com/shop/item/WhiteWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 220
+      },
+      "twName": "背飾：太極．正陽之翼",
+      "twDesc": "在你的背後附加太極．正陽之翼。"
+    },
+    {
+      "english": {
+        "name": "Necrotic Mana Tank Back Attachment",
+        "description": "Adds the Necrotic Mana Tank Back Attachment to your body armour. Its effect scales with your percentage of current mana."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvTmVjcm90aWNNYW5hVGFuayIsInJlYWxtIjoicG9lMiJ9XQ/d566d4df68/NecroticManaTank.webp",
+      "link": "https://pathofexile2.com/shop/item/necrotic-mana-tank-back-attachment",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
+        "original": 145,
+        "discount": 100
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：魔能靈罐．死靈",
+      "twDesc": "在你的背後附加魔能靈罐．死靈。效果受你當前魔力的百分比影響。"
+    },
+    {
+      "english": {
+        "name": "Pure Mana Tank Back Attachment",
+        "description": "Adds the Pure Mana Tank Back Attachment to your body armour. Its effect scales with your percentage of current mana."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvUHVyZU1hbmFUYW5rIiwicmVhbG0iOiJwb2UyIn1d/c870e6da76/PureManaTank.webp",
+      "link": "https://pathofexile2.com/shop/item/pure-mana-tank-back-attachment",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
+        "original": 145,
+        "discount": 100
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：魔能靈罐．純淨",
+      "twDesc": "在你的背後附加魔能靈罐．純淨。效果受你當前魔力的百分比影響。"
+    },
+    {
+      "english": {
+        "name": "Steampunk Mana Tank Back Attachment",
+        "description": "Adds the Steampunk Mana Tank Back Attachment to your body armour. Its effect scales with your percentage of current mana."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvU3RlYW1wdW5rTWFuYVRhbmsiLCJyZWFsbSI6InBvZTIifV0/4ed4c45983/SteampunkManaTank.webp",
+      "link": "https://pathofexile2.com/shop/item/steampunk-mana-tank-back-attachment",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
+        "original": 145,
+        "discount": 100
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：魔能靈罐．蒸氣龐克",
+      "twDesc": "在你的背後附加魔能靈罐．蒸氣龐克。效果受你當前魔力的百分比影響。"
+    },
+    {
+      "english": {
+        "name": "Project Wings",
+        "description": "Adds the Project Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Qcm9qZWN0V2luZ3MifV0/209845fee8/ProjectWings.png",
+      "link": "https://www.pathofexile.com/shop/item/ProjectWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 225
+      },
+      "twName": "背飾：異變怪人之翼",
+      "twDesc": "在你的背後附加異變怪人之翼。"
+    },
+    {
+      "english": {
+        "name": "Scientist Wings",
+        "description": "Adds the Scientist Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TY2llbnRpc3RXaW5ncyJ9XQ/7c0b5e005f/ScientistWings.png",
+      "link": "https://www.pathofexile.com/shop/item/ScientistWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 225
+      },
+      "twName": "背飾：科技學家之翼",
+      "twDesc": "在你的背後附加科技學家之翼。"
+    },
+    {
+      "english": {
+        "name": "Engineer's Cobalt Prototype",
+        "description": "Adds the Engineer's Cobalt Prototype Back Attachment to your body armour. Items you pick up are scanned before they are sucked into your back pocket."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvRW5naW5lZXJzQ29iYWx0UHJvdG90eXBlIiwicmVhbG0iOiJwb2UyIn1d/1aaad5169b/EngineersCobaltPrototype.webp",
+      "link": "https://pathofexile2.com/shop/item/engineers-cobalt-prototype",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
+        "original": 310,
+        "discount": 220
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：工程師偵測儀．鈷藍",
+      "twDesc": "在你的背後附加工程師偵測儀．鈷藍。你撿取的物品在被放到背包前會先掃描。"
+    },
+    {
+      "english": {
+        "name": "Apocalypse Wings",
+        "description": "Adds the Apocalypse Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9BcG9jYWx5cHNlV2luZ3MifV0/b6f5897ec6/ApocalypseWings.png",
+      "link": "https://www.pathofexile.com/shop/item/ApocalypseWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 640,
+        "discount": 460
+      },
+      "twName": "背飾：天啟預者羽翼",
+      "twDesc": "在你的背後附加一個天啟預者羽翼。"
+    },
+    {
+      "english": {
+        "name": "Sin and Innocence Wings",
+        "description": "Adds the Sin and Innocence Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TaW5Jbm5vY2VuY2VXaW5ncyJ9XQ/095d1e841c/SinInnocenceWings.png",
+      "link": "https://www.pathofexile.com/shop/item/SinandInnocenceWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 640,
+        "discount": 460
+      },
+      "twName": "背飾：罪善．救贖之翼",
+      "twDesc": "在你的背後附加一個罪善．救贖之翼。"
+    },
+    {
+      "english": {
+        "name": "Transcendence Wings",
+        "description": "Adds the Transcendence Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9UcmFuc2NlbmRlbmNlV2luZ3MifV0/8b5d3e6ec0/TranscendenceWings.png",
+      "link": "https://www.pathofexile.com/shop/item/TranscendenceWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 640,
+        "discount": 460
+      },
+      "twName": "背飾：異能謎力幻翼",
+      "twDesc": "在你的背後附加一個異能謎力幻翼。"
+    },
+    {
+      "english": {
+        "name": "Ghoulhunter Crossbow Skin",
+        "description": "Replaces the appearance of a crossbow with the Ghoulhunter Crossbow."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvR2hvdWxodW50ZXJDcm9zc2JvdyIsInJlYWxtIjoicG9lMiJ9XQ/60847fc361/GhoulhunterCrossbow.webp",
+      "link": "https://pathofexile2.com/shop/item/ghoulhunter-crossbow-skin",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
+        "original": 90,
+        "discount": 65
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "十字弓外觀：活屍獵人",
+      "twDesc": "將你的十字弓外觀替換為活屍獵人十字弓。"
+    },
+    {
+      "english": {
+        "name": "Deicide Wings",
+        "description": "Adds the Deicide Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EZWljaWRlV2luZ3MifV0/7c94f21356/DeicideWings.png",
+      "link": "https://www.pathofexile.com/shop/item/DeicideWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 325,
+        "discount": 235
+      },
+      "twName": "背飾：命運之意",
+      "twDesc": "在你的背後附加一對命運之意。"
+    },
+    {
+      "english": {
+        "name": "Apocalypse Cloak",
+        "description": "Adds the Apocalypse Cloak to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9BcG9jYWx5cHNlQ2xvYWsifV0/fb5eace244/ApocalypseCloak.png",
+      "link": "https://www.pathofexile.com/shop/item/ApocalypseCloak",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 460,
+        "discount": 335
+      },
+      "twName": "背飾：天啟預者披風",
+      "twDesc": "在你的背後附加一個天啟預者披風。"
+    },
+    {
+      "english": {
+        "name": "Apollyon Cloak",
+        "description": "Adds the Apollyon Cloak to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9BcG9sbHlvbkNsb2FrIn1d/ef28cda169/ApollyonCloak.png",
+      "link": "https://www.pathofexile.com/shop/item/ApollyonCloak",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 460,
+        "discount": 335
+      },
+      "twName": "背飾：煉獄帝王披風",
+      "twDesc": "在你的背後附加煉獄帝王披風。"
+    },
+    {
+      "english": {
+        "name": "Black and White Cloak",
+        "description": "Adds the Black and White Cloak to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9CbGFja0FuZFdoaXRlQ2xvYWsifV0/77e0e68169/BlackAndWhiteCloak.png",
+      "link": "https://www.pathofexile.com/shop/item/BlackandWhiteCloak",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 460,
+        "discount": 335
+      },
+      "twName": "背飾：無極．陰陽披風",
+      "twDesc": "在你的背後附加無極．陰陽披風。"
+    },
+    {
+      "english": {
+        "name": "Despair Cloak",
+        "description": "Adds the Despair Cloak to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvRGVzcGFpckNsb2FrIiwicmVhbG0iOiJwb2UyIn1d/efcdb29e31/DespairCloak.webp",
+      "link": "https://pathofexile2.com/shop/item/despair-cloak",
+      "source": "poe2_normal",
+      "kind": "discount",
+      "price": {
+        "original": 460,
+        "discount": 335
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：絕望魂靈披風",
+      "twDesc": "在你的背後附加絕望魂靈披風。"
+    },
+    {
+      "english": {
+        "name": "Oriath Cloak",
+        "description": "Adds the Oriath Cloak to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9PcmlhdGhDYXBlIn1d/418cf0c7ad/OriathCape.png",
+      "link": "https://www.pathofexile.com/shop/item/OriathCloak",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 460,
+        "discount": 335
+      },
+      "twName": "背飾：榮光奧瑞亞披風",
+      "twDesc": "在你的背後附加一個榮光奧瑞亞披風。"
+    },
+    {
+      "english": {
+        "name": "Pandemonium Cloak",
+        "description": "Adds the Pandemonium Cloak to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9QYW5kZW1vbml1bSBDbG9hayJ9XQ/04e0a470b5/Pandemonium%20Cloak.png",
+      "link": "https://www.pathofexile.com/shop/item/PandemoniumCloak",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 460,
+        "discount": 335
+      },
+      "twName": "背飾：煉獄浩劫披風",
+      "twDesc": "在你的背後附加煉獄浩劫披風。"
+    },
+    {
+      "english": {
+        "name": "Sin and Innocence Cloak",
+        "description": "Adds the Sin and Innocence Cloak to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TaW5Jbm5vY2VuY2VDbG9hayJ9XQ/71e300ba6b/SinInnocenceCloak.png",
+      "link": "https://www.pathofexile.com/shop/item/SinandInnocenceCloak",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 460,
+        "discount": 335
+      },
+      "twName": "背飾：罪善．救贖披風",
+      "twDesc": "在你的背後附加一個罪善．救贖披風。"
+    },
+    {
+      "english": {
+        "name": "Spectre Cloak",
+        "description": "Adds the Spectre Cloak to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TcGVjdHJlQ2xvYWsifV0/a0eb7ebcb8/SpectreCloak.png",
+      "link": "https://www.pathofexile.com/shop/item/SpectreCloak",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 460,
+        "discount": 335
+      },
+      "twName": "背飾：魅影幽魂披風",
+      "twDesc": "在你的背後附加一個魅影幽魂披風。"
+    },
+    {
+      "english": {
+        "name": "Transcendence Back Attachment",
+        "description": "Adds the Transcendence Back Attachment to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9UcmFuc2NlbmRlbmNlQ2xvYWsifV0/a718233c59/TranscendenceCloak.png",
+      "link": "https://www.pathofexile.com/shop/item/TranscendenceBackAttachment",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 460,
+        "discount": 335
+      },
+      "twName": "背飾：異能謎力披風",
+      "twDesc": "在你的背後附加一個異能謎力披風。"
+    },
+    {
+      "english": {
+        "name": "Twilight Cloak",
+        "description": "Adds the Twilight Cloak to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Ud2lsaWdodENsb2FrIn1d/b002898e72/TwilightCloak.png",
+      "link": "https://www.pathofexile.com/shop/item/TwilightCloak",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 460,
+        "discount": 335
+      },
+      "twName": "背飾：傾城暮光披風",
+      "twDesc": "在你的背後附加傾城暮光披風。"
+    },
+    {
+      "english": {
+        "name": "Frosted Mana Tank Back Attachment",
+        "description": "Adds the Frosted Mana Tank Back Attachment to your body armour. Its effect scales with your percentage of current mana."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvRnJvc3RlZE1hbmFUYW5rIiwicmVhbG0iOiJwb2UyIn1d/e76b57535b/FrostedManaTank.webp",
+      "link": "https://pathofexile2.com/shop/item/frosted-mana-tank-back-attachment",
+      "source": "poe2_variant",
       "kind": "discount",
       "price": {
         "original": 130,
         "discount": 95
       },
-      "twName": "萬物和諧倉庫包",
-      "twDesc": "包含了裝飾物：萬物和諧倉庫、萬物和諧公會倉庫。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：魔能靈罐．霜寒",
+      "twDesc": "在你的背後附加魔能靈罐．霜寒。效果受你當前魔力的百分比影響。"
     },
     {
       "english": {
-        "name": "Harmony Stash Bundle (Guild)",
-        "description": "Contains the Harmony Stash and Harmony Guild Stash Decorations."
+        "name": "Apollyon Wings",
+        "description": "Adds the Apollyon Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9IYXJtb255U3Rhc2hCdW5kbGUifV0/727848d4b9/HarmonyStashBundle.png",
-      "link": "https://www.pathofexile.com/shop/item/HarmonyStashBundleGuild",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9BcG9sbHlvbldpbmdzIn1d/84e12ad207/ApollyonWings.png",
+      "link": "https://www.pathofexile.com/shop/item/ApollyonWings",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 130,
-        "discount": 95
+        "original": 640,
+        "discount": 470
       },
-      "twName": "萬物和諧倉庫包 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
+      "twName": "背飾：煉獄帝王之翼",
+      "twDesc": "在你的背後附加煉獄帝王之翼。"
     },
     {
       "english": {
-        "name": "Divergence Character Effect",
-        "description": "Adds the Divergence Character Effect to your character."
+        "name": "Atlantis Wings",
+        "description": "Adds the Atlantis Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvRGl2ZXJnZW5jZUNoYXJhY3RlckVmZmVjdCJ9XQ/db40b4deb5/DivergenceCharacterEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceCharacterEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9BdGxhbnRpc1dpbmdzIn1d/39a00abd1b/AtlantisWings.png",
+      "link": "https://www.pathofexile.com/shop/item/AtlantisWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 640,
+        "discount": 470
+      },
+      "twName": "背飾：亞特蘭提斯之翼",
+      "twDesc": "在你的背後附加亞特蘭提斯之翼。"
+    },
+    {
+      "english": {
+        "name": "Black and White Wings",
+        "description": "Adds the Black and White Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9CbGFja0FuZFdoaXRlV2luZ3MifV0/caf02d3889/BlackAndWhiteWings.png",
+      "link": "https://www.pathofexile.com/shop/item/BlackandWhiteWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 640,
+        "discount": 470
+      },
+      "twName": "背飾：無極．陰陽之翼",
+      "twDesc": "在你的背後附加無極．陰陽之翼。"
+    },
+    {
+      "english": {
+        "name": "Despair Wings",
+        "description": "Adds the Despair Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvRGVzcGFpcldpbmdzIiwicmVhbG0iOiJwb2UyIn1d/5fd5d3360f/DespairWings.webp",
+      "link": "https://pathofexile2.com/shop/item/despair-wings",
+      "source": "poe2_normal",
+      "kind": "discount",
+      "price": {
+        "original": 640,
+        "discount": 470
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：絕望魂靈之翼",
+      "twDesc": "在你的背後附加絕望魂靈之翼。"
+    },
+    {
+      "english": {
+        "name": "Harmony Wings",
+        "description": "Adds the Harmony Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9IYXJtb255V2luZ3MifV0/62f7d00c52/HarmonyWings.png",
+      "link": "https://www.pathofexile.com/shop/item/HarmonyWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 640,
+        "discount": 470
+      },
+      "twName": "背飾：萬物和諧之翼",
+      "twDesc": "在你的背後附加至萬物和諧之翼。"
+    },
+    {
+      "english": {
+        "name": "Huntsman Wings",
+        "description": "Adds the Huntsman Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9IdW50c21hbldpbmdzIn1d/7d54ba0870/HuntsmanWings.png",
+      "link": "https://www.pathofexile.com/shop/item/HuntsmanWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 235
+      },
+      "twName": "背飾：荒野狩獵蒼翼",
+      "twDesc": "在你的背後附加一個荒野狩獵蒼翼。"
+    },
+    {
+      "english": {
+        "name": "Madcap Wings",
+        "description": "Adds the Madcap Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9NYWRjYXBXaW5ncyJ9XQ/8aa7c41f98/MadcapWings.png",
+      "link": "https://www.pathofexile.com/shop/item/MadcapWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 235
+      },
+      "twName": "背飾：牽魂瘋帽蝶翼",
+      "twDesc": "在你的背後附加一個牽魂瘋帽蝶翼。"
+    },
+    {
+      "english": {
+        "name": "Midnight Pact Wings",
+        "description": "Adds the Midnight Pact Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9NaWRuaWdodFBhY3RXaW5ncyJ9XQ/750fb4e417/MidnightPactWings.png",
+      "link": "https://www.pathofexile.com/shop/item/MidnightPactWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 640,
+        "discount": 470
+      },
+      "twName": "背飾：血夜冥約之翼",
+      "twDesc": "在你的背後附加血夜冥約之翼。"
+    },
+    {
+      "english": {
+        "name": "Miracle Wings",
+        "description": "Adds the Miracle Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9NaXJhY2xlV2luZ3MifV0/9c19f73c28/MiracleWings.png",
+      "link": "https://www.pathofexile.com/shop/item/MiracleWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 235
+      },
+      "twName": "背飾：魔幻奇蹟之翼",
+      "twDesc": "在你的背後附加魔幻奇蹟之翼。"
+    },
+    {
+      "english": {
+        "name": "Oriath Wings",
+        "description": "Adds the Oriath Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9PcmlhdGhXaW5ncyJ9XQ/3649ae2171/OriathWings.png",
+      "link": "https://www.pathofexile.com/shop/item/OriathWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 640,
+        "discount": 470
+      },
+      "twName": "背飾：榮光奧瑞亞羽翼",
+      "twDesc": "在你的背後附加一個信仰衛士羽翼羽翼。"
+    },
+    {
+      "english": {
+        "name": "Pandemonium Wings",
+        "description": "Adds the Pandemonium Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9QYW5kZW1vbml1bVdpbmdzIn1d/c69d3aa91d/PandemoniumWings.png",
+      "link": "https://www.pathofexile.com/shop/item/PandemoniumWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 640,
+        "discount": 470
+      },
+      "twName": "背飾：煉獄浩劫死翼",
+      "twDesc": "在你的背後附加煉獄浩劫死翼。"
+    },
+    {
+      "english": {
+        "name": "Spectre Wings",
+        "description": "Adds the Spectre Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TcGVjdHJlV2luZ3MifV0/f3cc4f0ec3/SpectreWings.png",
+      "link": "https://www.pathofexile.com/shop/item/SpectreWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 640,
+        "discount": 470
+      },
+      "twName": "背飾：魅影幽魂之翼",
+      "twDesc": "在你的背後附加一個魅影幽魂之翼。"
+    },
+    {
+      "english": {
+        "name": "Thaumaturgy Wings",
+        "description": "Adds the Thaumaturgy Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9UaGF1bWF0dXJneUNvbWJpbmVkV2luZ3MifV0/ebf42c4ff0/ThaumaturgyCombinedWings.png",
+      "link": "https://www.pathofexile.com/shop/item/ThaumaturgyWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 640,
+        "discount": 470
+      },
+      "twName": "背飾：奇幻魔術之翼",
+      "twDesc": "在你的背後附加奇幻魔術之翼。"
+    },
+    {
+      "english": {
+        "name": "Twilight Wings",
+        "description": "Adds the Twilight Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Ud2lsaWdodFdpbmdzIn1d/e2ec78fb71/TwilightWings.png",
+      "link": "https://www.pathofexile.com/shop/item/TwilightWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 640,
+        "discount": 470
+      },
+      "twName": "背飾：傾城暮光之翼",
+      "twDesc": "在你的背後附加傾城暮光之翼。"
+    },
+    {
+      "english": {
+        "name": "Void Emperor Wings",
+        "description": "Adds the Void Emperor Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Wb2lkRW1wZXJvckJhY2tBdHRhY2htZW50In1d/ce4ad493e4/VoidEmperorBackAttachment.png",
+      "link": "https://www.pathofexile.com/shop/item/VoidEmperorWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 235
+      },
+      "twName": "背飾：虛空帝王之翼",
+      "twDesc": "在你的背後附加虛空帝王之翼。"
+    },
+    {
+      "english": {
+        "name": "Dragon Hunter Wings",
+        "description": "Adds the Dragon Hunter Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EcmFnb25IdW50ZXJXaW5ncyJ9XQ/1f2a3fcf69/DragonHunterWings.png",
+      "link": "https://www.pathofexile.com/shop/item/DragonHunterWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 340,
+        "discount": 250
+      },
+      "twName": "背飾：獵龍幻士之翼",
+      "twDesc": "在你的背後附加一個獵龍幻士之翼。"
+    },
+    {
+      "english": {
+        "name": "Glimmerwood Wings",
+        "description": "Adds the Glimmerwood Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9HbGltbWVyd29vZFdpbmdzTGV2ZWwyIn1d/a3504b781e/GlimmerwoodWingsLevel2.png",
+      "link": "https://www.pathofexile.com/shop/item/GlimmerwoodWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 340,
+        "discount": 250
+      },
+      "twName": "背飾：微熠之森飛翼",
+      "twDesc": "在你的背後附加微熠之森飛翼。"
+    },
+    {
+      "english": {
+        "name": "Labyrinth Apparition Back Attachment",
+        "description": "Adds the Labyrinth Apparition Back Attachment to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9MYWJ5cmludGhBcHBhcml0aW9uQmFja0F0dGFjaG1lbnQifV0/996bc56572/LabyrinthApparitionBackAttachment.png",
+      "link": "https://www.pathofexile.com/shop/item/LabyrinthApparitionBackAttachment",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 340,
+        "discount": 250
+      },
+      "twName": "背飾：帝王迷宮幻像",
+      "twDesc": "在你的背後附加帝王迷宮幻像。"
+    },
+    {
+      "english": {
+        "name": "Chaotic Stormborne Back Attachment",
+        "description": "Adds the Chaotic Stormborne Back Attachment to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvQ2hhb3RpY1N0b3JtYm9ybmVCYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/cf090b06a8/ChaoticStormborneBackAttachment.webp",
+      "link": "https://pathofexile2.com/shop/item/chaotic-stormborne-back-attachment",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
+        "original": 95,
+        "discount": 70
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：混沌起源風暴",
+      "twDesc": "在你的背後附加混沌起源風暴背飾。"
+    },
+    {
+      "english": {
+        "name": "Celestial Necrolord Cloak",
+        "description": "Adds the Celestial Necrolord Cloak to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9DZWxlc3RpYWxOZWNyb2xvcmRDbG9hayJ9XQ/6f4eac81ec/CelestialNecrolordCloak.png",
+      "link": "https://www.pathofexile.com/shop/item/CelestialNecrolordCloak",
       "source": "poe1",
       "kind": "discount",
       "price": {
         "original": 210,
         "discount": 155
       },
-      "twName": "角色特效：異種分歧",
-      "twDesc": "為你的角色添加異種分歧。"
+      "twName": "背飾：亡魂領主披風．眾星",
+      "twDesc": "在你的背後附加亡魂領主．眾星披風。"
     },
     {
       "english": {
-        "name": "Heritage Character Effect",
-        "description": "Adds the Heritage Character Effect to your character."
+        "name": "Atlantis Cloak",
+        "description": "Adds the Atlantis Cloak to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvSGVyaXRhZ2VDaGFyYWN0ZXJFZmZlY3QifV0/17f8589a24/HeritageCharacterEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageCharacterEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9BdGxhbnRpc0Nsb2FrIn1d/9e25b87109/AtlantisCloak.png",
+      "link": "https://www.pathofexile.com/shop/item/AtlantisCloak",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 210,
-        "discount": 155
+        "original": 460,
+        "discount": 340
       },
-      "twName": "角色特效：世代傳承",
-      "twDesc": "為你的角色添加世代傳承。"
+      "twName": "背飾：亞特蘭提斯披風",
+      "twDesc": "在你的背後附加亞特蘭提斯披風。"
     },
     {
       "english": {
-        "name": "Divergence Cloak",
-        "description": "Adds the Divergence Cloak to your body armour."
+        "name": "Harmony Cloak",
+        "description": "Adds the Harmony Cloak to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EaXZlcmdlbmNlQ2xvYWsifV0/853910d669/DivergenceCloak.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9IYXJtb255Q2xvYWsifV0/f2dd577db0/HarmonyCloak.png",
+      "link": "https://www.pathofexile.com/shop/item/HarmonyCloak",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 230,
-        "discount": 170
+        "original": 460,
+        "discount": 340
       },
-      "twName": "背飾：異種分歧披風",
-      "twDesc": "在你的背後附加至異種分歧披風。"
+      "twName": "背飾：萬物和諧披風",
+      "twDesc": "在你的背後附加至萬物和諧披風。"
     },
     {
       "english": {
-        "name": "Heritage Cloak",
-        "description": "Adds the Heritage Cloak to your body armour."
+        "name": "Midnight Pact Cloak",
+        "description": "Adds the Midnight Pact Cloak to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9IZXJpdGFnZUNsb2FrIn1d/e1530738c4/HeritageCloak.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9NaWRuaWdodFBhY3RDbG9hayJ9XQ/84f76939d3/MidnightPactCloak.png",
+      "link": "https://www.pathofexile.com/shop/item/MidnightPactCloak",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 230,
-        "discount": 170
+        "original": 460,
+        "discount": 340
       },
-      "twName": "背飾：世代傳承披風",
-      "twDesc": "在你的背後附加至世代傳承披風。"
+      "twName": "背飾：血夜冥約披風",
+      "twDesc": "在你的背後附加血夜冥約披風。"
     },
     {
       "english": {
-        "name": "Originator's Herald of Purity Effect",
-        "description": "Replaces the standard effect on a Herald of Purity gem with an Originator's version."
+        "name": "Thaumaturgy Cloak",
+        "description": "Adds the Thaumaturgy Cloak to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9PcmlnaW5hdG9yc0hlcmFsZG9mUHVyaXR5In1d/cf37468b5f/OriginatorsHeraldofPurity.png",
-      "link": "https://www.pathofexile.com/shop/item/OriginatorsHeraldofPurityEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9UaGF1bWF0dXJneUNvbWJpbmVkQ2xvYWsifV0/78e78d6c82/ThaumaturgyCombinedCloak.png",
+      "link": "https://www.pathofexile.com/shop/item/ThaumaturgyCloak",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 115,
-        "discount": 85
+        "original": 460,
+        "discount": 340
       },
-      "twName": "純淨之捷．開創者",
-      "twDesc": "將技能「純淨之捷」的特效替換為開創者。"
+      "twName": "背飾：奇幻魔術披風",
+      "twDesc": "在你的背後附加奇幻魔術披風。"
     },
     {
       "english": {
-        "name": "Originator's Divine Blast Effect",
-        "description": "Replaces the standard effect on a Divine Blast gem with an Originator's version."
+        "name": "Dark Magic Wings",
+        "description": "Adds the Dark Magic Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9PcmlnaW5hdG9yc0RpdmluZUJsYXN0In1d/6d152cdffc/OriginatorsDivineBlast.png",
-      "link": "https://www.pathofexile.com/shop/item/OriginatorsDivineBlastEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EYXJrTWFnaWNXaW5ncyJ9XQ/42b8dc4f63/DarkMagicWings.png",
+      "link": "https://www.pathofexile.com/shop/item/DarkMagicWings",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 135,
-        "discount": 100
+        "original": 310,
+        "discount": 230
       },
-      "twName": "神聖爆破．開創者",
-      "twDesc": "將技能「神聖爆破」的特效替換為開創者。"
+      "twName": "背飾：黑魔法之翼",
+      "twDesc": "在你的背後附加黑魔法之翼。"
     },
     {
       "english": {
-        "name": "Originator's Holy Strike Effect",
-        "description": "Replaces the standard effect on a Holy Strike gem with an Originator's version."
+        "name": "Heartseeker Wings",
+        "description": "Adds the Heartseeker Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9PcmlnaW5hdG9yc0hvbHlTdHJpa2UifV0/6d5ea153b6/OriginatorsHolyStrike.png",
-      "link": "https://www.pathofexile.com/shop/item/OriginatorsHolyStrikeEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9IZWFydHNlZWtlcldpbmdzIn1d/c67d3f7c36/HeartseekerWings.png",
+      "link": "https://www.pathofexile.com/shop/item/HeartseekerWings",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 135,
-        "discount": 100
+        "original": 310,
+        "discount": 230
       },
-      "twName": "神聖打擊．開創者",
-      "twDesc": "將技能「神聖打擊」的特效替換為開創者。"
+      "twName": "背飾：血心之翼",
+      "twDesc": "在你的背後附加血心之翼。"
+    },
+    {
+      "english": {
+        "name": "Savage Ethercraft Back Attachment",
+        "description": "Adds the Savage Ethercraft Back Attachment to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TYXZhZ2VFdGhlcmNyYWZ0QmFja0F0dGFjaG1lbnQifV0/ca4292694f/SavageEthercraftBackAttachment.png",
+      "link": "https://www.pathofexile.com/shop/item/SavageEthercraftBackAttachment",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 310,
+        "discount": 230
+      },
+      "twName": "背飾：殘暴．乙太工藝",
+      "twDesc": "在你的背後附加殘暴．乙太工藝。"
+    },
+    {
+      "english": {
+        "name": "Stygian Wings",
+        "description": "Adds the Stygian Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdHlnaWFuV2luZ3MifV0/e1175d51b5/StygianWings.png",
+      "link": "https://www.pathofexile.com/shop/item/StygianWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 310,
+        "discount": 230
+      },
+      "twName": "背飾：暗獄冥河死翼",
+      "twDesc": "在你的背後附加一個暗獄冥河死翼。"
+    },
+    {
+      "english": {
+        "name": "Temple Wings",
+        "description": "Adds the Temple Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9UZW1wbGVXaW5ncyJ9XQ/2ef39ac45e/TempleWings.png",
+      "link": "https://www.pathofexile.com/shop/item/TempleWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 310,
+        "discount": 230
+      },
+      "twName": "背飾：聖殿祭祀之翼",
+      "twDesc": "在你的背後附加聖殿祭祀之翼。"
+    },
+    {
+      "english": {
+        "name": "Bismuth-plated Dovecaller Wings",
+        "description": "Adds the Bismuth-plated Dovecaller Wings to any equipped body armour, causing you to discover bismuth doves inside chest and barrels."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvQmlzbXV0aHBsYXRlZGRvdmVjYWxsZXJ3aW5ncyIsInJlYWxtIjoicG9lMiJ9XQ/3f99c9d1f8/Bismuthplateddovecallerwings.webp",
+      "link": "https://pathofexile2.com/shop/item/bismuth-plated-dovecaller-wings",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
+        "original": 350,
+        "discount": 260
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：和平喚鴿．鍍鐵",
+      "twDesc": "在你的背後附加和平喚鴿．鍍鐵。當你擊破木桶或開啟保險箱時，一群鍍鐵鴿子會展翅而飛。"
+    },
+    {
+      "english": {
+        "name": "Spring Fae Wings",
+        "description": "Adds the Spring Fae Wings to your body armour. Sacred wisps beckon you towards portals, waypoints, area transitions and unique items on the ground."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvR3JlZW5GYWVMZWFmV2luZ3MiLCJyZWFsbSI6InBvZTIifV0/351b646759/GreenFaeLeafWings.webp",
+      "link": "https://pathofexile2.com/shop/item/spring-fae-wings",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
+        "original": 295,
+        "discount": 220
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "春日妖精羽翼",
+      "twDesc": "在你的背後附加一個春日妖精羽翼。聖潔妖精會呼喚你前往傳送門、傳送點、區域傳送門和地上的傳奇物品。"
+    },
+    {
+      "english": {
+        "name": "Arcane Wings",
+        "description": "Adds the Arcane Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9BcmNhbmVXaW5ncyJ9XQ/c4e0c374d4/ArcaneWings.png",
+      "link": "https://www.pathofexile.com/shop/item/ArcaneWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 335,
+        "discount": 250
+      },
+      "twName": "背飾：秘法羽翼",
+      "twDesc": "在你的背後附加秘法羽翼。"
+    },
+    {
+      "english": {
+        "name": "Silver-plated Dovecaller Wings",
+        "description": "Adds the Silver-plated Dovecaller Wings to any equipped body armour, causing you to discover silver doves inside chest and barrels."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvU2lsdmVycGxhdGVkZG92ZWNhbGxlcndpbmdzIiwicmVhbG0iOiJwb2UyIn1d/344338ad48/Silverplateddovecallerwings.webp",
+      "link": "https://pathofexile2.com/shop/item/silver-plated-dovecaller-wings",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
+        "original": 335,
+        "discount": 250
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：和平喚鴿．鍍銀",
+      "twDesc": "在你的背後附加和平喚鴿．鍍銀。當你擊破木桶或開啟保險箱時，一群鍍銀鴿子會展翅而飛。"
+    },
+    {
+      "english": {
+        "name": "Frost Viking Back Attachment",
+        "description": "Adds the Frost Viking Back Attachment to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Gcm9zdFZpa2luZ0JhY2tBdHRhY2htZW50In1d/d0bb4b98f9/FrostVikingBackAttachment.png",
+      "link": "https://www.pathofexile.com/shop/item/FrostVikingBackAttachment",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 375,
+        "discount": 280
+      },
+      "twName": "背飾：霜寒維京",
+      "twDesc": "在你的背後附加霜寒維京。"
+    },
+    {
+      "english": {
+        "name": "Angelic Wings",
+        "description": "Adds the Angelic Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9BbmdlbGljV2luZ3MifV0/4b09fa9b3c/AngelicWings.png",
+      "link": "https://www.pathofexile.com/shop/item/AngelicWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾：綺麗天使光翼",
+      "twDesc": "在你的背後附加綺麗天使光翼。"
+    },
+    {
+      "english": {
+        "name": "Arachnamagus Wings",
+        "description": "Adds the Arachnamagus Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvQXJhY2huYW1hZ3VzV2luZ3MiLCJyZWFsbSI6InBvZTIifV0/5055892d3e/ArachnamagusWings.webp",
+      "link": "https://pathofexile2.com/shop/item/arachnamagus-wings",
+      "source": "poe2_normal",
+      "kind": "discount",
+      "price": {
+        "original": 180,
+        "discount": 135
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：巨蛛之翼",
+      "twDesc": "在你的背後附加巨蛛之翼。"
     },
     {
       "english": {
@@ -254,220 +1388,124 @@
         "original": 120,
         "discount": 90
       },
-      "specialEnd": "2026-12-04T00:00:00+00:00",
+      "specialEnd": "2026-12-08T00:00:00+00:00",
       "twName": "背飾：黃銅縫偶",
       "twDesc": "在你的背後附加黃銅縫偶背飾。"
     },
     {
       "english": {
-        "name": "Bronze Marionette Character Skin",
-        "description": "Replaces the appearance of your character skin with the bronze marionette character skin."
+        "name": "Bronze-plated Dovecaller Wings",
+        "description": "Adds the Bronze-plated Dovecaller Wings to any equipped body armour, causing you to discover bronze doves inside chest and barrels."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9jaGFyYWN0ZXItZWZmZWN0cy9NYXJpb25ldHRlc1JldmVuZ2VTa2luQnJvbnplIiwicmVhbG0iOiJwb2UyIn1d/4dd4eabcaf/MarionettesRevengeSkinBronze.webp",
-      "link": "https://pathofexile2.com/shop/item/bronze-marionette-character-skin",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvYnJvbnplcGxhdGVkZG92ZWNhbGxlcndpbmdzIiwicmVhbG0iOiJwb2UyIn1d/b944b5b62b/bronzeplateddovecallerwings.webp",
+      "link": "https://pathofexile2.com/shop/item/bronze-plated-dovecaller-wings",
       "source": "poe2_variant",
       "kind": "discount",
       "price": {
-        "original": 80,
-        "discount": 60
+        "original": 320,
+        "discount": 240
       },
-      "specialEnd": "2026-12-04T00:00:00+00:00",
-      "twName": "角色外觀：黃銅縫偶",
-      "twDesc": "將你的角色外觀替換為黃銅縫偶。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：和平喚鴿．鍍銅",
+      "twDesc": "在你的背後附加和平喚鴿．鍍銅。當你擊破木桶或開啟保險箱時，一群鍍銅鴿子會展翅而飛。"
     },
     {
       "english": {
-        "name": "Crimson Hourglass Map Device",
-        "description": "Adds a Crimson Hourglass Map Device decoration to your personal Hideout. Tracks how long it takes to complete maps, and allows you to keep a record of the times you're most proud of."
+        "name": "Celestial Mana Tank Back Attachment",
+        "description": "Adds the Celestial Mana Tank Back Attachment to your body armour. Its effect scales with your percentage of current mana."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1BpbmtIb3VyZ2xhc3NNYXBEZXZpY2UiLCJyZWFsbSI6InBvZTIifV0/3eb23922ef/PinkHourglassMapDevice.webp",
-      "link": "https://pathofexile2.com/shop/item/crimson-hourglass-map-device",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvQ2VsZXN0aWFsTWFuYVRhbmsiLCJyZWFsbSI6InBvZTIifV0/54b6d647a7/CelestialManaTank.webp",
+      "link": "https://pathofexile2.com/shop/item/celestial-mana-tank-back-attachment",
       "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 220,
-        "discount": 165
-      },
-      "specialEnd": "2026-12-04T00:00:00+00:00",
-      "twName": "裝飾物：腥紅沙漏地圖裝置",
-      "twDesc": "為你的藏身處添加一個腥紅沙漏地圖裝置。會記錄你完成地圖所花的時間，並允許你保留一個你最驕傲的紀錄。"
-    },
-    {
-      "english": {
-        "name": "Desert Hourglass Map Device",
-        "description": "Adds a Desert Hourglass Map Device decoration to your personal Hideout. Tracks how long it takes to complete maps, and allows you to keep a record of the times you're most proud of."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L0hvdXJnbGFzc01hcERldmljZSIsInJlYWxtIjoicG9lMiJ9XQ/8c8d578418/HourglassMapDevice.webp",
-      "link": "https://pathofexile2.com/shop/item/desert-hourglass-map-device",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 200,
-        "discount": 150
-      },
-      "specialEnd": "2026-12-04T00:00:00+00:00",
-      "twName": "裝飾物：荒漠沙漏地圖裝置",
-      "twDesc": "為你的藏身處添加一個荒漠沙漏地圖裝置。會記錄你完成地圖所花的時間，並允許你保留一個你最驕傲的紀錄。"
-    },
-    {
-      "english": {
-        "name": "Divergence Armour Pack",
-        "description": "Contains the Divergence Body Armour, Gloves, Boots and Helmet armour skins (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvRGl2ZXJnZW5jZUFybW91clNldCJ9XQ/878ace3eb4/DivergenceArmourSet.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceArmourPack",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 420,
-        "discount": 315
-      },
-      "twName": "異種分歧組合包",
-      "twDesc": "包含了身體外觀：異種分歧、頭部外觀：異種分歧、腳部外觀：異種分歧和手部外觀：異種分歧（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Divergence Building Supplies",
-        "description": "Adds a Divergence Building Supplies decoration to your personal Hideout."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9EaXZlcmdlbmNlQnVpbGRpbmdTdXBwbGllcyJ9XQ/f483950449/DivergenceBuildingSupplies.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceBuildingSupplies",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 60,
-        "discount": 45
-      },
-      "twName": "裝飾物：異種分歧建材",
-      "twDesc": "為你的藏身處添加一個異種分歧建材。"
-    },
-    {
-      "english": {
-        "name": "Divergence Building Supplies (Guild)",
-        "description": "Adds a Divergence Building Supplies decoration to your Guild Hideout."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9EaXZlcmdlbmNlQnVpbGRpbmdTdXBwbGllcyJ9XQ/f483950449/DivergenceBuildingSupplies.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceBuildingSuppliesGuild",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 60,
-        "discount": 45
-      },
-      "twName": "裝飾物：異種分歧建材 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
-    },
-    {
-      "english": {
-        "name": "Divergence Environmental Effect",
-        "description": "Adds a Divergence Environmental Effect decoration to your personal Hideout."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9EaXZlcmdlbmNlRW52aXJvbm1lbnRhbEVmZmVjdCJ9XQ/7f33d099d4/DivergenceEnvironmentalEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceEnvironmentalEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 40,
-        "discount": 30
-      },
-      "twName": "裝飾物：異種分歧特效",
-      "twDesc": "為你的藏身處添加一個異種分歧特效。"
-    },
-    {
-      "english": {
-        "name": "Divergence Environmental Effect (Guild)",
-        "description": "Adds a Divergence Environmental Effect decoration to your Guild Hideout."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9EaXZlcmdlbmNlRW52aXJvbm1lbnRhbEVmZmVjdCJ9XQ/7f33d099d4/DivergenceEnvironmentalEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceEnvironmentalEffectGuild",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 40,
-        "discount": 30
-      },
-      "twName": "裝飾物：異種分歧特效 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
-    },
-    {
-      "english": {
-        "name": "Divergence Footprints Effect",
-        "description": "Imbues a pair of boots with the Divergence Footprints Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Gb290cHJpbnRzL0RpdmVyZ2VuY2VGb290cHJpbnRzIn1d/34373d98fc/DivergenceFootprints.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceFootprintsEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 80,
-        "discount": 60
-      },
-      "twName": "行走特效：異種分歧",
-      "twDesc": "為你的腳部裝備注入異種分歧。"
-    },
-    {
-      "english": {
-        "name": "Divergence Hood",
-        "description": "Replaces the appearance of a piece of headgear with the Divergence Hood."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0RpdmVyZ2VuY2VIb29kIn1d/3749223e90/DivergenceHood.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceHood",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 100,
-        "discount": 75
-      },
-      "twName": "頭部外觀：異種分歧之兜",
-      "twDesc": "將你的頭部外觀替換為異種分歧之兜。"
-    },
-    {
-      "english": {
-        "name": "Divergence Predator Pet",
-        "description": "This aggressive anglerfish will accompany you on your adventures."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvUGV0cy9EaXZlcmdlbmNlUHJlZGF0b3JQZXQifV0/eb25e5adcf/DivergencePredatorPet.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergencePredatorPet",
-      "source": "poe1",
       "kind": "discount",
       "price": {
         "original": 160,
         "discount": 120
       },
-      "twName": "寵物：分歧狩獵",
-      "twDesc": "這隻分歧狩獵會跟隨你踏遍鬼島。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：魔能靈罐．眾星",
+      "twDesc": "在你的背後附加魔能靈罐．眾星。效果受你當前魔力的百分比影響。"
     },
     {
       "english": {
-        "name": "Divergence Weapon",
-        "description": "Replaces the appearance of any weapon with the Divergence Weapon."
+        "name": "Corroding Arbiter of Ash Wings",
+        "description": "Adds the Corroding Arbiter of Ash Wings to your character."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vRGl2ZXJnZW5jZVdlYXBvblNraW4ifV0/7aa2981287/DivergenceWeaponSkin.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceWeapon",
-      "source": "poe1",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvQnJlYWNoQXJiaXRlcm9mQXNoV2luZ3MiLCJyZWFsbSI6InBvZTIifV0/d5d54ef2e1/BreachArbiterofAshWings.webp",
+      "link": "https://pathofexile2.com/shop/item/corroding-arbiter-of-ash-wings",
+      "source": "poe2_variant",
       "kind": "discount",
       "price": {
         "original": 180,
         "discount": 135
       },
-      "twName": "武器特效：異種分歧",
-      "twDesc": "將你的任一武器外觀替換為異種分歧。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：腐蝕灰燼仲裁者之翼",
+      "twDesc": "為你的角色添加腐蝕灰燼仲裁者之翼。"
     },
     {
       "english": {
-        "name": "Divergence Weapon Effect",
-        "description": "Imbues a weapon with the Divergence Weapon Effect."
+        "name": "Darkshard Wings",
+        "description": "Adds the Darkshard Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vd2VhcG9uX2RpdmVyZ2VuY2UifV0/560f990619/weapon_divergence.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceWeaponEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EYXJrc2hhcmRXaW5ncyJ9XQ/c1dc67dace/DarkshardWings.png",
+      "link": "https://www.pathofexile.com/shop/item/DarkshardWings",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 180,
-        "discount": 135
+        "original": 320,
+        "discount": 240
       },
-      "twName": "武器外觀：異種分歧",
-      "twDesc": "為你的武器注入異種分歧。"
+      "twName": "背飾︰幽暗碎魂之翼",
+      "twDesc": "在你的背後附加幽暗碎魂之翼。"
+    },
+    {
+      "english": {
+        "name": "Deepwater Wings",
+        "description": "Adds the Deepwater Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EZWVwd2F0ZXJXaW5ncyJ9XQ/3cbfed99d4/DeepwaterWings.png",
+      "link": "https://www.pathofexile.com/shop/item/DeepwaterWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾：幽冥深海之翼",
+      "twDesc": "在你的背後附加幽冥深海之翼。"
+    },
+    {
+      "english": {
+        "name": "Demon Wings",
+        "description": "Adds the Demon Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9NeXN0ZXJ5RGVtb25pY1dpbmdzIn1d/3efa45c265/MysteryDemonicWings.png",
+      "link": "https://www.pathofexile.com/shop/item/DemonWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾：凶兆惡魔暗翼",
+      "twDesc": "在你的背後附加凶兆惡魔暗翼。"
+    },
+    {
+      "english": {
+        "name": "Direblade Wings",
+        "description": "Adds the Direblade Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EaXJlYmxhZGVXaW5ncyJ9XQ/b6b4fbdfd9/DirebladeWings.png",
+      "link": "https://www.pathofexile.com/shop/item/DirebladeWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 340,
+        "discount": 255
+      },
+      "twName": "背飾：恐怖之刃飛翼",
+      "twDesc": "在你的背後附加恐怖之刃飛翼。"
     },
     {
       "english": {
@@ -487,291 +1525,86 @@
     },
     {
       "english": {
-        "name": "Harmony Armour Pack",
-        "description": "Contains the Harmony Body Armour, Gloves, Boots and Helmet armour skins (at a discounted price)."
+        "name": "Engineer's Bronze Prototype",
+        "description": "Adds the Engineer's Bronze Prototype Back Attachment to your body armour. Items you pick up are scanned before they are sucked into your back pocket."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvSGFybW9ueUFybW91clNldCJ9XQ/0c7fcce176/HarmonyArmourSet.png",
-      "link": "https://www.pathofexile.com/shop/item/HarmonyArmourPack",
-      "source": "poe1",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvRW5naW5lZXJzQnJvbnplUHJvdG90eXBlIiwicmVhbG0iOiJwb2UyIn1d/cc7147ee36/EngineersBronzePrototype.webp",
+      "link": "https://pathofexile2.com/shop/item/engineers-bronze-prototype",
+      "source": "poe2_variant",
       "kind": "discount",
       "price": {
-        "original": 840,
-        "discount": 630
+        "original": 280,
+        "discount": 210
       },
-      "twName": "萬物和諧組合包",
-      "twDesc": "包含了身體外觀：萬物和諧、頭部外觀：萬物和諧、腳部外觀：萬物和諧和手部外觀：萬物和諧（這是優惠組合）。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：工程師偵測儀．青銅",
+      "twDesc": "在你的背後附加工程師偵測儀．青銅。你撿取的物品在被放到背包前會先掃描。"
     },
     {
       "english": {
-        "name": "Harmony Cloak",
-        "description": "Adds the Harmony Cloak to your body armour."
+        "name": "Fire Wings",
+        "description": "Adds the Fire Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9IYXJtb255Q2xvYWsifV0/f2dd577db0/HarmonyCloak.png",
-      "link": "https://www.pathofexile.com/shop/item/HarmonyCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9GaXJlV2luZ3MifV0/223589de95/FireWings.png",
+      "link": "https://www.pathofexile.com/shop/item/FireWings",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 460,
-        "discount": 345
+        "original": 320,
+        "discount": 240
       },
-      "twName": "背飾：萬物和諧披風",
-      "twDesc": "在你的背後附加至萬物和諧披風。"
+      "twName": "背飾：赤獄烈炎羽翼",
+      "twDesc": "在你的背後附加一個赤獄烈炎羽翼。"
     },
     {
       "english": {
-        "name": "Harmony Footprints Effect",
-        "description": "Imbues a pair of boots with the Harmony Footprints Effect."
+        "name": "Frigid Stormborne Back Attachment",
+        "description": "Adds the Frigid Stormborne Back Attachment to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Gb290cHJpbnRzL0hhcm1vbnlGb290cHJpbnRzIn1d/7b813c3a44/HarmonyFootprints.png",
-      "link": "https://www.pathofexile.com/shop/item/HarmonyFootprintsEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 160,
-        "discount": 120
-      },
-      "twName": "行走特效：萬物和諧",
-      "twDesc": "為你的腳部裝備注入萬物和諧。"
-    },
-    {
-      "english": {
-        "name": "Harmony Hood",
-        "description": "Replaces the appearance of a piece of headgear with the Harmony Hood."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0hhcm1vbnlIb29kIn1d/c4915e7ca8/HarmonyHood.png",
-      "link": "https://www.pathofexile.com/shop/item/HarmonyHood",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 200,
-        "discount": 150
-      },
-      "twName": "頭部外觀：萬物和諧之兜",
-      "twDesc": "將你的頭部外觀替換為萬物和諧之兜。"
-    },
-    {
-      "english": {
-        "name": "Harmony Portal Effect",
-        "description": "Replaces the standard effect on portals you create with the Harmony Portal Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Qb3J0YWxzL0hhcm1vbnlQb3J0YWxFZmZlY3QifV0/fc549179af/HarmonyPortalEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/HarmonyPortalEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 300,
-        "discount": 225
-      },
-      "twName": "時空之門．萬物和諧",
-      "twDesc": "將你所開啟的傳送門替換為萬物和諧的時空之門。"
-    },
-    {
-      "english": {
-        "name": "Harmony Weapon Effect",
-        "description": "Imbues a weapon with the Harmony Weapon Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vd2VhcG9uX0hhcm1vbnlXZWFwb25FZmZlY3QifV0/43a71dc8fb/weapon_HarmonyWeaponEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/HarmonyWeaponEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 360,
-        "discount": 270
-      },
-      "twName": "武器特效：萬物和諧",
-      "twDesc": "為你的武器注入萬物和諧。"
-    },
-    {
-      "english": {
-        "name": "Harmony Wings",
-        "description": "Adds the Harmony Wings to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9IYXJtb255V2luZ3MifV0/62f7d00c52/HarmonyWings.png",
-      "link": "https://www.pathofexile.com/shop/item/HarmonyWings",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 640,
-        "discount": 480
-      },
-      "twName": "背飾：萬物和諧之翼",
-      "twDesc": "在你的背後附加至萬物和諧之翼。"
-    },
-    {
-      "english": {
-        "name": "Heritage Armour Pack",
-        "description": "Contains the Heritage Body Armour, Gloves, Boots and Helmet armour skins (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvSGVyaXRhZ2VBcm1vdXJTZXQifV0/5747980b5e/HeritageArmourSet.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageArmourPack",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 420,
-        "discount": 315
-      },
-      "twName": "世代傳承組合包",
-      "twDesc": "包含了身體外觀：世代傳承、頭部外觀：世代傳承、腳部外觀：世代傳承和手部外觀：世代傳承（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Heritage Building Supplies",
-        "description": "Adds a Heritage Building Supplies decoration to your personal Hideout."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9IZXJpdGFnZUJ1aWxkaW5nU3VwcGxpZXMifV0/5cfcf8d152/HeritageBuildingSupplies.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageBuildingSupplies",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 60,
-        "discount": 45
-      },
-      "twName": "裝飾物：世代傳承建材",
-      "twDesc": "為你的藏身處添加一個世代傳承建材。"
-    },
-    {
-      "english": {
-        "name": "Heritage Building Supplies (Guild)",
-        "description": "Adds a Heritage Building Supplies decoration to your Guild Hideout."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9IZXJpdGFnZUJ1aWxkaW5nU3VwcGxpZXMifV0/5cfcf8d152/HeritageBuildingSupplies.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageBuildingSuppliesGuild",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 60,
-        "discount": 45
-      },
-      "twName": "裝飾物：世代傳承建材 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
-    },
-    {
-      "english": {
-        "name": "Heritage Corrupting Fever Effect",
-        "description": "Replaces the standard effect on a Corrupting Fever gem with a heritage version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IZXJpdGFnZUNvcnJ1cHRpbmdGZXZlciJ9XQ/d8c4175d95/HeritageCorruptingFever.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageCorruptingFeverEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 140,
-        "discount": 105
-      },
-      "twName": "腐化潮．世代傳承",
-      "twDesc": "將技能「腐化潮」的特效替換為世代傳承。"
-    },
-    {
-      "english": {
-        "name": "Heritage Environmental Effect",
-        "description": "Adds a Heritage Environmental Effect decoration to your personal Hideout."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9IZXJpdGFnZUVudmlyb25tZW50YWxFZmZlY3QifV0/c6cdc4c64d/HeritageEnvironmentalEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageEnvironmentalEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 40,
-        "discount": 30
-      },
-      "twName": "裝飾物：世代傳承特效",
-      "twDesc": "為你的藏身處添加一個世代傳承特效。"
-    },
-    {
-      "english": {
-        "name": "Heritage Environmental Effect (Guild)",
-        "description": "Adds a Heritage Environmental Effect decoration to your Guild Hideout."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9IZXJpdGFnZUVudmlyb25tZW50YWxFZmZlY3QifV0/c6cdc4c64d/HeritageEnvironmentalEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageEnvironmentalEffectGuild",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 40,
-        "discount": 30
-      },
-      "twName": "裝飾物：世代傳承特效 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
-    },
-    {
-      "english": {
-        "name": "Heritage Footprints Effect",
-        "description": "Imbues a pair of boots with the Heritage Footprints Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Gb290cHJpbnRzL0hlcml0YWdlRm9vdHByaW50cyJ9XQ/eebbf8f7a7/HeritageFootprints.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageFootprintsEffect",
-      "source": "poe1",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvRnJpZ2lkU3Rvcm1ib3JuZUJhY2tBdHRhY2htZW50IiwicmVhbG0iOiJwb2UyIn1d/d1ccfa5625/FrigidStormborneBackAttachment.webp",
+      "link": "https://pathofexile2.com/shop/item/frigid-stormborne-back-attachment",
+      "source": "poe2_variant",
       "kind": "discount",
       "price": {
         "original": 80,
         "discount": 60
       },
-      "twName": "行走特效：世代傳承",
-      "twDesc": "為你的腳部裝備注入世代傳承。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：霜寒起源風暴",
+      "twDesc": "在你的背後附加霜寒起源風暴背飾。"
     },
     {
       "english": {
-        "name": "Heritage Hood",
-        "description": "Replaces the appearance of a piece of headgear with the Heritage Hood."
+        "name": "Ghostflame Wings",
+        "description": "Adds the Ghostflame Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0hlcml0YWdlSG9vZCJ9XQ/f29ed856a7/HeritageHood.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageHood",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9HaG9zdGZsYW1lV2luZ3MifV0/be3a1f3bb1/GhostflameWings.png",
+      "link": "https://www.pathofexile.com/shop/item/GhostflameWings",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 100,
-        "discount": 75
+        "original": 320,
+        "discount": 240
       },
-      "twName": "頭部外觀：世代傳承之兜",
-      "twDesc": "將你的頭部外觀替換為世代傳承之兜。"
+      "twName": "背飾：青焰幽翼",
+      "twDesc": "在你的背後附加一個青焰幽翼。"
     },
     {
       "english": {
-        "name": "Heritage Peacock Pet",
-        "description": "This proud peacock will join you in your pursuits."
+        "name": "Gold-plated Dovecaller Wings",
+        "description": "Adds the Gold-plated Dovecaller Wings to any equipped body armour, causing you to discover gold doves inside chest and barrels."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvUGV0cy9IZXJpdGFnZVBlYWNvY2tQZXQifV0/14ee6a0060/HeritagePeacockPet.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritagePeacockPet",
-      "source": "poe1",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvR29sZHBsYXRlZGRvdmVjYWxsZXJ3aW5ncyIsInJlYWxtIjoicG9lMiJ9XQ/46e36c3733/Goldplateddovecallerwings.webp",
+      "link": "https://pathofexile2.com/shop/item/gold-plated-dovecaller-wings",
+      "source": "poe2_variant",
       "kind": "discount",
       "price": {
-        "original": 160,
-        "discount": 120
+        "original": 340,
+        "discount": 255
       },
-      "twName": "寵物：傳承孔雀",
-      "twDesc": "這隻傳承孔雀會跟隨你踏遍鬼島。"
-    },
-    {
-      "english": {
-        "name": "Heritage Weapon",
-        "description": "Replaces the appearance of any Dagger, Wand, Claw, Sword, Axe, Mace or Staff with the Heritage Weapon."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vSGVyaXRhZ2VXZWFwb25Ta2luIn1d/3e529b2d72/HeritageWeaponSkin.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageWeapon",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 135
-      },
-      "twName": "武器外觀：世代傳承",
-      "twDesc": "將你的匕首、法杖、爪、劍、斧、錘或長杖武器外觀替換為世代傳承。"
-    },
-    {
-      "english": {
-        "name": "Heritage Weapon Effect",
-        "description": "Imbues a weapon with the Heritage Weapon Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vd2VhcG9uX0hlcml0YWdlV2VhcG9uRWZmZWN0In1d/3e0ffb1bb8/weapon_HeritageWeaponEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageWeaponEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 135
-      },
-      "twName": "武器特效：世代傳承",
-      "twDesc": "為你的武器注入世代傳承。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：和平喚鴿．鍍金",
+      "twDesc": "在你的背後附加和平喚鴿．鍍金。當你擊破木桶或開啟保險箱時，一群鍍金鴿子會展翅而飛。"
     },
     {
       "english": {
@@ -791,250 +1624,364 @@
     },
     {
       "english": {
-        "name": "Marble Soulslash Portal",
-        "description": "Replaces the standard effect on portals you create with the Marble Soulslash Portal."
+        "name": "Innocence Wings",
+        "description": "Adds the Innocence Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9jaGFyYWN0ZXItZWZmZWN0cy9NYXJibGVQZXJzb25TcGxpdFBvcnRhbCIsInJlYWxtIjoicG9lMiJ9XQ/6efd0b8c3d/MarblePersonSplitPortal.webp",
-      "link": "https://pathofexile2.com/shop/item/marble-soulslash-portal",
-      "source": "poe2_variant",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Jbm5vY2VuY2VXaW5ncyJ9XQ/40c21ca074/InnocenceWings.png",
+      "link": "https://www.pathofexile.com/shop/item/InnocenceWings",
+      "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 200,
-        "discount": 150
+        "original": 320,
+        "discount": 240
       },
-      "specialEnd": "2026-12-04T00:00:00+00:00",
-      "twName": "時空之門．輝石魂斬",
-      "twDesc": "將你所開啟的傳送門替換為輝石魂斬的時空之門。"
+      "twName": "背飾：善．仁慈之翼",
+      "twDesc": "在你的背後附加一個善．仁慈之翼。"
     },
     {
       "english": {
-        "name": "Originator's Character Effect",
-        "description": "Adds the Originator's Character Effect to your belt."
+        "name": "Lightbringer Wings",
+        "description": "Adds the Lightbringer Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9jaGFyYWN0ZXItZWZmZWN0cy9PcmlnaW5hdG9yc0NoYXJhY3RlckVmZmVjdCIsInJlYWxtIjoicG9lMiJ9XQ/3c07b1e4de/OriginatorsCharacterEffect.webp",
-      "link": "https://pathofexile2.com/shop/item/originators-character-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9MaWdodGJyaW5nZXJXaW5ncyJ9XQ/049ed4cb4c/LightbringerWings.png",
+      "link": "https://www.pathofexile.com/shop/item/LightbringerWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾︰雷霆先鋒之翼",
+      "twDesc": "在你的背後附加雷霆先鋒之翼。"
+    },
+    {
+      "english": {
+        "name": "Misery Wings",
+        "description": "Adds the Misery Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9NaXNlcnlXaW5ncyJ9XQ/7312e6546e/MiseryWings.png",
+      "link": "https://www.pathofexile.com/shop/item/MiseryWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾：磨難孽魂之翼",
+      "twDesc": "在你的背後附加磨難孽魂之翼。"
+    },
+    {
+      "english": {
+        "name": "Nightfall Wings",
+        "description": "Adds the Nightfall Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9OaWdodGZhbGxXaW5ncyJ9XQ/2dd2c1c1a2/NightfallWings.png",
+      "link": "https://www.pathofexile.com/shop/item/NightfallWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾：暮黑夜色之翼",
+      "twDesc": "在你的背後附加暮黑夜色之翼。"
+    },
+    {
+      "english": {
+        "name": "Overseer Wings",
+        "description": "Adds the Overseer Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9PdmVyc2VlcldpbmdzIn1d/4bf540f085/OverseerWings.png",
+      "link": "https://www.pathofexile.com/shop/item/OverseerWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾：無私總督之翼",
+      "twDesc": "在你的背後附加無私總督之翼。"
+    },
+    {
+      "english": {
+        "name": "Scavenger Back Attachment",
+        "description": "Adds the Scavenger Back Attachment to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TY2F2ZW5nZXJHcmFuZEJhY2tBdHRhY2htZW50In1d/b6d061900c/ScavengerGrandBackAttachment.png",
+      "link": "https://www.pathofexile.com/shop/item/ScavengerBackAttachment",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾：屠殺清夫之翼",
+      "twDesc": "在你的背後附加屠殺清夫之翼。"
+    },
+    {
+      "english": {
+        "name": "Sin Wings",
+        "description": "Adds the Sin Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TaW5XaW5ncyJ9XQ/40679b4977/SinWings.png",
+      "link": "https://www.pathofexile.com/shop/item/SinWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾：罪．萬惡死翼",
+      "twDesc": "在你的背後附加一個罪．萬惡死翼。"
+    },
+    {
+      "english": {
+        "name": "Siren Wings",
+        "description": "Adds the Siren Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TaXJlbldpbmdzIn1d/4546e24c4a/SirenWings.png",
+      "link": "https://www.pathofexile.com/shop/item/SirenWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾：魑魅海妖之翼",
+      "twDesc": "在你的背後附加魑魅海妖之翼。"
+    },
+    {
+      "english": {
+        "name": "Spirit Warden Cloak",
+        "description": "Adds the Spirit Warden Cloak to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvSHVudHJlc3NTcGlyaXRXYWxrZXJCYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/be49096c8a/HuntressSpiritWalkerBackAttachment.webp",
+      "link": "https://pathofexile2.com/shop/item/spirit-warden-cloak",
       "source": "poe2_normal",
       "kind": "discount",
       "price": {
-        "original": 180,
-        "discount": 135
+        "original": 60,
+        "discount": 45
       },
-      "specialEnd": "2026-12-04T00:00:00+00:00",
-      "twName": "角色特效：開創者",
-      "twDesc": "在你的腰帶上附加開創者角色特效。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：靈魂衛者披風",
+      "twDesc": "在你的背後附加靈魂衛者披風。"
     },
     {
       "english": {
-        "name": "Originator's Herald of Ash Effect",
-        "description": "Replaces the standard effect on a Herald of Ash gem with an Originator's version."
+        "name": "Starfall Wings",
+        "description": "Adds the Starfall Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9PcmlnaW5hdG9yc0hlcmFsZHNvZkFzaCJ9XQ/6f0bb0774a/OriginatorsHeraldsofAsh.png",
-      "link": "https://www.pathofexile.com/shop/item/OriginatorsHeraldofAshEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9CcmlnaHRmYWxsV2luZ3MifV0/d578210a64/BrightfallWings.png",
+      "link": "https://www.pathofexile.com/shop/item/StarfallWings",
       "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾：星空殞落之翼",
+      "twDesc": "在你的背後附加星空殞落之翼。"
+    },
+    {
+      "english": {
+        "name": "Suffering Back Attachment",
+        "description": "Adds the Suffering Back Attachment to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdWZmZXJpbmdXaW5ncyJ9XQ/4673f7a25f/SufferingWings.png",
+      "link": "https://www.pathofexile.com/shop/item/SufferingBackAttachment",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾：苦行罪靈配件",
+      "twDesc": "在你的背後附加苦行罪靈配件。"
+    },
+    {
+      "english": {
+        "name": "Sunprism Wings",
+        "description": "Adds the Sunprism Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdW5wcmlzbVdpbmdzIn1d/8be21ce5f9/SunprismWings.png",
+      "link": "https://www.pathofexile.com/shop/item/SunprismWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾：烈陽稜石之翼",
+      "twDesc": "在你的背後附加烈陽稜石之翼。"
+    },
+    {
+      "english": {
+        "name": "Sunrise Wings",
+        "description": "Adds the Sunrise Wings to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdW5yaXNlV2luZ3MifV0/7bb94dfd82/SunriseWings.png",
+      "link": "https://www.pathofexile.com/shop/item/SunriseWings",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 320,
+        "discount": 240
+      },
+      "twName": "背飾：輝蘊朝陽之翼",
+      "twDesc": "在你的背後附加輝蘊朝陽之翼。"
+    },
+    {
+      "english": {
+        "name": "Witchhunter Crossbow Skin",
+        "description": "Replaces the appearance of a crossbow with the Witchhunter Crossbow."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvV2l0Y2hodW50ZXJDcm9zc2JvdyIsInJlYWxtIjoicG9lMiJ9XQ/8b4f7bde82/WitchhunterCrossbow.webp",
+      "link": "https://pathofexile2.com/shop/item/witchhunter-crossbow-skin",
+      "source": "poe2_variant",
       "kind": "discount",
       "price": {
         "original": 100,
         "discount": 75
       },
-      "twName": "灰燼之捷．開創者",
-      "twDesc": "將技能「灰燼之捷」的特效替換為開創者。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "十字弓外觀：女巫獵人",
+      "twDesc": "將你的十字弓外觀替換為女巫獵人十字弓。"
     },
     {
       "english": {
-        "name": "Silver Marionette Weapon Skin",
-        "description": "Changes the appearance of any equipped Sceptre, Wand, Focus, or Staff to the Silver Marionette Weapon Skin."
+        "name": "Dark Fae Wings",
+        "description": "Adds the Dark Fae Wings to your body armour. Sacred wisps beckon you towards portals, waypoints, area transitions and unique items on the ground."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvTWFyaW9uZXR0ZXNSZXZlbmdlV2VhcG9uU2tpbiIsInJlYWxtIjoicG9lMiJ9XQ/4eb9a6d0c8/MarionettesRevengeWeaponSkin.webp",
-      "link": "https://pathofexile2.com/shop/item/silver-marionette-weapon-skin",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvQmxhY2tGYWVMZWFmV2luZ3MiLCJyZWFsbSI6InBvZTIifV0/f29731dbd5/BlackFaeLeafWings.webp",
+      "link": "https://pathofexile2.com/shop/item/dark-fae-wings",
       "source": "poe2_variant",
       "kind": "discount",
       "price": {
-        "original": 160,
-        "discount": 120
+        "original": 310,
+        "discount": 235
       },
-      "specialEnd": "2026-12-04T00:00:00+00:00",
-      "twName": "武器外觀：白銀縫偶",
-      "twDesc": "將任何已裝備的權杖、法杖、法器、或長杖的武器外觀替換為白銀縫偶。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "幽暗妖精羽翼",
+      "twDesc": "在你的背後附加一個幽暗妖精羽翼。聖潔妖精會呼喚你前往傳送門、傳送點、區域傳送門和地上的傳奇物品。"
     },
     {
       "english": {
-        "name": "Divergence Aura Effect",
-        "description": "Replaces the standard effect on an Aura gem with a divergence version."
+        "name": "Glimmersprite Wings",
+        "description": "Adds the Glimmersprite Wings to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9BdXJhcy9EaXZlcmdlbmNlQXVyYUVmZmVjdCJ9XQ/2d57593bd6/DivergenceAuraEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceAuraEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9HbGltbWVyc3ByaXRlV2luZ3MifV0/15839f5616/GlimmerspriteWings.png",
+      "link": "https://www.pathofexile.com/shop/item/GlimmerspriteWings",
       "source": "poe1",
       "kind": "discount",
       "price": {
-        "original": 125,
-        "discount": 95
+        "original": 310,
+        "discount": 235
       },
-      "twName": "光環效果．異種分歧",
-      "twDesc": "你的光環特效替換為異種分歧。"
+      "twName": "背飾：微熠魂靈之翼",
+      "twDesc": "在你的背後附加微熠魂靈之翼。"
     },
     {
       "english": {
-        "name": "Heritage Aura Effect",
-        "description": "Replaces the standard effect on an Aura gem with a heritage version."
+        "name": "Autumn Fae Wings",
+        "description": "Adds the Autumn Fae Wings to your body armour. Sacred wisps beckon you towards portals, waypoints, area transitions and unique items on the ground."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9BdXJhcy9IZXJpdGFnZUF1cmFFZmZlY3QifV0/0ca48b68a3/HeritageAuraEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageAuraEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 125,
-        "discount": 95
-      },
-      "twName": "光環效果．世代傳承",
-      "twDesc": "你的光環特效替換為世代傳承。"
-    },
-    {
-      "english": {
-        "name": "Wasteland Hourglass Map Device",
-        "description": "Adds a Wasteland Hourglass Map Device decoration to your personal Hideout. Tracks how long it takes to complete maps, and allows you to keep a record of the times you're most proud of."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L0JsYWNrSG91cmdsYXNzTWFwRGV2aWNlIiwicmVhbG0iOiJwb2UyIn1d/98081d45a4/BlackHourglassMapDevice.webp",
-      "link": "https://pathofexile2.com/shop/item/wasteland-hourglass-map-device",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvUmVkRmFlTGVhZldpbmdzIiwicmVhbG0iOiJwb2UyIn1d/b65c0247f8/RedFaeLeafWings.webp",
+      "link": "https://pathofexile2.com/shop/item/autumn-fae-wings",
       "source": "poe2_variant",
       "kind": "discount",
       "price": {
-        "original": 210,
-        "discount": 160
+        "original": 290,
+        "discount": 220
       },
-      "specialEnd": "2026-12-04T00:00:00+00:00",
-      "twName": "裝飾物：廢土沙漏地圖裝置",
-      "twDesc": "為你的藏身處添加一個廢土沙漏地圖裝置。會記錄你完成地圖所花的時間，並允許你保留一個你最驕傲的紀錄。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "秋日妖精羽翼",
+      "twDesc": "在你的背後附加一個秋日妖精羽翼。聖潔妖精會呼喚你前往傳送門、傳送點、區域傳送門和地上的傳奇物品。"
     },
     {
       "english": {
-        "name": "Bronze Marionette Weapon Skin",
-        "description": "Changes the appearance of any equipped Sceptre, Wand, Focus, or Staff to the Bronze Marionette Weapon Skin."
+        "name": "Pale Arbiter of Ash Wings",
+        "description": "Adds the Pale Arbiter of Ash Wings to your character."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvTWFyaW9uZXR0ZXNSZXZlbmdlV2VhcG9uU2tpblBvcmNlbGFpbiIsInJlYWxtIjoicG9lMiJ9XQ/a4bc387d72/MarionettesRevengeWeaponSkinPorcelain.webp",
-      "link": "https://pathofexile2.com/shop/item/bronze-marionette-weapon-skin",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvUGFsZUFyYml0ZXJvZkFzaFdpbmdzIiwicmVhbG0iOiJwb2UyIn1d/179b951f21/PaleArbiterofAshWings.webp",
+      "link": "https://pathofexile2.com/shop/item/pale-arbiter-of-ash-wings",
       "source": "poe2_variant",
       "kind": "discount",
       "price": {
-        "original": 150,
-        "discount": 115
+        "original": 190,
+        "discount": 145
       },
-      "specialEnd": "2026-12-04T00:00:00+00:00",
-      "twName": "武器外觀：黃銅縫偶",
-      "twDesc": "將任何已裝備的權杖、法杖、法器、或長杖的武器外觀替換為黃銅縫偶。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：蒼白灰燼仲裁者之翼",
+      "twDesc": "為你的角色添加蒼白灰燼仲裁者之翼。"
     },
     {
       "english": {
-        "name": "Desert Sands Portal Effect",
-        "description": "Replaces the standard effect on portals you create with the Desert Sands Portal Effect."
+        "name": "Arachnamagus Cloak",
+        "description": "Adds the Arachnamagus Cloak to your body armour. Shoots a golden web when you are stationary that scuttling spiders make home."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9jaGFyYWN0ZXItZWZmZWN0cy9Ib3VyZ2xhc3NQb3J0YWwiLCJyZWFsbSI6InBvZTIifV0/3c31c050e0/HourglassPortal.webp",
-      "link": "https://pathofexile2.com/shop/item/desert-sands-portal-effect",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 150,
-        "discount": 115
-      },
-      "specialEnd": "2026-12-04T00:00:00+00:00",
-      "twName": "時空之門．荒漠飛砂",
-      "twDesc": "此角色的傳送門替換為荒漠飛砂的時空之門。"
-    },
-    {
-      "english": {
-        "name": "Divergence Portal Effect",
-        "description": "Replaces the standard effect on portals you create with the Divergence Portal Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Qb3J0YWxzL0RpdmVyZ2VuY2VQb3J0YWxFZmZlY3QifV0/5e67c8eaf0/DivergencePortalEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergencePortalEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 150,
-        "discount": 115
-      },
-      "twName": "時空之門．異種分歧",
-      "twDesc": "將你所開啟的傳送門替換為異種分歧的時空之門。"
-    },
-    {
-      "english": {
-        "name": "Heritage Portal Effect",
-        "description": "Replaces the standard effect on portals you create with the Heritage Portal Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Qb3J0YWxzL0hlcml0YWdlUG9ydGFsRWZmZWN0In1d/b3ac28f657/HeritagePortalEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritagePortalEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 150,
-        "discount": 115
-      },
-      "twName": "時空之門．世代傳承",
-      "twDesc": "將你所開啟的傳送門替換為世代傳承的時空之門。"
-    },
-    {
-      "english": {
-        "name": "Originator's Weapon Effect",
-        "description": "Imbues a weapon with the Originator's Weapon Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvT3JpZ2luYXRvcnNXZWFwb25FZmZlY3QiLCJyZWFsbSI6InBvZTIifV0/9601cdbceb/OriginatorsWeaponEffect.webp",
-      "link": "https://pathofexile2.com/shop/item/originators-weapon-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvQXJhY2huYW1hZ3VzQmFja0F0dGFjaG1lbnQiLCJyZWFsbSI6InBvZTIifV0/18939aa8c3/ArachnamagusBackAttachment.webp",
+      "link": "https://pathofexile2.com/shop/item/arachnamagus-cloak",
       "source": "poe2_normal",
       "kind": "discount",
       "price": {
+        "original": 360,
+        "discount": 275
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：巨蛛披風",
+      "twDesc": "在你的背後附加巨蛛披風。你靜止時會射出金色蜘蛛網編織蜘蛛的家。"
+    },
+    {
+      "english": {
+        "name": "Arbiter of Ash Wings",
+        "description": "Adds the Arbiter of Ash Wings to your character."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvQXJiaXRlcm9mQXNoV2luZ3MiLCJyZWFsbSI6InBvZTIifV0/642fb97d1f/ArbiterofAshWings.webp",
+      "link": "https://pathofexile2.com/shop/item/arbiter-of-ash-wings",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
+        "original": 170,
+        "discount": 130
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：灰燼仲裁者之翼",
+      "twDesc": "為你的角色添加灰燼仲裁者之翼。"
+    },
+    {
+      "english": {
+        "name": "Infernal Stormborne Back Attachment",
+        "description": "Adds the Infernal Stormborne Back Attachment to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvSW5mZXJuYWxTdG9ybWJvcm5lQmFja0F0dGFjaG1lbnQiLCJyZWFsbSI6InBvZTIifV0/ae27b6b3d2/InfernalStormborneBackAttachment.webp",
+      "link": "https://pathofexile2.com/shop/item/infernal-stormborne-back-attachment",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
+        "original": 85,
+        "discount": 65
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：煉獄起源風暴",
+      "twDesc": "在你的背後附加煉獄起源風暴背飾。"
+    },
+    {
+      "english": {
+        "name": "Fractured Nightmare Back Attachment",
+        "description": "Adds the Fractured Nightmare Back Attachment to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvRnJhY3R1cmVkTmlnaHRtYXJlQmFja0F0dGFjaG1lbnQiLCJyZWFsbSI6InBvZTIifV0/e67fb95f60/FracturedNightmareBackAttachment.webp",
+      "link": "https://pathofexile2.com/shop/item/fractured-nightmare-back-attachment",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
         "original": 150,
         "discount": 115
       },
-      "specialEnd": "2026-12-04T00:00:00+00:00",
-      "twName": "武器特效：開創者",
-      "twDesc": "為武器注入開創者武器特效。"
-    },
-    {
-      "english": {
-        "name": "Originator's Holy Hammers Effect",
-        "description": "Replaces the standard effect on a Holy Hammers gem with an Originator's version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9PcmlnaW5hdG9yc0hvbHlIYW1tZXJzIn1d/24086f55e6/OriginatorsHolyHammers.png",
-      "link": "https://www.pathofexile.com/shop/item/OriginatorsHolyHammersEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 130,
-        "discount": 100
-      },
-      "twName": "神聖之錘．開創者",
-      "twDesc": "將技能「神聖之錘」的特效替換為開創者。"
-    },
-    {
-      "english": {
-        "name": "Originator's Holy Sweep Effect",
-        "description": "Replaces the standard effect on a Holy Sweep gem with an Originator's version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9PcmlnaW5hdG9yc0hvbHlTd2VlcCJ9XQ/52ef87e426/OriginatorsHolySweep.png",
-      "link": "https://www.pathofexile.com/shop/item/OriginatorsHolySweepEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 130,
-        "discount": 100
-      },
-      "twName": "神聖橫掃．開創者",
-      "twDesc": "將技能「神聖橫掃」的特效替換為開創者。"
-    },
-    {
-      "english": {
-        "name": "Originator's Shield of Light Effect",
-        "description": "Replaces the standard effect on a Shield of Light gem with an Originator's version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9PcmlnaW5hdG9yc1NoaWVsZG9mTGlnaHQifV0/a98527f0cd/OriginatorsShieldofLight.png",
-      "link": "https://www.pathofexile.com/shop/item/OriginatorsShieldofLightEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 130,
-        "discount": 100
-      },
-      "twName": "聖光盾擊．開創者",
-      "twDesc": "將技能「聖光盾擊」的特效替換為開創者。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：破裂夢魘",
+      "twDesc": "在你的背後附加破裂夢魘背飾。"
     },
     {
       "english": {
@@ -1049,74 +1996,91 @@
         "original": 130,
         "discount": 100
       },
-      "specialEnd": "2026-12-04T00:00:00+00:00",
+      "specialEnd": "2026-12-08T00:00:00+00:00",
       "twName": "背飾：白銀縫偶",
       "twDesc": "在你的背後附加白銀縫偶背飾。"
     },
     {
       "english": {
-        "name": "Divergence Dash Effect",
-        "description": "Replaces the standard effect on a Dash gem with a divergence version."
+        "name": "Thunderous Stormborne Back Attachment",
+        "description": "Adds the Thunderous Stormborne Back Attachment to your body armour."
       },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZlcmdlbmNlRGFzaEVmZmVjdCJ9XQ/5240eea67d/DivergenceDashEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/DivergenceDashEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 110,
-        "discount": 85
-      },
-      "twName": "幻步．異種分歧",
-      "twDesc": "將技能「幻步」的特效替換為異種分歧。"
-    },
-    {
-      "english": {
-        "name": "Heritage Leap Slam Effect",
-        "description": "Replaces the standard effect on a Leap Slam gem with a heritage version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IZXJpdGFnZUxlYXBTbGFtRWZmZWN0In1d/5c70a97772/HeritageLeapSlamEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageLeapSlamEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 110,
-        "discount": 85
-      },
-      "twName": "躍擊．世代傳承",
-      "twDesc": "將技能「躍擊」的特效替換為世代傳承。"
-    },
-    {
-      "english": {
-        "name": "Heritage Kinetic Blast Effect",
-        "description": "Replaces the standard effect on a Kinetic Blast gem with a heritage version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IZXJpdGFnZUtpbmV0aWNCbGFzdFNraWxsRWZmZWN0In1d/92be0781c1/HeritageKineticBlastSkillEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/HeritageKineticBlastEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 135,
-        "discount": 105
-      },
-      "twName": "力量爆破．世代傳承",
-      "twDesc": "將技能「力量爆破」的特效替換為世代傳承。"
-    },
-    {
-      "english": {
-        "name": "Silver Marionette Character Skin",
-        "description": "Replaces the appearance of your character skin with the silver marionette character skin."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9jaGFyYWN0ZXItZWZmZWN0cy9NYXJpb25ldHRlc1JldmVuZ2VTa2luU2lsdmVyIiwicmVhbG0iOiJwb2UyIn1d/212679867d/MarionettesRevengeSkinSilver.webp",
-      "link": "https://pathofexile2.com/shop/item/silver-marionette-character-skin",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvVGh1bmRlcm91c1N0b3JtYm9ybmVCYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/8d1656f8c5/ThunderousStormborneBackAttachment.webp",
+      "link": "https://pathofexile2.com/shop/item/thunderous-stormborne-back-attachment",
       "source": "poe2_variant",
       "kind": "discount",
       "price": {
         "original": 90,
         "discount": 70
       },
-      "specialEnd": "2026-12-04T00:00:00+00:00",
-      "twName": "角色外觀：白銀縫偶",
-      "twDesc": "將你的角色外觀替換為白銀縫偶。"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：雷湧起源風暴",
+      "twDesc": "在你的背後附加雷湧起源風暴背飾。"
+    },
+    {
+      "english": {
+        "name": "Fractured Dreamer Back Attachment",
+        "description": "Adds the Fractured Dreamer Back Attachment to your body armour."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvRnJhY3R1cmVkRHJlYW1lckJhY2tBdHRhY2htZW50IiwicmVhbG0iOiJwb2UyIn1d/3c1d16bd11/FracturedDreamerBackAttachment.webp",
+      "link": "https://pathofexile2.com/shop/item/fractured-dreamer-back-attachment",
+      "source": "poe2_variant",
+      "kind": "discount",
+      "price": {
+        "original": 165,
+        "discount": 130
+      },
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：破裂幻夢者",
+      "twDesc": "在你的背後附加破裂幻夢者背飾。"
+    },
+    {
+      "english": {
+        "name": "Ethercraft Back Attachment Pack",
+        "description": "Contains the Savage, Enraged, Tranquil and Chaotic Ethercraft Back Attachments."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9FdGhlcmNyYWZ0QmFja0F0dGFjaG1lbnRQYWNrIn1d/740d3feddb/EthercraftBackAttachmentPack.png",
+      "link": "https://www.pathofexile.com/shop/item/EthercraftBackAttachmentPack",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 690,
+        "discount": 580
+      },
+      "twName": "乙太工藝背飾組合包",
+      "twDesc": "包含了背飾：混沌．乙太工藝、鎮靜．乙太工藝、狂怒．乙太工藝和殘暴．乙太工藝。"
+    },
+    {
+      "english": {
+        "name": "Necrolord Wings Bundle",
+        "description": "Contains the Stygian, Celestial, Automaton and default Necrolord Wings (at a discounted price)."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9OZWNyb2xvcmRXaW5nc0J1bmRsZSJ9XQ/ae31270242/NecrolordWingsBundle.png",
+      "link": "https://www.pathofexile.com/shop/item/NecrolordWingsBundle",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 690,
+        "discount": 580
+      },
+      "twName": "亡魂領主之翼組合包",
+      "twDesc": "包含了背飾：亡魂領主、亡魂領主．冥河、亡魂領主．眾星、亡魂領主．機甲、亡魂領主．黎明之翼組合包（這是優惠組合）。"
+    },
+    {
+      "english": {
+        "name": "Necrolord Cloak Bundle",
+        "description": "Contains the Stygian, Celestial, Automaton and default Necrolord Cloaks (at a discounted price)."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9OZWNyb2xvcmRDbG9ha0J1bmRsZSJ9XQ/97b82d57b0/NecrolordCloakBundle.png",
+      "link": "https://www.pathofexile.com/shop/item/NecrolordCloakBundle",
+      "source": "poe1",
+      "kind": "discount",
+      "price": {
+        "original": 530,
+        "discount": 450
+      },
+      "twName": "亡魂領主披風包",
+      "twDesc": "包含了背飾：亡魂領主、亡魂領主．冥河、亡魂領主．眾星、亡魂領主．機甲、亡魂領主．黎明披風組合包（這是優惠組合）。"
     },
     {
       "english": {
@@ -2440,22 +3404,6 @@
     },
     {
       "english": {
-        "name": "Spirit Warden Cloak",
-        "description": "Adds the Spirit Warden Cloak to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvSHVudHJlc3NTcGlyaXRXYWxrZXJCYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/be49096c8a/HuntressSpiritWalkerBackAttachment.webp",
-      "link": "https://pathofexile2.com/shop/item/spirit-warden-cloak",
-      "source": "poe2_new",
-      "kind": "new",
-      "price": {
-        "original": 60,
-        "discount": 60
-      },
-      "twName": "背飾：靈魂衛者披風",
-      "twDesc": "在你的背後附加靈魂衛者披風。"
-    },
-    {
-      "english": {
         "name": "Spirit Warden Cull the Weak Effect",
         "description": "Replaces the standard effect on a Cull the Weak gem with a spirit warden version."
       },
@@ -3333,6 +4281,765 @@
       },
       "twName": "圍城爆發．維里西姆",
       "twDesc": "將技能「圍城爆發」的特效替換為維里西姆特效。"
+    },
+    {
+      "english": {
+        "name": "Sulphurous Gargoyle Wings",
+        "description": "The Sulphurous Gargoyle Wings make you move like a real bat out of hell, leaving a wide trail behind you while you have an active speed boosting buff."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SulphurousGargoyleWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdWxwaHVyb3VzR2FyZ295bGVXaW5ncyJ9XQ/56d4d81851/SulphurousGargoyleWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 245,
+        "original": 320
+      }
+    },
+    {
+      "english": {
+        "name": "Pitch-black Gargoyle Wings",
+        "description": "The Pitch-black Gargoyle Wings make you move like a real bat out of hell, leaving a wide trail behind you while you have an active speed boosting buff."
+      },
+      "link": "https://www.pathofexile.com/shop/item/PitchblackGargoyleWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9QaXRjaEJsYWNrR2FyZ295bGVXaW5ncyJ9XQ/d0439e73a1/PitchBlackGargoyleWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 255,
+        "original": 335
+      }
+    },
+    {
+      "english": {
+        "name": "Alabaster Gargoyle Wings",
+        "description": "The Alabaster Gargoyle Wings make you move like a real bat out of hell, leaving a wide trail behind you while you have an active speed boosting buff."
+      },
+      "link": "https://www.pathofexile.com/shop/item/AlabasterGargoyleWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9BbGFiYXN0ZXJHYXJnb3lsZVdpbmdzIn1d/23973c5877/AlabasterGargoyleWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 260,
+        "original": 340
+      }
+    },
+    {
+      "english": {
+        "name": "Stygian Gargoyle Wings",
+        "description": "The Stygian Gargoyle Wings make you move like a real bat out of hell, leaving a wide trail behind you while you have an active speed boosting buff."
+      },
+      "link": "https://www.pathofexile.com/shop/item/StygianGargoyleWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdHlnaWFuR2FyZ295bGVXaW5ncyJ9XQ/d4505def5e/StygianGargoyleWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 265,
+        "original": 350
+      }
+    },
+    {
+      "english": {
+        "name": "Onyx Oblivion Wings",
+        "description": "Adds the Onyx Oblivion Wings to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/OnyxOblivionWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Pbnl4T2JsaXZpb25XaW5ncyJ9XQ/2e791ee35a/OnyxOblivionWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 230,
+        "original": 310
+      }
+    },
+    {
+      "english": {
+        "name": "Necrotic Wings",
+        "description": "Adds the Necrotic Wings to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/NecroticWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9OZWNyb3RpY1dpbmdzIn1d/46c4e24b9b/NecroticWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 225,
+        "original": 300
+      }
+    },
+    {
+      "english": {
+        "name": "Vampiric Wings",
+        "description": "Adds the Vampiric Wings to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/VampiricWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9WYW1waXJpY1dpbmdzIn1d/edaddf5270/VampiricWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 210,
+        "original": 320
+      }
+    },
+    {
+      "english": {
+        "name": "Myrmidon Cloak",
+        "description": "Adds the Myrmidon Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/MyrmidonCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9NeXJtaWRvbkNsb2FrIn1d/fa34a8a5d2/MyrmidonCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 195,
+        "original": 260
+      }
+    },
+    {
+      "english": {
+        "name": "Nethermancer Cloak",
+        "description": "Adds the Nethermancer Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/NethermancerCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9OZXRoZXJtYW5jZXJDbG9hayJ9XQ/28d82ba142/NethermancerCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 190,
+        "original": 250
+      }
+    },
+    {
+      "english": {
+        "name": "Cerulean Crustacean Back Attachment",
+        "description": "Adds the Cerulean Crustacean Back Attachment to your body armour."
+      },
+      "link": "https://pathofexile2.com/shop/item/cerulean-crustacean-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9DZXJ1bGVhbkNyYWJCYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/cb612cb659/CeruleanCrabBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 190,
+        "original": 250
+      },
+      "twName": "背飾：天藍甲蟹之翼",
+      "twDesc": "在你的背後附加背飾：天藍甲蟹。"
+    },
+    {
+      "english": {
+        "name": "Coral Crustacean Back Attachment",
+        "description": "Adds the Coral Crustacean Back Attachment to your body armour."
+      },
+      "link": "https://pathofexile2.com/shop/item/coral-crustacean-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Db3JhbENyYWJCYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/a841b33307/CoralCrabBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 195,
+        "original": 260
+      },
+      "twName": "背飾：珊瑚甲蟹",
+      "twDesc": "在你的背後附加背飾：珊瑚甲蟹。"
+    },
+    {
+      "english": {
+        "name": "Vulcan Cloak",
+        "description": "Adds the Vulcan Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/VulcanCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9WdWxjYW5DbG9hayJ9XQ/b39be3c08a/VulcanCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 185,
+        "original": 245
+      }
+    },
+    {
+      "english": {
+        "name": "Celestial Emperor Wings",
+        "description": "Adds the Celestial Emperor Wings to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/CelestialEmperorWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9DZWxlc3RpYWxFbXBlcm9yV2luZ3MifV0/d689581c85/CelestialEmperorWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 185,
+        "original": 250
+      }
+    },
+    {
+      "english": {
+        "name": "Balefire Back Attachment",
+        "description": "Adds the Balefire Back Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/BalefireBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9CYWxlZmlyZUJhY2tBdHRhY2htZW50In1d/ff97227a43/BalefireBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 245
+      }
+    },
+    {
+      "english": {
+        "name": "Scavenger Tail Attachment",
+        "description": "Adds the Scavenger Tail Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ScavengerBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TY2F2ZW5nZXJTbWFsbEJhY2tBdHRhY2htZW50In1d/9636b5cb46/ScavengerSmallBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 175,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Overseer Cloak",
+        "description": "Adds the Overseer Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/OverseerBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9PdmVyc2VlclNtYWxsQmFja0F0dGFjaG1lbnQifV0/e1b864320c/OverseerSmallBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 175,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Metal Lute Back Attachment",
+        "description": "Back attachments can be applied in the Cosmetics tab of your Inventory."
+      },
+      "link": "https://pathofexile2.com/shop/item/metal-lute-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9NZXRhbEx1dGVCYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/d6712ada00/MetalLuteBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 170,
+        "original": 230
+      },
+      "twName": "背飾：金屬魯特琴",
+      "twDesc": "在你的背後附加金屬魯特琴背飾。使用藥劑來彈奏魯特琴！"
+    },
+    {
+      "english": {
+        "name": "Black Lute Back Attachment",
+        "description": "Adds the Black Lute Back Attachment to your body armour. Use your flasks to play the lute!"
+      },
+      "link": "https://pathofexile2.com/shop/item/black-lute-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9CbGFja0x1dGVCYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/63a1e392a3/BlackLuteBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 165,
+        "original": 225
+      },
+      "twName": "背飾：黑色魯特琴",
+      "twDesc": "在你的背後附加黑色魯特琴背飾。使用藥劑來彈奏魯特琴！"
+    },
+    {
+      "english": {
+        "name": "Lute Back Attachment",
+        "description": "Adds the Lute Back Attachment to your body armour. Use your flasks to play the lute!"
+      },
+      "link": "https://pathofexile2.com/shop/item/lute-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9MdXRlQmFja0F0dGFjaG1lbnQiLCJyZWFsbSI6InBvZTIifV0/38a275b91b/LuteBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 160,
+        "original": 220
+      },
+      "twName": "背飾：魯特琴",
+      "twDesc": "在你的背後附加魯特琴背飾。使用藥劑來彈奏魯特琴！"
+    },
+    {
+      "english": {
+        "name": "Nightfall Cloak",
+        "description": "Adds the Nightfall Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/NightfallCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9OaWdodGZhbGxDbG9hayJ9XQ/f87fc258de/NightfallCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Deepwater Back Attachment",
+        "description": "Adds the Deepwater Back Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/DeepwaterSmallBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EZWVwd2F0ZXJCYWNrQXR0YWNobWVudCJ9XQ/52c3739028/DeepwaterBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Siren Cloak",
+        "description": "Adds the Siren Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SirenSmallBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TaXJlbkJhY2tBdHRhY2htZW50In1d/1f78633371/SirenBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Sunrise Cloak",
+        "description": "Adds the Sunrise Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SunriseCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdW5yaXNlQ2xvYWsifV0/7299e8b0b7/SunriseCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Innocence Cloak",
+        "description": "Adds the Innocence Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/InnocenceCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Jbm5vY2VuY2VDbG9hayJ9XQ/760a8ed9ca/InnocenceCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 160,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Sin Cloak",
+        "description": "Adds the Sin Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SinCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TaW5DbG9hayJ9XQ/a255448af2/SinCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 160,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Corsair Cloak",
+        "description": "Adds the Corsair Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/CorsairCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Db3JzYWlyQ2xvYWsifV0/0fa7011822/CorsairCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 160,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Necrotic Cloak",
+        "description": "Adds the Necrotic Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/NecroticCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9OZWNyb3RpY0Nsb2FrIn1d/67b259c625/NecroticCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 160,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Seraph Banner Back Attachment",
+        "description": "Adds the Seraph Banner Back Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SeraphBannerBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TZXJhcGhCYW5uZXJCYWNrQXR0YWNobWVudCJ9XQ/16c65451a4/SeraphBannerBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 160,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Angelic Cloak",
+        "description": "Adds the Angelic Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/AngelicCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9BbmdlbGljQ2xvYWsifV0/e6f82f2b32/AngelicCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 160,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Starfall Cloak",
+        "description": "Adds the Starfall Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/StarfallCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9CcmlnaHRmYWxsQ2xvYWsifV0/4262f4a2ad/BrightfallCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Lightbringer Cloak",
+        "description": "Adds the Lightbringer Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/LightbringerCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9MaWdodGJyaW5nZXJDbG9hayJ9XQ/4df1a66e16/LightbringerCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Darkshard Cloak",
+        "description": "Adds the Darkshard Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/DarkshardCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EYXJrc2hhcmRDbG9hayJ9XQ/67ecfa5dd5/DarkshardCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Scourgelord Back Attachment",
+        "description": "Adds the Scourgelord Back Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ScourgelordBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TY291cmdlbG9yZEJhY2tBdHRhY2htZW50In1d/63edb76470/ScourgelordBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Misery Swords Back Attachment",
+        "description": "Adds the Misery Swords Back Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/MiseryCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9NaXNlcnlTd29yZEJhY2tBdHRhY2htZW50In1d/81621a23bd/MiserySwordBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 160,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Suffering Cloak",
+        "description": "Adds the Suffering Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SufferingCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdWZmZXJpbmdTbWFsbEJhY2tBdHRhY2htZW50In1d/ca8250647f/SufferingSmallBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 160,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Divergence Cloak",
+        "description": "Adds the Divergence Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/DivergenceCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EaXZlcmdlbmNlQ2xvYWsifV0/853910d669/DivergenceCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Heritage Cloak",
+        "description": "Adds the Heritage Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/HeritageCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9IZXJpdGFnZUNsb2FrIn1d/e1530738c4/HeritageCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Sunprism Cloak",
+        "description": "Adds the Sunprism Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SunprismCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdW5QcmlzbUNsb2FrIn1d/5d4f56cf95/SunPrismCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 165,
+        "original": 220
+      }
+    },
+    {
+      "english": {
+        "name": "Scourge Commander Back Attachment",
+        "description": "Adds the Scourge Commander Back Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ScourgeCommanderBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Cb25lTGVnaW9uQ29tbWFuZGVyQmFja0F0dGFjaG1lbnQifV0/c1f8cef53e/BoneLegionCommanderBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 160,
+        "original": 210
+      }
+    },
+    {
+      "english": {
+        "name": "Legion Commander Back Attachment",
+        "description": "Adds the Legion Commander Back Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/LegionCommanderBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9MZWdpb25Db21tYW5kZXJCYWNrQXR0YWNobWVudCJ9XQ/08e22f368a/LegionCommanderBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 165,
+        "original": 220
+      }
+    },
+    {
+      "english": {
+        "name": "Botanist's Frenzied Back Attachment",
+        "description": "Adds the Botanist's Frenzied Back Attachment to your body armour. Frenzy Charges attach to a tree that just so happens to be growing out of your back."
+      },
+      "link": "https://www.pathofexile.com/shop/item/BotanistsFrenziedBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9GcmVuemllZFRyZWVCYWNrQXR0YWNobWVudCJ9XQ/ae21a46f91/FrenziedTreeBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 150,
+        "original": 195
+      }
+    },
+    {
+      "english": {
+        "name": "Botanist's Enduring Back Attachment",
+        "description": "Adds the Botanist's Enduring Back Attachment to your body armour. Endurance Charges attach to a tree that just so happens to be growing out of your back."
+      },
+      "link": "https://www.pathofexile.com/shop/item/BotanistsEnduringBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9FbmR1cmluZ1RyZWVCYWNrQXR0YWNobWVudCJ9XQ/f0f6e47c41/EnduringTreeBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 140,
+        "original": 190
+      }
+    },
+    {
+      "english": {
+        "name": "Botanist's Powerful Back Attachment",
+        "description": "Adds the Botanist's Powerful Back Attachment to your body armour. Power Charges attach to a tree that just so happens to be growing out of your back."
+      },
+      "link": "https://www.pathofexile.com/shop/item/BotanistsPowerfulBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Qb3dlcmZ1bFRyZWVCYWNrQXR0YWNobWVudCJ9XQ/4cb0845e6d/PowerfulTreeBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 155,
+        "original": 205
+      }
+    },
+    {
+      "english": {
+        "name": "Illusionist Back Attachment",
+        "description": "Adds the Illusionist Back Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/IllusionistBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9JbGx1c2lvbmlzdEJhY2tBdHRhY2htZW50In1d/996313311b/IllusionistBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 150,
+        "original": 210
+      }
+    },
+    {
+      "english": {
+        "name": "Dreadspire Cloak",
+        "description": "Adds the Dreadspire Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/DreadspireCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EcmVhZHNwaXJlQ2xvYWsifV0/d13c44f0c8/DreadspireCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 150,
+        "original": 210
+      }
+    },
+    {
+      "english": {
+        "name": "Arcane Cloak",
+        "description": "Adds the Arcane Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ArcaneCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9BcmNhbmVDbG9hayJ9XQ/44506d481c/ArcaneCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 150,
+        "original": 210
+      }
+    },
+    {
+      "english": {
+        "name": "Gorgon Back Attachment",
+        "description": "Adds the Gorgon Back Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/GorgonBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Hb3Jnb25CYWNrQXR0YWNobWVudCJ9XQ/259ee1f4a2/GorgonBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 125,
+        "original": 185
+      }
+    },
+    {
+      "english": {
+        "name": "Verdant Cloak",
+        "description": "Adds the Verdant Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/VerdantCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9WZXJkYW50Q2xvYWsifV0/abb3ba2cc0/VerdantCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 130,
+        "original": 190
+      }
+    },
+    {
+      "english": {
+        "name": "Havenwood Cloak",
+        "description": "Adds the Havenwood Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/HavenwoodCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9IYXZlbndvb2RCYWNrQXR0YWNobWVudCJ9XQ/a8fce75080/HavenwoodBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 130,
+        "original": 190
+      }
+    },
+    {
+      "english": {
+        "name": "Darkwood Cloak",
+        "description": "Adds the Darkwood Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/DarkwoodCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EYXJrd29vZENsb2FrIn1d/7f676f8b91/DarkwoodCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 130,
+        "original": 175
+      }
+    },
+    {
+      "english": {
+        "name": "Vaal Orb Cloak",
+        "description": "Adds the Vaal Orb Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/VaalOrbCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9WYWFsT3JiQ2xvYWsifV0/9e226dac51/VaalOrbCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 120,
+        "original": 160
+      }
+    },
+    {
+      "english": {
+        "name": "Jaeger Cloak",
+        "description": "Adds the Jaeger Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/JaegerCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9KYWVnZXJDbG9hayJ9XQ/17ff1c682c/JaegerCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 100,
+        "original": 175
+      }
+    },
+    {
+      "english": {
+        "name": "Rapture Back Attachment",
+        "description": "Adds the Rapture Back Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/RaptureWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9SYXB0dXJlQmFja0F0dGFjaG1lbnQifV0/8f9d68adf9/RaptureBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 100,
+        "original": 150
+      }
+    },
+    {
+      "english": {
+        "name": "Ghoulhunter Back Attachment",
+        "description": "Adds the Ghoulhunter Back Attachment to your character."
+      },
+      "link": "https://pathofexile2.com/shop/item/ghoulhunter-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9XaGl0ZVdpdGNoaHVudGVyQmFja0F0dGFjaG1lbnQiLCJyZWFsbSI6InBvZTIifV0/8f966564eb/WhiteWitchhunterBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 95,
+        "original": 130
+      },
+      "twName": "背飾：活屍獵人",
+      "twDesc": "為你的角色添加活屍獵人背飾。"
+    },
+    {
+      "english": {
+        "name": "Witchhunter Back Attachment",
+        "description": "Adds the Witchhunter Back Attachment to your character."
+      },
+      "link": "https://pathofexile2.com/shop/item/witchhunter-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9XaXRjaGh1bnRlckJhY2tBdHRhY2htZW50IiwicmVhbG0iOiJwb2UyIn1d/72843ff298/WitchhunterBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 115,
+        "original": 150
+      },
+      "twName": "背飾：女巫獵人",
+      "twDesc": "為你的角色添加女巫獵人背飾。"
+    },
+    {
+      "english": {
+        "name": "Goblin Witchdoctor Back Attachment",
+        "description": "Adds the Goblin Witchdoctor Back Attachment to your body armour."
+      },
+      "link": "https://pathofexile2.com/shop/item/goblin-witchdoctor-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Hb2JsaW5XaXRjaERvY3RvckJhY2tBdHRhY2htZW50IiwicmVhbG0iOiJwb2UyIn1d/6f3331c443/GoblinWitchDoctorBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 85,
+        "original": 110
+      },
+      "twName": "背飾：哥布林巫醫",
+      "twDesc": "在你的背後附加哥布林巫醫背飾。"
+    },
+    {
+      "english": {
+        "name": "Goblin Shaman Back Attachment",
+        "description": "Adds the Goblin Shaman Back Attachment to your body armour."
+      },
+      "link": "https://pathofexile2.com/shop/item/goblin-shaman-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Hb2JsaW5TaGFtYW5CYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/814f793e0e/GoblinShamanBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 80,
+        "original": 100
+      },
+      "twName": "背飾：哥布林薩滿",
+      "twDesc": "在你的背後附加哥布林薩滿背飾。"
     }
   ]
 }
