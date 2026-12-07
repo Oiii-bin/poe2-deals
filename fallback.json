@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06 21:15:34",
+  "date": "2026-12-07 09:46:57",
   "items": [
     {
       "english": {
@@ -13,7 +13,9 @@
       "price": {
         "original": 320,
         "discount": 200
-      }
+      },
+      "twName": "背飾：機甲戰士機翼",
+      "twDesc": "在你的背後附加一個機甲戰士機翼。"
     },
     {
       "english": {
@@ -27,7 +29,9 @@
       "price": {
         "original": 320,
         "discount": 200
-      }
+      },
+      "twName": "背飾：浴血衛士羽翼",
+      "twDesc": "在你的背後附加一個浴血衛士羽翼。"
     },
     {
       "english": {
@@ -41,7 +45,9 @@
       "price": {
         "original": 320,
         "discount": 200
-      }
+      },
+      "twName": "背飾：信仰衛士羽翼",
+      "twDesc": "在你的背後附加一個信仰衛士羽翼。"
     },
     {
       "english": {
@@ -55,7 +61,9 @@
       "price": {
         "original": 320,
         "discount": 200
-      }
+      },
+      "twName": "背飾：狂歡小丑之翼",
+      "twDesc": "在你的背後附加狂歡小丑之翼。"
     },
     {
       "english": {
@@ -69,7 +77,9 @@
       "price": {
         "original": 320,
         "discount": 200
-      }
+      },
+      "twName": "背飾：混沌象牙披風",
+      "twDesc": "在你的背後附加一個混沌象牙披風。"
     },
     {
       "english": {
@@ -83,7 +93,9 @@
       "price": {
         "original": 320,
         "discount": 200
-      }
+      },
+      "twName": "背飾：猛獸馴師之翼",
+      "twDesc": "在你的背後附加猛獸馴師之翼。"
     },
     {
       "english": {
@@ -97,7 +109,9 @@
       "price": {
         "original": 320,
         "discount": 200
-      }
+      },
+      "twName": "背飾：荒地勇者羽翼",
+      "twDesc": "在你的背後附加一個荒地勇者羽翼。"
     },
     {
       "english": {
@@ -111,7 +125,9 @@
       "price": {
         "original": 320,
         "discount": 200
-      }
+      },
+      "twName": "背飾：荒野狂徒之翼",
+      "twDesc": "在你的背後附加一個荒野狂徒之翼。"
     },
     {
       "english": {
@@ -125,7 +141,9 @@
       "price": {
         "original": 320,
         "discount": 200
-      }
+      },
+      "twName": "背飾：邊境牧者之翼",
+      "twDesc": "在你的背後附加一個邊境牧者之翼。"
     },
     {
       "english": {
@@ -139,7 +157,9 @@
       "price": {
         "original": 320,
         "discount": 205
-      }
+      },
+      "twName": "背飾：滑翔翼",
+      "twDesc": "在你的背後附加滑翔翼。"
     },
     {
       "english": {
@@ -153,7 +173,9 @@
       "price": {
         "original": 320,
         "discount": 210
-      }
+      },
+      "twName": "背飾：典雅聖權羽翼",
+      "twDesc": "在你的背後附加一個典雅聖權羽翼。"
     },
     {
       "english": {
@@ -167,7 +189,9 @@
       "price": {
         "original": 320,
         "discount": 210
-      }
+      },
+      "twName": "背飾：幻靈神使之翼",
+      "twDesc": "在你的背後附加一個幻靈神使之翼。"
     },
     {
       "english": {
@@ -181,7 +205,9 @@
       "price": {
         "original": 390,
         "discount": 260
-      }
+      },
+      "twName": "背飾：滅世烏翼",
+      "twDesc": "在你的身體護具加上一對滅世烏翼。"
     },
     {
       "english": {
@@ -196,7 +222,9 @@
         "original": 120,
         "discount": 80
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：魔能靈罐",
+      "twDesc": "在你的背後附加魔能靈罐。效果受你當前魔力的百分比影響。"
     },
     {
       "english": {
@@ -210,7 +238,9 @@
       "price": {
         "original": 310,
         "discount": 210
-      }
+      },
+      "twName": "背飾：傲氣獅鷲之翼",
+      "twDesc": "在你的背後附加傲氣獅鷲之翼。"
     },
     {
       "english": {
@@ -224,7 +254,9 @@
       "price": {
         "original": 310,
         "discount": 210
-      }
+      },
+      "twName": "背飾：獅身人面之翼",
+      "twDesc": "在你的背後附加獅身人面之翼。"
     },
     {
       "english": {
@@ -238,7 +270,9 @@
       "price": {
         "original": 335,
         "discount": 230
-      }
+      },
+      "twName": "背飾：聖權戰翼",
+      "twDesc": "在你的背後附加一個聖權戰翼。"
     },
     {
       "english": {
@@ -252,7 +286,9 @@
       "price": {
         "original": 320,
         "discount": 220
-      }
+      },
+      "twName": "背飾：太極．陰邪之翼",
+      "twDesc": "在你的背後附加太極．陰邪之翼。"
     },
     {
       "english": {
@@ -266,7 +302,9 @@
       "price": {
         "original": 320,
         "discount": 220
-      }
+      },
+      "twName": "背飾：怨靈海盜配件",
+      "twDesc": "在你的背後附加一個怨靈海盜配件。"
     },
     {
       "english": {
@@ -280,7 +318,9 @@
       "price": {
         "original": 320,
         "discount": 220
-      }
+      },
+      "twName": "背飾：青娘子翅膀",
+      "twDesc": "在你的背後附加一個青娘子翅膀。"
     },
     {
       "english": {
@@ -294,7 +334,9 @@
       "price": {
         "original": 320,
         "discount": 220
-      }
+      },
+      "twName": "背飾：凜凍寒冰羽翼",
+      "twDesc": "在你的背後附加一個凜凍寒冰羽翼。"
     },
     {
       "english": {
@@ -308,7 +350,9 @@
       "price": {
         "original": 320,
         "discount": 220
-      }
+      },
+      "twName": "背飾：雷霆之翼",
+      "twDesc": "在你的背後附加一個雷霆之翼。"
     },
     {
       "english": {
@@ -322,7 +366,9 @@
       "price": {
         "original": 320,
         "discount": 220
-      }
+      },
+      "twName": "背飾：秘境邪巫之翼",
+      "twDesc": "在你的背後附加一個秘境邪巫之翼。"
     },
     {
       "english": {
@@ -336,7 +382,9 @@
       "price": {
         "original": 320,
         "discount": 220
-      }
+      },
+      "twName": "背飾：淨光羽翼",
+      "twDesc": "在你的背後附加淨光羽翼。"
     },
     {
       "english": {
@@ -350,7 +398,9 @@
       "price": {
         "original": 320,
         "discount": 220
-      }
+      },
+      "twName": "背飾：最終混沌羽翼",
+      "twDesc": "在你的背後附加最終混沌羽翼。"
     },
     {
       "english": {
@@ -364,7 +414,9 @@
       "price": {
         "original": 320,
         "discount": 220
-      }
+      },
+      "twName": "背飾：虛空異觸",
+      "twDesc": "在你的背後附加一個虛空異觸。"
     },
     {
       "english": {
@@ -378,7 +430,9 @@
       "price": {
         "original": 320,
         "discount": 220
-      }
+      },
+      "twName": "背飾：太極．正陽之翼",
+      "twDesc": "在你的背後附加太極．正陽之翼。"
     },
     {
       "english": {
@@ -393,7 +447,9 @@
         "original": 145,
         "discount": 100
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：魔能靈罐．死靈",
+      "twDesc": "在你的背後附加魔能靈罐．死靈。效果受你當前魔力的百分比影響。"
     },
     {
       "english": {
@@ -408,7 +464,9 @@
         "original": 145,
         "discount": 100
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：魔能靈罐．純淨",
+      "twDesc": "在你的背後附加魔能靈罐．純淨。效果受你當前魔力的百分比影響。"
     },
     {
       "english": {
@@ -423,7 +481,9 @@
         "original": 145,
         "discount": 100
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：魔能靈罐．蒸氣龐克",
+      "twDesc": "在你的背後附加魔能靈罐．蒸氣龐克。效果受你當前魔力的百分比影響。"
     },
     {
       "english": {
@@ -437,7 +497,9 @@
       "price": {
         "original": 320,
         "discount": 225
-      }
+      },
+      "twName": "背飾：異變怪人之翼",
+      "twDesc": "在你的背後附加異變怪人之翼。"
     },
     {
       "english": {
@@ -451,7 +513,9 @@
       "price": {
         "original": 320,
         "discount": 225
-      }
+      },
+      "twName": "背飾：科技學家之翼",
+      "twDesc": "在你的背後附加科技學家之翼。"
     },
     {
       "english": {
@@ -466,7 +530,9 @@
         "original": 310,
         "discount": 220
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：工程師偵測儀．鈷藍",
+      "twDesc": "在你的背後附加工程師偵測儀．鈷藍。你撿取的物品在被放到背包前會先掃描。"
     },
     {
       "english": {
@@ -480,7 +546,9 @@
       "price": {
         "original": 640,
         "discount": 460
-      }
+      },
+      "twName": "背飾：天啟預者羽翼",
+      "twDesc": "在你的背後附加一個天啟預者羽翼。"
     },
     {
       "english": {
@@ -494,7 +562,9 @@
       "price": {
         "original": 640,
         "discount": 460
-      }
+      },
+      "twName": "背飾：罪善．救贖之翼",
+      "twDesc": "在你的背後附加一個罪善．救贖之翼。"
     },
     {
       "english": {
@@ -508,7 +578,9 @@
       "price": {
         "original": 640,
         "discount": 460
-      }
+      },
+      "twName": "背飾：異能謎力幻翼",
+      "twDesc": "在你的背後附加一個異能謎力幻翼。"
     },
     {
       "english": {
@@ -523,7 +595,9 @@
         "original": 90,
         "discount": 65
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "十字弓外觀：活屍獵人",
+      "twDesc": "將你的十字弓外觀替換為活屍獵人十字弓。"
     },
     {
       "english": {
@@ -537,7 +611,9 @@
       "price": {
         "original": 325,
         "discount": 235
-      }
+      },
+      "twName": "背飾：命運之意",
+      "twDesc": "在你的背後附加一對命運之意。"
     },
     {
       "english": {
@@ -551,7 +627,9 @@
       "price": {
         "original": 460,
         "discount": 335
-      }
+      },
+      "twName": "背飾：天啟預者披風",
+      "twDesc": "在你的背後附加一個天啟預者披風。"
     },
     {
       "english": {
@@ -565,7 +643,9 @@
       "price": {
         "original": 460,
         "discount": 335
-      }
+      },
+      "twName": "背飾：煉獄帝王披風",
+      "twDesc": "在你的背後附加煉獄帝王披風。"
     },
     {
       "english": {
@@ -579,7 +659,9 @@
       "price": {
         "original": 460,
         "discount": 335
-      }
+      },
+      "twName": "背飾：無極．陰陽披風",
+      "twDesc": "在你的背後附加無極．陰陽披風。"
     },
     {
       "english": {
@@ -594,7 +676,9 @@
         "original": 460,
         "discount": 335
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：絕望魂靈披風",
+      "twDesc": "在你的背後附加絕望魂靈披風。"
     },
     {
       "english": {
@@ -608,7 +692,9 @@
       "price": {
         "original": 460,
         "discount": 335
-      }
+      },
+      "twName": "背飾：榮光奧瑞亞披風",
+      "twDesc": "在你的背後附加一個榮光奧瑞亞披風。"
     },
     {
       "english": {
@@ -622,7 +708,9 @@
       "price": {
         "original": 460,
         "discount": 335
-      }
+      },
+      "twName": "背飾：煉獄浩劫披風",
+      "twDesc": "在你的背後附加煉獄浩劫披風。"
     },
     {
       "english": {
@@ -636,7 +724,9 @@
       "price": {
         "original": 460,
         "discount": 335
-      }
+      },
+      "twName": "背飾：罪善．救贖披風",
+      "twDesc": "在你的背後附加一個罪善．救贖披風。"
     },
     {
       "english": {
@@ -650,7 +740,9 @@
       "price": {
         "original": 460,
         "discount": 335
-      }
+      },
+      "twName": "背飾：魅影幽魂披風",
+      "twDesc": "在你的背後附加一個魅影幽魂披風。"
     },
     {
       "english": {
@@ -664,7 +756,9 @@
       "price": {
         "original": 460,
         "discount": 335
-      }
+      },
+      "twName": "背飾：異能謎力披風",
+      "twDesc": "在你的背後附加一個異能謎力披風。"
     },
     {
       "english": {
@@ -678,7 +772,9 @@
       "price": {
         "original": 460,
         "discount": 335
-      }
+      },
+      "twName": "背飾：傾城暮光披風",
+      "twDesc": "在你的背後附加傾城暮光披風。"
     },
     {
       "english": {
@@ -693,7 +789,9 @@
         "original": 130,
         "discount": 95
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：魔能靈罐．霜寒",
+      "twDesc": "在你的背後附加魔能靈罐．霜寒。效果受你當前魔力的百分比影響。"
     },
     {
       "english": {
@@ -707,7 +805,9 @@
       "price": {
         "original": 640,
         "discount": 470
-      }
+      },
+      "twName": "背飾：煉獄帝王之翼",
+      "twDesc": "在你的背後附加煉獄帝王之翼。"
     },
     {
       "english": {
@@ -721,7 +821,9 @@
       "price": {
         "original": 640,
         "discount": 470
-      }
+      },
+      "twName": "背飾：亞特蘭提斯之翼",
+      "twDesc": "在你的背後附加亞特蘭提斯之翼。"
     },
     {
       "english": {
@@ -735,7 +837,9 @@
       "price": {
         "original": 640,
         "discount": 470
-      }
+      },
+      "twName": "背飾：無極．陰陽之翼",
+      "twDesc": "在你的背後附加無極．陰陽之翼。"
     },
     {
       "english": {
@@ -750,7 +854,9 @@
         "original": 640,
         "discount": 470
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：絕望魂靈之翼",
+      "twDesc": "在你的背後附加絕望魂靈之翼。"
     },
     {
       "english": {
@@ -764,7 +870,9 @@
       "price": {
         "original": 640,
         "discount": 470
-      }
+      },
+      "twName": "背飾：萬物和諧之翼",
+      "twDesc": "在你的背後附加至萬物和諧之翼。"
     },
     {
       "english": {
@@ -778,7 +886,9 @@
       "price": {
         "original": 320,
         "discount": 235
-      }
+      },
+      "twName": "背飾：荒野狩獵蒼翼",
+      "twDesc": "在你的背後附加一個荒野狩獵蒼翼。"
     },
     {
       "english": {
@@ -792,7 +902,9 @@
       "price": {
         "original": 320,
         "discount": 235
-      }
+      },
+      "twName": "背飾：牽魂瘋帽蝶翼",
+      "twDesc": "在你的背後附加一個牽魂瘋帽蝶翼。"
     },
     {
       "english": {
@@ -806,7 +918,9 @@
       "price": {
         "original": 640,
         "discount": 470
-      }
+      },
+      "twName": "背飾：血夜冥約之翼",
+      "twDesc": "在你的背後附加血夜冥約之翼。"
     },
     {
       "english": {
@@ -820,7 +934,9 @@
       "price": {
         "original": 320,
         "discount": 235
-      }
+      },
+      "twName": "背飾：魔幻奇蹟之翼",
+      "twDesc": "在你的背後附加魔幻奇蹟之翼。"
     },
     {
       "english": {
@@ -834,7 +950,9 @@
       "price": {
         "original": 640,
         "discount": 470
-      }
+      },
+      "twName": "背飾：榮光奧瑞亞羽翼",
+      "twDesc": "在你的背後附加一個信仰衛士羽翼羽翼。"
     },
     {
       "english": {
@@ -848,7 +966,9 @@
       "price": {
         "original": 640,
         "discount": 470
-      }
+      },
+      "twName": "背飾：煉獄浩劫死翼",
+      "twDesc": "在你的背後附加煉獄浩劫死翼。"
     },
     {
       "english": {
@@ -862,7 +982,9 @@
       "price": {
         "original": 640,
         "discount": 470
-      }
+      },
+      "twName": "背飾：魅影幽魂之翼",
+      "twDesc": "在你的背後附加一個魅影幽魂之翼。"
     },
     {
       "english": {
@@ -876,7 +998,9 @@
       "price": {
         "original": 640,
         "discount": 470
-      }
+      },
+      "twName": "背飾：奇幻魔術之翼",
+      "twDesc": "在你的背後附加奇幻魔術之翼。"
     },
     {
       "english": {
@@ -890,7 +1014,9 @@
       "price": {
         "original": 640,
         "discount": 470
-      }
+      },
+      "twName": "背飾：傾城暮光之翼",
+      "twDesc": "在你的背後附加傾城暮光之翼。"
     },
     {
       "english": {
@@ -904,7 +1030,9 @@
       "price": {
         "original": 320,
         "discount": 235
-      }
+      },
+      "twName": "背飾：虛空帝王之翼",
+      "twDesc": "在你的背後附加虛空帝王之翼。"
     },
     {
       "english": {
@@ -918,7 +1046,9 @@
       "price": {
         "original": 340,
         "discount": 250
-      }
+      },
+      "twName": "背飾：獵龍幻士之翼",
+      "twDesc": "在你的背後附加一個獵龍幻士之翼。"
     },
     {
       "english": {
@@ -932,7 +1062,9 @@
       "price": {
         "original": 340,
         "discount": 250
-      }
+      },
+      "twName": "背飾：微熠之森飛翼",
+      "twDesc": "在你的背後附加微熠之森飛翼。"
     },
     {
       "english": {
@@ -946,7 +1078,9 @@
       "price": {
         "original": 340,
         "discount": 250
-      }
+      },
+      "twName": "背飾：帝王迷宮幻像",
+      "twDesc": "在你的背後附加帝王迷宮幻像。"
     },
     {
       "english": {
@@ -961,7 +1095,9 @@
         "original": 95,
         "discount": 70
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：混沌起源風暴",
+      "twDesc": "在你的背後附加混沌起源風暴背飾。"
     },
     {
       "english": {
@@ -975,7 +1111,9 @@
       "price": {
         "original": 210,
         "discount": 155
-      }
+      },
+      "twName": "背飾：亡魂領主披風．眾星",
+      "twDesc": "在你的背後附加亡魂領主．眾星披風。"
     },
     {
       "english": {
@@ -989,7 +1127,9 @@
       "price": {
         "original": 460,
         "discount": 340
-      }
+      },
+      "twName": "背飾：亞特蘭提斯披風",
+      "twDesc": "在你的背後附加亞特蘭提斯披風。"
     },
     {
       "english": {
@@ -1003,7 +1143,9 @@
       "price": {
         "original": 460,
         "discount": 340
-      }
+      },
+      "twName": "背飾：萬物和諧披風",
+      "twDesc": "在你的背後附加至萬物和諧披風。"
     },
     {
       "english": {
@@ -1017,7 +1159,9 @@
       "price": {
         "original": 460,
         "discount": 340
-      }
+      },
+      "twName": "背飾：血夜冥約披風",
+      "twDesc": "在你的背後附加血夜冥約披風。"
     },
     {
       "english": {
@@ -1031,7 +1175,9 @@
       "price": {
         "original": 460,
         "discount": 340
-      }
+      },
+      "twName": "背飾：奇幻魔術披風",
+      "twDesc": "在你的背後附加奇幻魔術披風。"
     },
     {
       "english": {
@@ -1045,7 +1191,9 @@
       "price": {
         "original": 310,
         "discount": 230
-      }
+      },
+      "twName": "背飾：黑魔法之翼",
+      "twDesc": "在你的背後附加黑魔法之翼。"
     },
     {
       "english": {
@@ -1059,7 +1207,9 @@
       "price": {
         "original": 310,
         "discount": 230
-      }
+      },
+      "twName": "背飾：血心之翼",
+      "twDesc": "在你的背後附加血心之翼。"
     },
     {
       "english": {
@@ -1073,7 +1223,9 @@
       "price": {
         "original": 310,
         "discount": 230
-      }
+      },
+      "twName": "背飾：暗獄冥河死翼",
+      "twDesc": "在你的背後附加一個暗獄冥河死翼。"
     },
     {
       "english": {
@@ -1087,7 +1239,9 @@
       "price": {
         "original": 310,
         "discount": 230
-      }
+      },
+      "twName": "背飾：聖殿祭祀之翼",
+      "twDesc": "在你的背後附加聖殿祭祀之翼。"
     },
     {
       "english": {
@@ -1102,7 +1256,9 @@
         "original": 350,
         "discount": 260
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：和平喚鴿．鍍鐵",
+      "twDesc": "在你的背後附加和平喚鴿．鍍鐵。當你擊破木桶或開啟保險箱時，一群鍍鐵鴿子會展翅而飛。"
     },
     {
       "english": {
@@ -1117,7 +1273,9 @@
         "original": 295,
         "discount": 220
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "春日妖精羽翼",
+      "twDesc": "在你的背後附加一個春日妖精羽翼。聖潔妖精會呼喚你前往傳送門、傳送點、區域傳送門和地上的傳奇物品。"
     },
     {
       "english": {
@@ -1131,7 +1289,9 @@
       "price": {
         "original": 335,
         "discount": 250
-      }
+      },
+      "twName": "背飾：秘法羽翼",
+      "twDesc": "在你的背後附加秘法羽翼。"
     },
     {
       "english": {
@@ -1146,7 +1306,9 @@
         "original": 335,
         "discount": 250
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：和平喚鴿．鍍銀",
+      "twDesc": "在你的背後附加和平喚鴿．鍍銀。當你擊破木桶或開啟保險箱時，一群鍍銀鴿子會展翅而飛。"
     },
     {
       "english": {
@@ -1160,7 +1322,9 @@
       "price": {
         "original": 375,
         "discount": 280
-      }
+      },
+      "twName": "背飾：霜寒維京",
+      "twDesc": "在你的背後附加霜寒維京。"
     },
     {
       "english": {
@@ -1174,7 +1338,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：綺麗天使光翼",
+      "twDesc": "在你的背後附加綺麗天使光翼。"
     },
     {
       "english": {
@@ -1189,7 +1355,9 @@
         "original": 180,
         "discount": 135
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：巨蛛之翼",
+      "twDesc": "在你的背後附加巨蛛之翼。"
     },
     {
       "english": {
@@ -1204,7 +1372,9 @@
         "original": 120,
         "discount": 90
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：黃銅縫偶",
+      "twDesc": "在你的背後附加黃銅縫偶背飾。"
     },
     {
       "english": {
@@ -1219,7 +1389,9 @@
         "original": 320,
         "discount": 240
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：和平喚鴿．鍍銅",
+      "twDesc": "在你的背後附加和平喚鴿．鍍銅。當你擊破木桶或開啟保險箱時，一群鍍銅鴿子會展翅而飛。"
     },
     {
       "english": {
@@ -1234,7 +1406,9 @@
         "original": 160,
         "discount": 120
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：魔能靈罐．眾星",
+      "twDesc": "在你的背後附加魔能靈罐．眾星。效果受你當前魔力的百分比影響。"
     },
     {
       "english": {
@@ -1249,7 +1423,9 @@
         "original": 180,
         "discount": 135
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：腐蝕灰燼仲裁者之翼",
+      "twDesc": "為你的角色添加腐蝕灰燼仲裁者之翼。"
     },
     {
       "english": {
@@ -1263,7 +1439,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾︰幽暗碎魂之翼",
+      "twDesc": "在你的背後附加幽暗碎魂之翼。"
     },
     {
       "english": {
@@ -1277,7 +1455,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：幽冥深海之翼",
+      "twDesc": "在你的背後附加幽冥深海之翼。"
     },
     {
       "english": {
@@ -1291,7 +1471,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：凶兆惡魔暗翼",
+      "twDesc": "在你的背後附加凶兆惡魔暗翼。"
     },
     {
       "english": {
@@ -1305,7 +1487,9 @@
       "price": {
         "original": 340,
         "discount": 255
-      }
+      },
+      "twName": "背飾：恐怖之刃飛翼",
+      "twDesc": "在你的背後附加恐怖之刃飛翼。"
     },
     {
       "english": {
@@ -1319,7 +1503,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：異種分歧之翼",
+      "twDesc": "在你的背後附加至異種分歧之翼。"
     },
     {
       "english": {
@@ -1334,7 +1520,9 @@
         "original": 280,
         "discount": 210
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：工程師偵測儀．青銅",
+      "twDesc": "在你的背後附加工程師偵測儀．青銅。你撿取的物品在被放到背包前會先掃描。"
     },
     {
       "english": {
@@ -1348,7 +1536,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：赤獄烈炎羽翼",
+      "twDesc": "在你的背後附加一個赤獄烈炎羽翼。"
     },
     {
       "english": {
@@ -1363,7 +1553,9 @@
         "original": 80,
         "discount": 60
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：霜寒起源風暴",
+      "twDesc": "在你的背後附加霜寒起源風暴背飾。"
     },
     {
       "english": {
@@ -1377,7 +1569,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：青焰幽翼",
+      "twDesc": "在你的背後附加一個青焰幽翼。"
     },
     {
       "english": {
@@ -1392,7 +1586,9 @@
         "original": 340,
         "discount": 255
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：和平喚鴿．鍍金",
+      "twDesc": "在你的背後附加和平喚鴿．鍍金。當你擊破木桶或開啟保險箱時，一群鍍金鴿子會展翅而飛。"
     },
     {
       "english": {
@@ -1406,7 +1602,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：世代傳承之翼",
+      "twDesc": "在你的背後附加至世代傳承之翼。"
     },
     {
       "english": {
@@ -1420,7 +1618,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：善．仁慈之翼",
+      "twDesc": "在你的背後附加一個善．仁慈之翼。"
     },
     {
       "english": {
@@ -1434,7 +1634,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾︰雷霆先鋒之翼",
+      "twDesc": "在你的背後附加雷霆先鋒之翼。"
     },
     {
       "english": {
@@ -1448,7 +1650,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：磨難孽魂之翼",
+      "twDesc": "在你的背後附加磨難孽魂之翼。"
     },
     {
       "english": {
@@ -1462,7 +1666,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：暮黑夜色之翼",
+      "twDesc": "在你的背後附加暮黑夜色之翼。"
     },
     {
       "english": {
@@ -1476,7 +1682,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：無私總督之翼",
+      "twDesc": "在你的背後附加無私總督之翼。"
     },
     {
       "english": {
@@ -1490,7 +1698,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：屠殺清夫之翼",
+      "twDesc": "在你的背後附加屠殺清夫之翼。"
     },
     {
       "english": {
@@ -1504,7 +1714,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：罪．萬惡死翼",
+      "twDesc": "在你的背後附加一個罪．萬惡死翼。"
     },
     {
       "english": {
@@ -1518,7 +1730,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：魑魅海妖之翼",
+      "twDesc": "在你的背後附加魑魅海妖之翼。"
     },
     {
       "english": {
@@ -1533,7 +1747,9 @@
         "original": 60,
         "discount": 45
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：靈魂衛者披風",
+      "twDesc": "在你的背後附加靈魂衛者披風。"
     },
     {
       "english": {
@@ -1547,7 +1763,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：星空殞落之翼",
+      "twDesc": "在你的背後附加星空殞落之翼。"
     },
     {
       "english": {
@@ -1561,7 +1779,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：苦行罪靈配件",
+      "twDesc": "在你的背後附加苦行罪靈配件。"
     },
     {
       "english": {
@@ -1575,7 +1795,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：烈陽稜石之翼",
+      "twDesc": "在你的背後附加烈陽稜石之翼。"
     },
     {
       "english": {
@@ -1589,7 +1811,9 @@
       "price": {
         "original": 320,
         "discount": 240
-      }
+      },
+      "twName": "背飾：輝蘊朝陽之翼",
+      "twDesc": "在你的背後附加輝蘊朝陽之翼。"
     },
     {
       "english": {
@@ -1604,7 +1828,9 @@
         "original": 100,
         "discount": 75
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "十字弓外觀：女巫獵人",
+      "twDesc": "將你的十字弓外觀替換為女巫獵人十字弓。"
     },
     {
       "english": {
@@ -1619,7 +1845,9 @@
         "original": 310,
         "discount": 235
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "幽暗妖精羽翼",
+      "twDesc": "在你的背後附加一個幽暗妖精羽翼。聖潔妖精會呼喚你前往傳送門、傳送點、區域傳送門和地上的傳奇物品。"
     },
     {
       "english": {
@@ -1633,7 +1861,9 @@
       "price": {
         "original": 310,
         "discount": 235
-      }
+      },
+      "twName": "背飾：微熠魂靈之翼",
+      "twDesc": "在你的背後附加微熠魂靈之翼。"
     },
     {
       "english": {
@@ -1648,7 +1878,9 @@
         "original": 290,
         "discount": 220
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "秋日妖精羽翼",
+      "twDesc": "在你的背後附加一個秋日妖精羽翼。聖潔妖精會呼喚你前往傳送門、傳送點、區域傳送門和地上的傳奇物品。"
     },
     {
       "english": {
@@ -1663,7 +1895,9 @@
         "original": 190,
         "discount": 145
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：蒼白灰燼仲裁者之翼",
+      "twDesc": "為你的角色添加蒼白灰燼仲裁者之翼。"
     },
     {
       "english": {
@@ -1678,7 +1912,9 @@
         "original": 360,
         "discount": 275
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：巨蛛披風",
+      "twDesc": "在你的背後附加巨蛛披風。你靜止時會射出金色蜘蛛網編織蜘蛛的家。"
     },
     {
       "english": {
@@ -1693,7 +1929,9 @@
         "original": 170,
         "discount": 130
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：灰燼仲裁者之翼",
+      "twDesc": "為你的角色添加灰燼仲裁者之翼。"
     },
     {
       "english": {
@@ -1708,7 +1946,9 @@
         "original": 85,
         "discount": 65
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：煉獄起源風暴",
+      "twDesc": "在你的背後附加煉獄起源風暴背飾。"
     },
     {
       "english": {
@@ -1723,7 +1963,9 @@
         "original": 150,
         "discount": 115
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：破裂夢魘",
+      "twDesc": "在你的背後附加破裂夢魘背飾。"
     },
     {
       "english": {
@@ -1738,7 +1980,9 @@
         "original": 130,
         "discount": 100
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：白銀縫偶",
+      "twDesc": "在你的背後附加白銀縫偶背飾。"
     },
     {
       "english": {
@@ -1753,7 +1997,9 @@
         "original": 90,
         "discount": 70
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：雷湧起源風暴",
+      "twDesc": "在你的背後附加雷湧起源風暴背飾。"
     },
     {
       "english": {
@@ -1768,7 +2014,9 @@
         "original": 165,
         "discount": 130
       },
-      "specialEnd": "2026-12-08T00:00:00+00:00"
+      "specialEnd": "2026-12-08T00:00:00+00:00",
+      "twName": "背飾：破裂幻夢者",
+      "twDesc": "在你的背後附加破裂幻夢者背飾。"
     },
     {
       "english": {
@@ -1782,7 +2030,9 @@
       "price": {
         "original": 690,
         "discount": 580
-      }
+      },
+      "twName": "乙太工藝背飾組合包",
+      "twDesc": "包含了背飾：混沌．乙太工藝、鎮靜．乙太工藝、狂怒．乙太工藝和殘暴．乙太工藝。"
     },
     {
       "english": {
@@ -1796,7 +2046,9 @@
       "price": {
         "original": 690,
         "discount": 580
-      }
+      },
+      "twName": "亡魂領主之翼組合包",
+      "twDesc": "包含了背飾：亡魂領主、亡魂領主．冥河、亡魂領主．眾星、亡魂領主．機甲、亡魂領主．黎明之翼組合包（這是優惠組合）。"
     },
     {
       "english": {
@@ -1810,7 +2062,9 @@
       "price": {
         "original": 530,
         "discount": 450
-      }
+      },
+      "twName": "亡魂領主披風包",
+      "twDesc": "包含了背飾：亡魂領主、亡魂領主．冥河、亡魂領主．眾星、亡魂領主．機甲、亡魂領主．黎明披風組合包（這是優惠組合）。"
     },
     {
       "english": {
@@ -1824,7 +2078,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "集束擲彈．深淵",
+      "twDesc": "將技能「集束擲彈」的特效替換為深淵。"
     },
     {
       "english": {
@@ -1838,7 +2094,9 @@
       "price": {
         "original": 75,
         "discount": 75
-      }
+      },
+      "twName": "爆炸擲彈．深淵",
+      "twDesc": "將技能「爆炸擲彈」的特效替換為深淵。"
     },
     {
       "english": {
@@ -1852,7 +2110,9 @@
       "price": {
         "original": 75,
         "discount": 75
-      }
+      },
+      "twName": "閃光擲彈．深淵",
+      "twDesc": "將技能「閃光擲彈」的特效替換為深淵。"
     },
     {
       "english": {
@@ -1866,7 +2126,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "毒氣擲彈．深淵",
+      "twDesc": "將技能「毒氣擲彈」的特效替換為深淵。"
     },
     {
       "english": {
@@ -1880,7 +2142,9 @@
       "price": {
         "original": 325,
         "discount": 325
-      }
+      },
+      "twName": "深淵擲彈技能特效組合包",
+      "twDesc": "包含了閃光擲彈、燃油擲彈、毒氣擲彈、電流擲彈、爆炸擲彈、和集束擲彈的深淵技能特效（這是優惠組合）。"
     },
     {
       "english": {
@@ -1894,7 +2158,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "燃油擲彈．深淵",
+      "twDesc": "將技能「燃油擲彈」的特效替換為深淵。"
     },
     {
       "english": {
@@ -1908,7 +2174,9 @@
       "price": {
         "original": 70,
         "discount": 70
-      }
+      },
+      "twName": "電流擲彈．深淵",
+      "twDesc": "將技能「電流擲彈」的特效替換為深淵。"
     },
     {
       "english": {
@@ -1922,7 +2190,9 @@
       "price": {
         "original": 110,
         "discount": 110
-      }
+      },
+      "twName": "寒霜爆．絢爛極光",
+      "twDesc": "將技能「寒霜爆」的特效替換為極光。"
     },
     {
       "english": {
@@ -1936,7 +2206,9 @@
       "price": {
         "original": 110,
         "discount": 110
-      }
+      },
+      "twName": "冰川之槍．絢爛極光",
+      "twDesc": "將技能「冰川之槍」的特效替換為極光。"
     },
     {
       "english": {
@@ -1950,7 +2222,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "冰霜之捷．絢爛極光",
+      "twDesc": "將技能「冰霜之捷」的特效替換為極光。"
     },
     {
       "english": {
@@ -1964,7 +2238,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "冰霜射擊．絢爛極光",
+      "twDesc": "將技能「冰霜射擊」的特效替換為極光。"
     },
     {
       "english": {
@@ -1978,7 +2254,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "霜星連擊．絢爛極光",
+      "twDesc": "將技能「霜星連擊」的特效替換為極光。"
     },
     {
       "english": {
@@ -2006,7 +2284,9 @@
       "price": {
         "original": 70,
         "discount": 70
-      }
+      },
+      "twName": "病疫之難．凋落",
+      "twDesc": "將技能「病疫之難」的特效替換為凋落。"
     },
     {
       "english": {
@@ -2020,7 +2300,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "瘟疫．混沌之裔",
+      "twDesc": "將技能「瘟疫」的特效替換為混沌之裔。"
     },
     {
       "english": {
@@ -2034,7 +2316,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "黑暗雕像．混沌之裔",
+      "twDesc": "將技能「黑暗雕像」的特效替換為混沌之裔。"
     },
     {
       "english": {
@@ -2048,7 +2332,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "靈魂吸取．混沌之裔",
+      "twDesc": "將技能「靈魂吸取」的特效替換為混沌之裔。"
     },
     {
       "english": {
@@ -2062,7 +2348,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "咒術枯萎．混沌之裔",
+      "twDesc": "將技能「咒術枯萎」的特效替換為混沌之裔。"
     },
     {
       "english": {
@@ -2076,7 +2364,9 @@
       "price": {
         "original": 300,
         "discount": 300
-      }
+      },
+      "twName": "混沌之裔技能特效組合包",
+      "twDesc": "包含了靈魂吸取．混沌之裔、瘟疫．混沌之裔、黑暗雕像．混沌之裔、咒術枯萎．混沌之裔、和褻瀆儀式．混沌之裔（這是優惠組合）。"
     },
     {
       "english": {
@@ -2090,7 +2380,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "褻瀆儀式．混沌之裔",
+      "twDesc": "將技能「褻瀆儀式」的特效替換為混沌之裔。"
     },
     {
       "english": {
@@ -2104,7 +2396,9 @@
       "price": {
         "original": 50,
         "discount": 50
-      }
+      },
+      "twName": "亡焰咒海神秘寶箱",
+      "twDesc": "收到一個內含亡焰咒海主題商品的神秘寶箱！快去打開充滿驚喜的寶箱吧！"
     },
     {
       "english": {
@@ -2118,7 +2412,9 @@
       "price": {
         "original": 250,
         "discount": 250
-      }
+      },
+      "twName": "亡焰咒海神秘寶箱包",
+      "twDesc": "包含了 5 個亡焰咒海神秘寶箱，每個可隨機獲得 1 個亡焰咒海主題商品。"
     },
     {
       "english": {
@@ -2132,7 +2428,9 @@
       "price": {
         "original": 100,
         "discount": 100
-      }
+      },
+      "twName": "彗星．黑曜石",
+      "twDesc": "將技能「彗星」的特效替換為黑曜石。"
     },
     {
       "english": {
@@ -2146,7 +2444,9 @@
       "price": {
         "original": 320,
         "discount": 320
-      }
+      },
+      "twName": "黑曜石元素技能特效組合包",
+      "twDesc": "包含了彗星、凜冬之眼、寒霜爆、冰牆、冰霜新星，和霜暴的黑曜石技能特效（這是優惠組合）。"
     },
     {
       "english": {
@@ -2160,7 +2460,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "凜冬之眼．黑曜石",
+      "twDesc": "將技能「凜冬之眼」的特效替換為黑曜石。"
     },
     {
       "english": {
@@ -2174,7 +2476,9 @@
       "price": {
         "original": 75,
         "discount": 75
-      }
+      },
+      "twName": "寒霜爆．黑曜石",
+      "twDesc": "將技能「寒霜爆」的特效替換為黑曜石。"
     },
     {
       "english": {
@@ -2188,7 +2492,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "冰牆．黑曜石",
+      "twDesc": "將技能「冰牆」的特效替換為黑曜石。"
     },
     {
       "english": {
@@ -2202,7 +2508,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "冰霜新星．黑曜石",
+      "twDesc": "將技能「冰霜新星」的特效替換為黑曜石。"
     },
     {
       "english": {
@@ -2216,7 +2524,9 @@
       "price": {
         "original": 70,
         "discount": 70
-      }
+      },
+      "twName": "霜暴．黑曜石",
+      "twDesc": "將技能「霜暴」的特效替換為黑曜石。"
     },
     {
       "english": {
@@ -2230,7 +2540,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "集束擲彈．虛幻幽影",
+      "twDesc": "將技能「集束擲彈」的特效替換為虛幻幽影。"
     },
     {
       "english": {
@@ -2244,7 +2556,9 @@
       "price": {
         "original": 370,
         "discount": 370
-      }
+      },
+      "twName": "虛幻幽影擲彈技能特效組合包",
+      "twDesc": "包含了爆炸擲彈、集束擲彈、疾射、烈焰射擊、爆炸箭矢、和攻城炮台的虛幻幽影技能特效（這是優惠組合）。"
     },
     {
       "english": {
@@ -2258,7 +2572,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "爆炸擲彈．虛幻幽影",
+      "twDesc": "將技能「爆炸擲彈」的特效替換為虛幻幽影。"
     },
     {
       "english": {
@@ -2272,7 +2588,9 @@
       "price": {
         "original": 95,
         "discount": 95
-      }
+      },
+      "twName": "爆炸箭矢．虛幻幽影",
+      "twDesc": "將技能「爆炸箭矢」的特效替換為虛幻幽影。"
     },
     {
       "english": {
@@ -2286,7 +2604,9 @@
       "price": {
         "original": 95,
         "discount": 95
-      }
+      },
+      "twName": "烈焰射擊．虛幻幽影",
+      "twDesc": "將技能「烈焰射擊」的特效替換為虛幻幽影。"
     },
     {
       "english": {
@@ -2300,7 +2620,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "疾射．虛幻幽影",
+      "twDesc": "將技能「疾射」的特效替換為虛幻幽影。"
     },
     {
       "english": {
@@ -2314,7 +2636,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "攻城炮台．虛幻幽影",
+      "twDesc": "將技能「火砲砲塔」的特效替換為虛幻幽影。"
     },
     {
       "english": {
@@ -2328,7 +2652,9 @@
       "price": {
         "original": 150,
         "discount": 150
-      }
+      },
+      "twName": "巨熊變形外觀：北極熊",
+      "twDesc": "在你變形成巨熊時，將外觀替換為北極熊。"
     },
     {
       "english": {
@@ -2342,7 +2668,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "集束擲彈．光采聖記",
+      "twDesc": "將技能「集束擲彈」的特效替換為光采聖記。"
     },
     {
       "english": {
@@ -2356,7 +2684,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "爆炸擲彈．光采聖記",
+      "twDesc": "將技能「爆炸擲彈」的特效替換為光采聖記。"
     },
     {
       "english": {
@@ -2370,7 +2700,9 @@
       "price": {
         "original": 75,
         "discount": 75
-      }
+      },
+      "twName": "閃光擲彈．光采聖記",
+      "twDesc": "將技能「閃光擲彈」的特效替換為光采聖記。"
     },
     {
       "english": {
@@ -2398,7 +2730,9 @@
       "price": {
         "original": 320,
         "discount": 320
-      }
+      },
+      "twName": "光彩聖記擲彈技能特效組合包",
+      "twDesc": "包含了閃光擲彈、燃油擲彈、毒氣擲彈、電流擲彈、爆炸擲彈、和集束擲彈的閃光聖記技能特效（這是優惠組合）。"
     },
     {
       "english": {
@@ -2412,7 +2746,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "燃油擲彈．光采聖記",
+      "twDesc": "將技能「燃油擲彈」的特效替換為光采聖記。"
     },
     {
       "english": {
@@ -2440,7 +2776,9 @@
       "price": {
         "original": 50,
         "discount": 50
-      }
+      },
+      "twName": "上古回歸神秘寶箱",
+      "twDesc": "收到一個內含上古回歸主題商品的神秘寶箱！快去打開充滿驚喜的寶箱吧！"
     },
     {
       "english": {
@@ -2454,7 +2792,9 @@
       "price": {
         "original": 250,
         "discount": 250
-      }
+      },
+      "twName": "上古回歸神秘寶箱包",
+      "twDesc": "包含了 5 個上古回歸神秘寶箱，每個可隨機獲得 1 個上古回歸主題商品。"
     },
     {
       "english": {
@@ -2468,7 +2808,9 @@
       "price": {
         "original": 450,
         "discount": 450
-      }
+      },
+      "twName": "聖賢先知護甲組合包",
+      "twDesc": "包含了頭部外觀：聖賢先知、腳部外觀：聖賢先知、手部外觀：聖賢先知、身體外觀：聖賢先知、和角色外觀：聖賢先知（這是優惠組合）。"
     },
     {
       "english": {
@@ -2482,7 +2824,9 @@
       "price": {
         "original": 500,
         "discount": 500
-      }
+      },
+      "twName": "聖賢先知組合包",
+      "twDesc": "包含了聖賢先知護甲套裝、長杖外觀：聖賢先知、升級特效．聖賢先知、和時空之門．聖賢先知（這是優惠組合）。"
     },
     {
       "english": {
@@ -2496,7 +2840,9 @@
       "price": {
         "original": 75,
         "discount": 75
-      }
+      },
+      "twName": "角色外觀：聖賢先知",
+      "twDesc": "將你的角色外觀替換為聖賢先知。"
     },
     {
       "english": {
@@ -2510,7 +2856,9 @@
       "price": {
         "original": 120,
         "discount": 120
-      }
+      },
+      "twName": "升級特效：聖賢先知",
+      "twDesc": "升級時附加聖賢先知特效。"
     },
     {
       "english": {
@@ -2524,7 +2872,9 @@
       "price": {
         "original": 200,
         "discount": 200
-      }
+      },
+      "twName": "時空之門．聖賢先知",
+      "twDesc": "將你所開啟的傳送門替換為聖賢先知的時空之門。"
     },
     {
       "english": {
@@ -2538,7 +2888,9 @@
       "price": {
         "original": 120,
         "discount": 120
-      }
+      },
+      "twName": "長杖外觀：聖賢先知",
+      "twDesc": "將你的長杖外觀替換為聖賢先知。"
     },
     {
       "english": {
@@ -2552,7 +2904,9 @@
       "price": {
         "original": 150,
         "discount": 150
-      }
+      },
+      "twName": "狼人變形外觀：雪豹",
+      "twDesc": "在你變形成狼人時，將外觀替換為雪豹。"
     },
     {
       "english": {
@@ -2566,7 +2920,9 @@
       "price": {
         "original": 430,
         "discount": 430
-      }
+      },
+      "twName": "靈魂衛者護甲組合包",
+      "twDesc": "包含了頭部外觀：靈魂衛者、腳部外觀：靈魂衛者、手部外觀：靈魂衛者、身體外觀：靈魂衛者、和角色外觀：靈魂衛者（這是優惠組合）。"
     },
     {
       "english": {
@@ -2580,7 +2936,9 @@
       "price": {
         "original": 70,
         "discount": 70
-      }
+      },
+      "twName": "彈幕．靈魂衛者",
+      "twDesc": "將技能「彈幕」的特效替換為靈魂衛者。"
     },
     {
       "english": {
@@ -2594,7 +2952,9 @@
       "price": {
         "original": 100,
         "discount": 100
-      }
+      },
+      "twName": "護盾外觀：靈魂衛者",
+      "twDesc": "將你的輕盾外觀替換為靈魂衛者。"
     },
     {
       "english": {
@@ -2608,7 +2968,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "角色外觀：靈魂衛者",
+      "twDesc": "將你的角色外觀替換為靈魂衛者。透過不同階層選擇野性、靈現、原始或聖潔的魂靈主題，或依你最高的屬性自動切換角色外觀。"
     },
     {
       "english": {
@@ -2622,7 +2984,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "撲殺弱者．靈魂衛者",
+      "twDesc": "將技能「撲殺弱者」的特效替換為靈魂衛者。"
     },
     {
       "english": {
@@ -2636,7 +3000,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "脫離戰鬥．靈魂衛者",
+      "twDesc": "將技能「脫離戰鬥」的特效替換為靈魂衛者。"
     },
     {
       "english": {
@@ -2650,7 +3016,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "爆炸長矛．靈魂衛者",
+      "twDesc": "將技能「爆炸長矛」的特效替換為靈魂衛者。"
     },
     {
       "english": {
@@ -2664,7 +3032,9 @@
       "price": {
         "original": 95,
         "discount": 95
-      }
+      },
+      "twName": "冰川之槍．靈魂衛者",
+      "twDesc": "將技能「冰川之槍」的特效替換為靈魂衛者。"
     },
     {
       "english": {
@@ -2678,7 +3048,9 @@
       "price": {
         "original": 580,
         "discount": 580
-      }
+      },
+      "twName": "靈魂衛者瓦爾克拉斯傳奇組合包",
+      "twDesc": "包含了頭部外觀：靈魂衛者、腳部外觀：靈魂衛者、手部外觀：靈魂衛者、身體外觀：靈魂衛者、背飾：靈魂衛者披風、角色外觀：靈魂衛者、升級額外效果：靈魂衛者、時空之門．靈魂衛者、武器外觀：靈魂衛者、護盾外觀：靈魂衛者和靈魂衛者長矛技能特效組合包（這是優惠組合）。"
     },
     {
       "english": {
@@ -2692,7 +3064,9 @@
       "price": {
         "original": 100,
         "discount": 100
-      }
+      },
+      "twName": "升級額外效果：靈魂衛者",
+      "twDesc": "升級時附加靈魂衛者特效。"
     },
     {
       "english": {
@@ -2706,7 +3080,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "閃電長矛．靈魂衛者",
+      "twDesc": "將技能「閃電長矛」的特效替換為靈魂衛者。"
     },
     {
       "english": {
@@ -2720,7 +3096,9 @@
       "price": {
         "original": 180,
         "discount": 180
-      }
+      },
+      "twName": "時空之門．靈魂衛者",
+      "twDesc": "將你所開啟的傳送門替換為靈魂衛者的時空之門。"
     },
     {
       "english": {
@@ -2734,7 +3112,9 @@
       "price": {
         "original": 480,
         "discount": 480
-      }
+      },
+      "twName": "靈魂衛者長矛技能特效組合包",
+      "twDesc": "包含了彈幕、撲殺弱者、脫離戰鬥、爆炸長矛、冰川之槍、風暴之槍、閃電長矛、和勁風蝮蛇之怒的靈魂衛者技能特效（這是優惠組合）。"
     },
     {
       "english": {
@@ -2748,7 +3128,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "風暴之槍．靈魂衛者",
+      "twDesc": "將技能「風暴之槍」的特效替換為靈魂衛者。"
     },
     {
       "english": {
@@ -2762,7 +3144,9 @@
       "price": {
         "original": 100,
         "discount": 100
-      }
+      },
+      "twName": "武器外觀：靈魂衛者",
+      "twDesc": "將你的長矛或長杖外觀替換為靈魂衛者。"
     },
     {
       "english": {
@@ -2776,7 +3160,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "勁風蝮蛇之怒．靈魂衛者",
+      "twDesc": "將技能「勁風蝮蛇之怒」的特效替換為靈魂衛者。"
     },
     {
       "english": {
@@ -2790,7 +3176,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "能量球特效：石拳磐衛",
+      "twDesc": "將你的暴擊、狂怒和耐力球的特效替換為石拳磐衛。"
     },
     {
       "english": {
@@ -2804,7 +3192,9 @@
       "price": {
         "original": 100,
         "discount": 100
-      }
+      },
+      "twName": "閃避翻滾．石拳磐衛",
+      "twDesc": "為你的閃避翻滾添加石拳磐衛特效。"
     },
     {
       "english": {
@@ -2818,7 +3208,9 @@
       "price": {
         "original": 100,
         "discount": 100
-      }
+      },
+      "twName": "崩雷鳴．石拳磐衛",
+      "twDesc": "將技能「崩雷鳴」的特效替換為石拳磐衛。"
     },
     {
       "english": {
@@ -2832,7 +3224,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "寒冰軌跡．石拳磐衛",
+      "twDesc": "將技能「寒冰軌跡」的特效替換為石拳磐衛。"
     },
     {
       "english": {
@@ -2846,7 +3240,9 @@
       "price": {
         "original": 95,
         "discount": 95
-      }
+      },
+      "twName": "冰川之刺．石拳磐衛",
+      "twDesc": "將技能「冰川之刺」的特效替換為石拳磐衛。"
     },
     {
       "english": {
@@ -2860,7 +3256,9 @@
       "price": {
         "original": 95,
         "discount": 95
-      }
+      },
+      "twName": "粉碎之掌．石拳磐衛",
+      "twDesc": "將技能「粉碎之掌」的特效替換為石拳磐衛。"
     },
     {
       "english": {
@@ -2874,7 +3272,9 @@
       "price": {
         "original": 110,
         "discount": 110
-      }
+      },
+      "twName": "風暴之鐘．石拳磐衛",
+      "twDesc": "將技能「風暴之鐘」的特效替換為石拳磐衛。"
     },
     {
       "english": {
@@ -2888,7 +3288,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "跳躍衝擊．石拳磐衛",
+      "twDesc": "將技能「跳躍衝擊」的特效替換為石拳磐衛。"
     },
     {
       "english": {
@@ -2902,7 +3304,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "寒冰波．石拳磐衛",
+      "twDesc": "將技能「寒冰波」的特效替換為石拳磐衛。"
     },
     {
       "english": {
@@ -2916,7 +3320,9 @@
       "price": {
         "original": 100,
         "discount": 100
-      }
+      },
+      "twName": "迴旋擊．石拳磐衛",
+      "twDesc": "將技能「迴旋擊」的特效替換為石拳磐衛。"
     },
     {
       "english": {
@@ -2930,7 +3336,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "破風爆裂．石拳磐衛",
+      "twDesc": "將技能「破風爆裂」的特效替換為石拳磐衛。"
     },
     {
       "english": {
@@ -2944,7 +3352,9 @@
       "price": {
         "original": 500,
         "discount": 500
-      }
+      },
+      "twName": "石拳磐衛護甲組合包",
+      "twDesc": "包含了頭部外觀：石拳磐衛、腳部外觀：石拳磐衛、手部外觀：石拳磐衛、身體外觀：石拳磐衛、和角色外觀：石拳磐衛（這是優惠組合）。"
     },
     {
       "english": {
@@ -2958,7 +3368,9 @@
       "price": {
         "original": 100,
         "discount": 100
-      }
+      },
+      "twName": "角色外觀：石拳磐衛",
+      "twDesc": "將你的角色外觀替換為石拳磐衛。"
     },
     {
       "english": {
@@ -2972,7 +3384,9 @@
       "price": {
         "original": 600,
         "discount": 600
-      }
+      },
+      "twName": "石拳磐衛瓦爾克拉斯傳奇組合包",
+      "twDesc": "包含了頭部外觀：石拳磐衛、腳部外觀：石拳磐衛、手部外觀：石拳磐衛、身體外觀：石拳磐衛、角色外觀：石拳磐衛、能量球特效：石拳磐衛、閃避翻滾．石拳磐衛和石拳磐衛技能特效組合包（這是優惠組合）。"
     },
     {
       "english": {
@@ -2986,7 +3400,9 @@
       "price": {
         "original": 580,
         "discount": 580
-      }
+      },
+      "twName": "石拳磐衛技能特效組合包",
+      "twDesc": "包含了冰川之刺、風暴之鐘、崩雷鳴、跳躍衝擊、破風爆裂、粉碎之掌、寒冰軌跡、寒冰波、和迴旋擊的石拳磐衛技能特效（這是優惠組合）。"
     },
     {
       "english": {
@@ -3000,7 +3416,9 @@
       "price": {
         "original": 70,
         "discount": 70
-      }
+      },
+      "twName": "穿甲彈藥．吸血鬼",
+      "twDesc": "將技能「穿甲彈藥」的特效替換為吸血鬼。"
     },
     {
       "english": {
@@ -3014,7 +3432,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "火砲砲塔．吸血鬼",
+      "twDesc": "將技能「火砲砲塔」的特效替換為吸血鬼。"
     },
     {
       "english": {
@@ -3028,7 +3448,9 @@
       "price": {
         "original": 450,
         "discount": 450
-      }
+      },
+      "twName": "吸血鬼十字弓技能特效組合包",
+      "twDesc": "含有穿甲彈藥、分裂彈藥、高速彈藥、圍城爆發、閃光擲彈、緊急裝填、碎片清除者、迫擊、火砲砲塔、和攻城炮台的吸血鬼技能特效（這是優惠組合）。"
     },
     {
       "english": {
@@ -3042,7 +3464,9 @@
       "price": {
         "original": 30,
         "discount": 30
-      }
+      },
+      "twName": "緊急裝填．吸血鬼",
+      "twDesc": "將技能「緊急裝填」的特效替換為吸血鬼。"
     },
     {
       "english": {
@@ -3056,7 +3480,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "閃光擲彈．吸血鬼",
+      "twDesc": "將技能「閃光擲彈」的特效替換為吸血鬼。"
     },
     {
       "english": {
@@ -3070,7 +3496,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "分裂彈藥．吸血鬼",
+      "twDesc": "將技能「分裂彈藥」的特效替換為吸血鬼。"
     },
     {
       "english": {
@@ -3084,7 +3512,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "高速彈藥．吸血鬼",
+      "twDesc": "將技能「高速彈藥」的特效替換為吸血鬼。"
     },
     {
       "english": {
@@ -3098,7 +3528,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "迫擊砲．吸血鬼",
+      "twDesc": "將技能「迫擊砲」的特效替換為吸血鬼。"
     },
     {
       "english": {
@@ -3112,7 +3544,9 @@
       "price": {
         "original": 25,
         "discount": 25
-      }
+      },
+      "twName": "碎片清除者．吸血鬼",
+      "twDesc": "將技能「碎片清除者」的特效替換為吸血鬼。"
     },
     {
       "english": {
@@ -3126,7 +3560,9 @@
       "price": {
         "original": 90,
         "discount": 90
-      }
+      },
+      "twName": "攻城炮台．吸血鬼",
+      "twDesc": "將技能「攻城炮台」的特效替換為吸血鬼。"
     },
     {
       "english": {
@@ -3140,7 +3576,9 @@
       "price": {
         "original": 95,
         "discount": 95
-      }
+      },
+      "twName": "圍城爆發．吸血鬼",
+      "twDesc": "將技能「圍城爆發」的特效替換為吸血鬼。"
     },
     {
       "english": {
@@ -3154,7 +3592,9 @@
       "price": {
         "original": 70,
         "discount": 70
-      }
+      },
+      "twName": "穿甲彈藥．維里西姆",
+      "twDesc": "將技能「穿甲彈藥」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3168,7 +3608,9 @@
       "price": {
         "original": 120,
         "discount": 120
-      }
+      },
+      "twName": "角色特效：維里西姆",
+      "twDesc": "在你的腰帶上附加角色特效。"
     },
     {
       "english": {
@@ -3182,7 +3624,9 @@
       "price": {
         "original": 600,
         "discount": 600
-      }
+      },
+      "twName": "維里西姆十字弓技能特效組合包",
+      "twDesc": "含有圍城爆發、高速彈藥、分裂彈藥、穿甲彈藥、冰雹彈藥、冰川弩箭、寒冰碎片、永凍弩箭、緊急裝填、毒氣擲彈、燃油擲彈、閃光擲彈、碎片清除者和迫擊砲的維里西姆技能特效（這是優惠組合）。"
     },
     {
       "english": {
@@ -3196,7 +3640,9 @@
       "price": {
         "original": 30,
         "discount": 30
-      }
+      },
+      "twName": "緊急裝填．維里西姆",
+      "twDesc": "將技能「緊急裝填」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3210,7 +3656,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "閃光擲彈．維里西姆",
+      "twDesc": "將技能「閃光擲彈」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3224,7 +3672,9 @@
       "price": {
         "original": 75,
         "discount": 75
-      }
+      },
+      "twName": "分裂彈藥．維里西姆",
+      "twDesc": "將技能「分裂彈藥」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3238,7 +3688,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "毒氣擲彈．維里西姆",
+      "twDesc": "將技能「毒氣擲彈」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3252,7 +3704,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "冰川弩箭．維里西姆",
+      "twDesc": "將技能「冰川弩箭」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3266,7 +3720,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "冰雹彈藥．維里西姆",
+      "twDesc": "將技能「冰雹彈藥」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3280,7 +3736,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "高速彈藥．維里西姆",
+      "twDesc": "將技能「高速彈藥」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3294,7 +3752,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "寒冰碎片．維里西姆",
+      "twDesc": "將技能「寒冰碎片」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3308,7 +3768,9 @@
       "price": {
         "original": 100,
         "discount": 100
-      }
+      },
+      "twName": "升級特效：維里西姆",
+      "twDesc": "升級時增添一個維里西姆特效。"
     },
     {
       "english": {
@@ -3322,7 +3784,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "迫擊砲．維里西姆",
+      "twDesc": "將技能「迫擊砲」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3336,7 +3800,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "燃油擲彈．維里西姆",
+      "twDesc": "將技能「燃油擲彈」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3350,7 +3816,9 @@
       "price": {
         "original": 80,
         "discount": 80
-      }
+      },
+      "twName": "永凍弩箭．維里西姆",
+      "twDesc": "將技能「永凍弩箭」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3364,7 +3832,9 @@
       "price": {
         "original": 30,
         "discount": 30
-      }
+      },
+      "twName": "碎片清除者．維里西姆",
+      "twDesc": "將技能「碎片清除者」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3378,7 +3848,9 @@
       "price": {
         "original": 85,
         "discount": 85
-      }
+      },
+      "twName": "圍城爆發．維里西姆",
+      "twDesc": "將技能「圍城爆發」的特效替換為維里西姆特效。"
     },
     {
       "english": {
@@ -3508,7 +3980,9 @@
       "price": {
         "discount": 190,
         "original": 250
-      }
+      },
+      "twName": "背飾：天藍甲蟹之翼",
+      "twDesc": "在你的背後附加背飾：天藍甲蟹。"
     },
     {
       "english": {
@@ -3521,7 +3995,9 @@
       "price": {
         "discount": 195,
         "original": 260
-      }
+      },
+      "twName": "背飾：珊瑚甲蟹",
+      "twDesc": "在你的背後附加背飾：珊瑚甲蟹。"
     },
     {
       "english": {
@@ -3599,7 +4075,9 @@
       "price": {
         "discount": 170,
         "original": 230
-      }
+      },
+      "twName": "背飾：金屬魯特琴",
+      "twDesc": "在你的背後附加金屬魯特琴背飾。使用藥劑來彈奏魯特琴！"
     },
     {
       "english": {
@@ -3612,7 +4090,9 @@
       "price": {
         "discount": 165,
         "original": 225
-      }
+      },
+      "twName": "背飾：黑色魯特琴",
+      "twDesc": "在你的背後附加黑色魯特琴背飾。使用藥劑來彈奏魯特琴！"
     },
     {
       "english": {
@@ -3625,7 +4105,9 @@
       "price": {
         "discount": 160,
         "original": 220
-      }
+      },
+      "twName": "背飾：魯特琴",
+      "twDesc": "在你的背後附加魯特琴背飾。使用藥劑來彈奏魯特琴！"
     },
     {
       "english": {
@@ -3902,6 +4384,19 @@
     },
     {
       "english": {
+        "name": "Botanist's Powerful Back Attachment",
+        "description": "Adds the Botanist's Powerful Back Attachment to your body armour. Power Charges attach to a tree that just so happens to be growing out of your back."
+      },
+      "link": "https://www.pathofexile.com/shop/item/BotanistsPowerfulBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Qb3dlcmZ1bFRyZWVCYWNrQXR0YWNobWVudCJ9XQ/4cb0845e6d/PowerfulTreeBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 155,
+        "original": 205
+      }
+    },
+    {
+      "english": {
         "name": "Botanist's Frenzied Back Attachment",
         "description": "Adds the Botanist's Frenzied Back Attachment to your body armour. Frenzy Charges attach to a tree that just so happens to be growing out of your back."
       },
@@ -3924,19 +4419,6 @@
       "price": {
         "discount": 140,
         "original": 190
-      }
-    },
-    {
-      "english": {
-        "name": "Botanist's Powerful Back Attachment",
-        "description": "Adds the Botanist's Powerful Back Attachment to your body armour. Power Charges attach to a tree that just so happens to be growing out of your back."
-      },
-      "link": "https://www.pathofexile.com/shop/item/BotanistsPowerfulBackAttachment",
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Qb3dlcmZ1bFRyZWVCYWNrQXR0YWNobWVudCJ9XQ/4cb0845e6d/PowerfulTreeBackAttachment.png",
-      "source": "poe1",
-      "price": {
-        "discount": 155,
-        "original": 205
       }
     },
     {
@@ -4080,7 +4562,9 @@
       "price": {
         "discount": 95,
         "original": 130
-      }
+      },
+      "twName": "背飾：活屍獵人",
+      "twDesc": "為你的角色添加活屍獵人背飾。"
     },
     {
       "english": {
@@ -4093,7 +4577,9 @@
       "price": {
         "discount": 115,
         "original": 150
-      }
+      },
+      "twName": "背飾：女巫獵人",
+      "twDesc": "為你的角色添加女巫獵人背飾。"
     },
     {
       "english": {
@@ -4106,7 +4592,9 @@
       "price": {
         "discount": 85,
         "original": 110
-      }
+      },
+      "twName": "背飾：哥布林巫醫",
+      "twDesc": "在你的背後附加哥布林巫醫背飾。"
     },
     {
       "english": {
@@ -4119,7 +4607,9 @@
       "price": {
         "discount": 80,
         "original": 100
-      }
+      },
+      "twName": "背飾：哥布林薩滿",
+      "twDesc": "在你的背後附加哥布林薩滿背飾。"
     }
   ]
 }
