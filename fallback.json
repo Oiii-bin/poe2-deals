@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11 00:02:25",
+  "date": "2026-12-11 16:20:54",
   "items": [
     {
       "english": {
@@ -5549,11 +5549,11 @@
     },
     {
       "english": {
-        "name": "Sulphite Galvanic Shards Effect",
-        "description": "Replaces the standard effect on a Galvanic Shards gem with a sulphite version."
+        "name": "Sulphite Shockburst Shards Effect",
+        "description": "Replaces the standard effect on a Shockburst Shards gem with a sulphite version."
       },
       "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9TdWxwaGl0ZUdhbHZhbmljU2hhcmRzRWZmZWN0IiwicmVhbG0iOiJwb2UyIn1d/ee068667cb/SulphiteGalvanicShardsEffect.webp",
-      "link": "https://pathofexile2.com/shop/item/sulphite-galvanic-shards-effect",
+      "link": "https://pathofexile2.com/shop/item/sulphite-shockburst-shards-effect",
       "source": "poe2_normal",
       "kind": "discount",
       "price": {
@@ -5561,16 +5561,16 @@
         "discount": 65
       },
       "specialEnd": "2026-12-15T00:00:00+00:00",
-      "twName": "電能碎片．硫酸",
-      "twDesc": "將技能「電能碎片」的特效替換為硫酸。"
+      "twName": "震爆碎片．硫酸",
+      "twDesc": "將技能「震爆碎片」的特效替換為硫酸。"
     },
     {
       "english": {
-        "name": "Thaumaturge's Galvanic Shards Effect",
-        "description": "Replaces the standard effect on a Galvanic Shards gem with a thaumaturge's version."
+        "name": "Thaumaturge's Shockburst Shards Effect",
+        "description": "Replaces the standard effect on a Shockburst Shards gem with a thaumaturge's version."
       },
       "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9UaGF1bWF0dXJnZUdhbHZhbmljU2hhcmRzIiwicmVhbG0iOiJwb2UyIn1d/2771c20763/ThaumaturgeGalvanicShards.webp",
-      "link": "https://pathofexile2.com/shop/item/thaumaturges-galvanic-shards-effect",
+      "link": "https://pathofexile2.com/shop/item/thaumaturges-shockburst-shards-effect",
       "source": "poe2_normal",
       "kind": "discount",
       "price": {
@@ -5578,8 +5578,8 @@
         "discount": 65
       },
       "specialEnd": "2026-12-15T00:00:00+00:00",
-      "twName": "電能碎片．奇術師",
-      "twDesc": "你的電能碎片特效替換為奇術師。"
+      "twName": "震爆碎片．奇術師",
+      "twDesc": "你的震爆碎片特效替換為奇術師。"
     },
     {
       "english": {
@@ -7758,11 +7758,11 @@
     },
     {
       "english": {
-        "name": "Sulphite Shockburst Rounds Effect",
-        "description": "Replaces the standard effect on a Shockburst Rounds gem with a sulphite version."
+        "name": "Sulphite Galvanic Rounds Effect",
+        "description": "Replaces the standard effect on a Galvanic Rounds gem with a sulphite version."
       },
       "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9TdWxwaGl0ZVNob2NrYnVyc3RSb3VuZHNFZmZlY3QiLCJyZWFsbSI6InBvZTIifV0/2628b89b68/SulphiteShockburstRoundsEffect.webp",
-      "link": "https://pathofexile2.com/shop/item/sulphite-shockburst-rounds-effect",
+      "link": "https://pathofexile2.com/shop/item/sulphite-galvanic-rounds-effect",
       "source": "poe2_normal",
       "kind": "discount",
       "price": {
@@ -7770,8 +7770,8 @@
         "discount": 70
       },
       "specialEnd": "2026-12-15T00:00:00+00:00",
-      "twName": "震爆彈藥．硫酸",
-      "twDesc": "將技能「震爆彈藥」的特效替換為硫酸。"
+      "twName": "電能彈藥．硫酸",
+      "twDesc": "將技能「電能彈藥」的特效替換為硫酸。"
     },
     {
       "english": {
@@ -7809,11 +7809,11 @@
     },
     {
       "english": {
-        "name": "Thaumaturge's Shockburst Rounds Effect",
-        "description": "Replaces the standard effect on a Shockburst Rounds gem with a thaumaturge's version."
+        "name": "Thaumaturge's Galvanic Rounds Effect",
+        "description": "Replaces the standard effect on a Galvanic Rounds gem with a thaumaturge's version."
       },
       "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9UaGF1bWF0dXJnZVNob2NrYnVyc3RSb3VuZHMiLCJyZWFsbSI6InBvZTIifV0/01e3f97f4c/ThaumaturgeShockburstRounds.webp",
-      "link": "https://pathofexile2.com/shop/item/thaumaturges-shockburst-rounds-effect",
+      "link": "https://pathofexile2.com/shop/item/thaumaturges-galvanic-rounds-effect",
       "source": "poe2_normal",
       "kind": "discount",
       "price": {
@@ -7821,8 +7821,8 @@
         "discount": 70
       },
       "specialEnd": "2026-12-15T00:00:00+00:00",
-      "twName": "震爆彈藥．奇術師",
-      "twDesc": "你的震爆彈藥特效替換為奇術師。"
+      "twName": "電能彈藥．奇術師",
+      "twDesc": "你的電能彈藥特效替換為奇術師。"
     },
     {
       "english": {
@@ -10129,6 +10129,287 @@
     },
     {
       "english": {
+        "name": "Sulphurous Gargoyle Wings",
+        "description": "The Sulphurous Gargoyle Wings make you move like a real bat out of hell, leaving a wide trail behind you while you have an active speed boosting buff."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SulphurousGargoyleWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdWxwaHVyb3VzR2FyZ295bGVXaW5ncyJ9XQ/56d4d81851/SulphurousGargoyleWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 245,
+        "original": 320
+      }
+    },
+    {
+      "english": {
+        "name": "Pitch-black Gargoyle Wings",
+        "description": "The Pitch-black Gargoyle Wings make you move like a real bat out of hell, leaving a wide trail behind you while you have an active speed boosting buff."
+      },
+      "link": "https://www.pathofexile.com/shop/item/PitchblackGargoyleWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9QaXRjaEJsYWNrR2FyZ295bGVXaW5ncyJ9XQ/d0439e73a1/PitchBlackGargoyleWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 255,
+        "original": 335
+      }
+    },
+    {
+      "english": {
+        "name": "Alabaster Gargoyle Wings",
+        "description": "The Alabaster Gargoyle Wings make you move like a real bat out of hell, leaving a wide trail behind you while you have an active speed boosting buff."
+      },
+      "link": "https://www.pathofexile.com/shop/item/AlabasterGargoyleWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9BbGFiYXN0ZXJHYXJnb3lsZVdpbmdzIn1d/23973c5877/AlabasterGargoyleWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 260,
+        "original": 340
+      }
+    },
+    {
+      "english": {
+        "name": "Stygian Gargoyle Wings",
+        "description": "The Stygian Gargoyle Wings make you move like a real bat out of hell, leaving a wide trail behind you while you have an active speed boosting buff."
+      },
+      "link": "https://www.pathofexile.com/shop/item/StygianGargoyleWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdHlnaWFuR2FyZ295bGVXaW5ncyJ9XQ/d4505def5e/StygianGargoyleWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 265,
+        "original": 350
+      }
+    },
+    {
+      "english": {
+        "name": "Nethermancer Body Armour",
+        "description": "Replaces the appearance of a piece of body armour with the Nethermancer Body Armour. Nearby corpses of slain enemies radiate, allowing you to gather their souls when you walk near. Absorbed souls are contained within an effigy when you die, waiting for you to return and collect them."
+      },
+      "link": "https://pathofexile2.com/shop/item/nethermancer-body-armour",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Cb2R5QXJtb3VyL05ldGhlcm1hbmNlckJvZHlBcm1vdXIiLCJyZWFsbSI6InBvZTIifV0/f18c6127ca/NethermancerBodyArmour.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 200,
+        "original": 270
+      },
+      "twName": "身體外觀：幽冥術士",
+      "twDesc": "將你的身體外觀替換為幽冥術士。附近被擊敗敵人的屍體發散著能量，當你靠近時可以收集它們的靈魂。吸收的靈魂在你死亡時被收納在一個雕像中，等待你返回並收取它們。"
+    },
+    {
+      "english": {
+        "name": "Scourge Commander Body Armour",
+        "description": "Replaces the appearance of a piece of body armour with the Scourge Commander Body Armour. Grants an ability to raise your own demon."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ScourgeCommanderBodyArmour",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Cb2R5QXJtb3VyL0JvbmVMZWdpb25Db21tYW5kZXJCb2R5QXJtb3VyIn1d/3ddc976e83/BoneLegionCommanderBodyArmour.png",
+      "source": "poe1",
+      "price": {
+        "discount": 205,
+        "original": 270
+      }
+    },
+    {
+      "english": {
+        "name": "Legion Commander Body Armour",
+        "description": "Replaces the appearance of a piece of body armour with the Legion Commander Body Armour. Grants an ability to raise your own demon."
+      },
+      "link": "https://www.pathofexile.com/shop/item/LegionCommanderBodyArmour",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Cb2R5QXJtb3VyL0xlZ2lvbkNvbW1hbmRlckJvZHlBcm1vdXIifV0/c7d1266f3e/LegionCommanderBodyArmour.png",
+      "source": "poe1",
+      "price": {
+        "discount": 210,
+        "original": 280
+      }
+    },
+    {
+      "english": {
+        "name": "Sandfish Pet",
+        "description": "This sandfish will accompany you on your travels, swimming through the earth behind you. Feed them a corpse and watch them grow!"
+      },
+      "link": "https://www.pathofexile.com/shop/item/SandfishPet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvUGV0cy9TYW5kd29ybVBldCJ9XQ/fcc9fbd0c4/SandwormPet.png",
+      "source": "poe1",
+      "price": {
+        "discount": 190,
+        "original": 250
+      }
+    },
+    {
+      "english": {
+        "name": "Enraged Sandfish Pet",
+        "description": "This sandfish will accompany you on your travels, swimming through the earth behind you. Feed them a corpse and watch them grow!"
+      },
+      "link": "https://www.pathofexile.com/shop/item/EnragedSandfishPet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvUGV0cy9TYW5kd29ybVBldFJlZCJ9XQ/d79c6fab15/SandwormPetRed.png",
+      "source": "poe1",
+      "price": {
+        "discount": 200,
+        "original": 260
+      }
+    },
+    {
+      "english": {
+        "name": "Tranquil Sandfish Pet",
+        "description": "This sandfish will accompany you on your travels, swimming through the earth behind you. Feed them a corpse and watch them grow!"
+      },
+      "link": "https://www.pathofexile.com/shop/item/TranquilSandfishPet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvUGV0cy9TYW5kd29ybVBldEJsdWUifV0/3c40eb8391/SandwormPetBlue.png",
+      "source": "poe1",
+      "price": {
+        "discount": 205,
+        "original": 270
+      }
+    },
+    {
+      "english": {
+        "name": "Eldritch Royalty Body Armour",
+        "description": "Replaces the appearance of a piece of body armour with the Eldritch Royalty Body Armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/EldritchRoyaltyBodyArmour",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Cb2R5QXJtb3VyL0VsZHJpdGNoUm95YWx0eUJvZHlBcm1vdXIifV0/7942245313/EldritchRoyaltyBodyArmour.png",
+      "source": "poe1",
+      "price": {
+        "discount": 190,
+        "original": 250
+      }
+    },
+    {
+      "english": {
+        "name": "Eldritch Monarch Body Armour",
+        "description": "Replaces the appearance of a piece of body armour with the Eldritch Monarch Body Armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/EldritchMonarchBodyArmour",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Cb2R5QXJtb3VyL0VsZHJpdGNoTW9uYXJjaEJvZHlBcm1vdXIifV0/073088d26c/EldritchMonarchBodyArmour.png",
+      "source": "poe1",
+      "price": {
+        "discount": 205,
+        "original": 270
+      }
+    },
+    {
+      "english": {
+        "name": "Immortal Spirit Body Armour",
+        "description": "Replaces the appearance of a piece of body armour with the Immortal Spirit Body Armour. Its vibrancy changes based on your current percentage of energy shield."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ImmortalSpiritBodyArmour",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Cb2R5QXJtb3VyL0ltbW9ydGFsU3Bpcml0Qm9keUFybW91ciJ9XQ/9f03a54326/ImmortalSpiritBodyArmour.png",
+      "source": "poe1",
+      "price": {
+        "discount": 190,
+        "original": 250
+      }
+    },
+    {
+      "english": {
+        "name": "Immortal Body Body Armour",
+        "description": "Replaces the appearance of a piece of body armour with the Immortal Body Body Armour. Its vibrancy changes based on your current percentage of life."
+      },
+      "link": "https://pathofexile2.com/shop/item/immortal-body-body-armour",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Cb2R5QXJtb3VyL0ltbW9ydGFsQm9keUJvZHlBcm1vdXIiLCJyZWFsbSI6InBvZTIifV0/aad74f8187/ImmortalBodyBodyArmour.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 200,
+        "original": 270
+      },
+      "twName": "身體外觀：永生祭司",
+      "twDesc": "將你的身體外觀替換為永生祭司。它的亮度會根據你當前生命的百分比改變。"
+    },
+    {
+      "english": {
+        "name": "Snowcaller Body Armour",
+        "description": "Replaces the appearance of a piece of body armour with the Snowcaller Body Armour, which causes snow to fall around you."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SnowcallerBodyArmour",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Cb2R5QXJtb3VyL1dpbnRlclBsYXRlQm9keUFybW91ciJ9XQ/265088cd39/WinterPlateBodyArmour.png",
+      "source": "poe1",
+      "price": {
+        "discount": 190,
+        "original": 250
+      }
+    },
+    {
+      "english": {
+        "name": "Ashcaller Body Armour",
+        "description": "Replaces the appearance of a piece of body armour with the Ashcaller Body Armour, which causes ash to fall around you."
+      },
+      "link": "https://www.pathofexile.com/shop/item/AshcallerBodyArmour",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Cb2R5QXJtb3VyL0FzaFBsYXRlQm9keUFybW91ciJ9XQ/b466413b56/AshPlateBodyArmour.png",
+      "source": "poe1",
+      "price": {
+        "discount": 200,
+        "original": 270
+      }
+    },
+    {
+      "english": {
+        "name": "Nethermancer Cloak",
+        "description": "Adds the Nethermancer Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/NethermancerCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9OZXRoZXJtYW5jZXJDbG9hayJ9XQ/28d82ba142/NethermancerCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 190,
+        "original": 250
+      }
+    },
+    {
+      "english": {
+        "name": "Cerulean Crustacean Back Attachment",
+        "description": "Adds the Cerulean Crustacean Back Attachment to your body armour."
+      },
+      "link": "https://pathofexile2.com/shop/item/cerulean-crustacean-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9DZXJ1bGVhbkNyYWJCYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/cb612cb659/CeruleanCrabBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 190,
+        "original": 250
+      },
+      "twName": "背飾：天藍甲蟹之翼",
+      "twDesc": "在你的背後附加背飾：天藍甲蟹。"
+    },
+    {
+      "english": {
+        "name": "Coral Crustacean Back Attachment",
+        "description": "Adds the Coral Crustacean Back Attachment to your body armour."
+      },
+      "link": "https://pathofexile2.com/shop/item/coral-crustacean-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Db3JhbENyYWJCYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/a841b33307/CoralCrabBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 195,
+        "original": 260
+      },
+      "twName": "背飾：珊瑚甲蟹",
+      "twDesc": "在你的背後附加背飾：珊瑚甲蟹。"
+    },
+    {
+      "english": {
+        "name": "Cerulean Crustacean Body Armour",
+        "description": "Replaces the appearance of a piece of body armour with the Cerulean Crustacean Body Armour. A cluster of skittering crabs burst from powerful enemies you kill and march alongside you."
+      },
+      "link": "https://www.pathofexile.com/shop/item/CeruleanCrustaceanBodyArmour",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Cb2R5QXJtb3VyL0NlcnVsZWFuQ3JhYkJvZHlBcm1vdXIifV0/e99bf30f4f/CeruleanCrabBodyArmour.png",
+      "source": "poe1",
+      "price": {
+        "discount": 190,
+        "original": 250
+      }
+    },
+    {
+      "english": {
+        "name": "Coral Crustacean Body Armour",
+        "description": "Replaces the appearance of a piece of body armour with the Coral Crustacean Body Armour. A cluster of skittering crabs burst from powerful enemies you kill and march alongside you."
+      },
+      "link": "https://www.pathofexile.com/shop/item/CoralCrustaceanBodyArmour",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Cb2R5QXJtb3VyL0NvcmFsQ3JhYkJvZHlBcm1vdXIifV0/f0c90a39e6/CoralCrabBodyArmour.png",
+      "source": "poe1",
+      "price": {
+        "discount": 195,
+        "original": 260
+      }
+    },
+    {
+      "english": {
         "name": "Void Emperor Electroswarm Character Effect",
         "description": "The Void Emperor Electroswarm Character Effect surrounds your character with floating jellyfish that become charged with electricity over time and funnel that electricity into your character whenever you use a lightning skill."
       },
@@ -10136,8 +10417,248 @@
       "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvVm9pZEVtcGVyb3JFbGVjdHJvc3dhcm1DaGFyYWN0ZXJFZmZlY3QifV0/506379bda2/VoidEmperorElectroswarmCharacterEffect.png",
       "source": "poe1",
       "price": {
+        "discount": 190,
+        "original": 250
+      }
+    },
+    {
+      "english": {
+        "name": "Siren Electroswarm Character Effect",
+        "description": "The Siren Electroswarm Character Effect surrounds your character with floating jellyfish that become charged with electricity over time and funnel that electricity into your character whenever you use a lightning skill."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SirenElectroswarmCharacterEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvU2lyZW5FbGVjdHJvc3dhcm1DaGFyYWN0ZXJFZmZlY3QifV0/4cb468b5c8/SirenElectroswarmCharacterEffect.png",
+      "source": "poe1",
+      "price": {
+        "discount": 180,
+        "original": 240
+      }
+    },
+    {
+      "english": {
+        "name": "Project Electroswarm Character Effect",
+        "description": "The Project Electroswarm Character Effect surrounds your character with floating jellyfish that become charged with electricity over time and funnel that electricity into your character whenever you use a lightning skill."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ProjectElectroswarmCharacterEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvUHJvamVjdEVsZWN0cm9zd2FybUNoYXJhY3RlckVmZmVjdCJ9XQ/11589e4a66/ProjectElectroswarmCharacterEffect.png",
+      "source": "poe1",
+      "price": {
+        "discount": 180,
+        "original": 235
+      }
+    },
+    {
+      "english": {
+        "name": "Electroswarm Character Effect",
+        "description": "The Electroswarm Character Effect surrounds your character with floating jellyfish that become charged with electricity over time and funnel that electricity into your character whenever you use a lightning skill."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ElectroswarmCharacterEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvRWxlY3Ryb3N3YXJtQ2hhcmFjdGVyRWZmZWN0In1d/af5c33e521/ElectroswarmCharacterEffect.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Cleansed Revelation Blade",
+        "description": "Changes the appearance of any equipped sword to the Cleansed Revelation Blade. The blade has a protective outer layer that shatters as you hit enemies, revealing a core of divine energy."
+      },
+      "link": "https://www.pathofexile.com/shop/item/CleansedRevelationBlade",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vQ2xlYW5zZWRSZXZlbGF0aW9uQmxhZGUifV0/a8b74bcd56/CleansedRevelationBlade.png",
+      "source": "poe1",
+      "price": {
         "discount": 180,
         "original": 250
+      }
+    },
+    {
+      "english": {
+        "name": "Eternal Revelation Blade",
+        "description": "Changes the appearance of any equipped sword to the Eternal Revelation Blade. The blade has a protective outer layer that shatters as you hit enemies, revealing a core of divine energy."
+      },
+      "link": "https://www.pathofexile.com/shop/item/EternalRevelationBlade",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vRXRlcm5hbFJldmVsYXRpb25CbGFkZSJ9XQ/a407e58054/EternalRevelationBlade.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 240
+      }
+    },
+    {
+      "english": {
+        "name": "Defiled Revelation Blade",
+        "description": "Changes the appearance of any equipped sword to the Defiled Revelation Blade. The blade has a protective outer layer that shatters as you hit enemies, revealing a core of divine energy."
+      },
+      "link": "https://www.pathofexile.com/shop/item/DefiledRevelationBlade",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vRGVmaWxlZFJldmVsYXRpb25CbGFkZSJ9XQ/29c7fdd35f/DefiledRevelationBlade.png",
+      "source": "poe1",
+      "price": {
+        "discount": 180,
+        "original": 255
+      }
+    },
+    {
+      "english": {
+        "name": "Metal Lute Back Attachment",
+        "description": "Back attachments can be applied in the Cosmetics tab of your Inventory."
+      },
+      "link": "https://pathofexile2.com/shop/item/metal-lute-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9NZXRhbEx1dGVCYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/d6712ada00/MetalLuteBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 175,
+        "original": 230
+      },
+      "twName": "背飾：金屬魯特琴",
+      "twDesc": "在你的背後附加金屬魯特琴背飾。使用藥劑來彈奏魯特琴！"
+    },
+    {
+      "english": {
+        "name": "Black Lute Back Attachment",
+        "description": "Adds the Black Lute Back Attachment to your body armour. Use your flasks to play the lute!"
+      },
+      "link": "https://pathofexile2.com/shop/item/black-lute-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9CbGFja0x1dGVCYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/63a1e392a3/BlackLuteBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 170,
+        "original": 225
+      },
+      "twName": "背飾：黑色魯特琴",
+      "twDesc": "在你的背後附加黑色魯特琴背飾。使用藥劑來彈奏魯特琴！"
+    },
+    {
+      "english": {
+        "name": "Lute Back Attachment",
+        "description": "Adds the Lute Back Attachment to your body armour. Use your flasks to play the lute!"
+      },
+      "link": "https://pathofexile2.com/shop/item/lute-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9MdXRlQmFja0F0dGFjaG1lbnQiLCJyZWFsbSI6InBvZTIifV0/38a275b91b/LuteBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 165,
+        "original": 220
+      },
+      "twName": "背飾：魯特琴",
+      "twDesc": "在你的背後附加魯特琴背飾。使用藥劑來彈奏魯特琴！"
+    },
+    {
+      "english": {
+        "name": "Scourge Commander Back Attachment",
+        "description": "Adds the Scourge Commander Back Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ScourgeCommanderBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Cb25lTGVnaW9uQ29tbWFuZGVyQmFja0F0dGFjaG1lbnQifV0/c1f8cef53e/BoneLegionCommanderBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 160,
+        "original": 210
+      }
+    },
+    {
+      "english": {
+        "name": "Legion Commander Back Attachment",
+        "description": "Adds the Legion Commander Back Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/LegionCommanderBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9MZWdpb25Db21tYW5kZXJCYWNrQXR0YWNobWVudCJ9XQ/08e22f368a/LegionCommanderBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 165,
+        "original": 220
+      }
+    },
+    {
+      "english": {
+        "name": "Spectral Deathnotch Bow",
+        "description": "Replaces the appearance of a bow with the Spectral Deathnotch Bow. It changes the appearance of your bow, its arrows, and displays arrows notched on your bow based on how many you fired in your last attack."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SpectralDeathnotchBow",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vU3BlY3RyYWxEZWF0aG5vdGNoQm93In1d/a4c7684b06/SpectralDeathnotchBow.png",
+      "source": "poe1",
+      "price": {
+        "discount": 150,
+        "original": 210
+      }
+    },
+    {
+      "english": {
+        "name": "Shadow Deathnotch Bow",
+        "description": "Replaces the appearance of a bow with the Shadow Deathnotch Bow. It changes the appearance of your bow, its arrows, and displays arrows notched on your bow based on how many you fired in your last attack."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ShadowDeathnotchBow",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vU2hhZG93RGVhdGhub3RjaEJvdyJ9XQ/fe28fb1f0d/ShadowDeathnotchBow.png",
+      "source": "poe1",
+      "price": {
+        "discount": 160,
+        "original": 220
+      }
+    },
+    {
+      "english": {
+        "name": "Automaton Deathnotch Bow",
+        "description": "Replaces the appearance of a bow with the Automaton Deathnotch Bow. It changes the appearance of your bow, its arrows, and displays arrows notched on your bow based on how many you fired in your last attack."
+      },
+      "link": "https://www.pathofexile.com/shop/item/AutomatonDeathnotchBow",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vQXV0b21hdG9uRGVhdGhub3RjaEJvdyJ9XQ/ad14d27390/AutomatonDeathnotchBow.png",
+      "source": "poe1",
+      "price": {
+        "discount": 150,
+        "original": 210
+      }
+    },
+    {
+      "english": {
+        "name": "Arcane Deathnotch Bow",
+        "description": "Replaces the appearance of a bow with the Arcane Deathnotch Bow. It changes the appearance of your bow, its arrows, and displays arrows notched on your bow based on how many you fired in your last attack."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ArcaneDeathnotchBow",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vQXJjYW5lRGVhdGhub3RjaEJvdyJ9XQ/6885232b7a/ArcaneDeathnotchBow.png",
+      "source": "poe1",
+      "price": {
+        "discount": 155,
+        "original": 220
+      }
+    },
+    {
+      "english": {
+        "name": "Botanist's Powerful Back Attachment",
+        "description": "Adds the Botanist's Powerful Back Attachment to your body armour. Power Charges attach to a tree that just so happens to be growing out of your back."
+      },
+      "link": "https://www.pathofexile.com/shop/item/BotanistsPowerfulBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Qb3dlcmZ1bFRyZWVCYWNrQXR0YWNobWVudCJ9XQ/4cb0845e6d/PowerfulTreeBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 155,
+        "original": 205
+      }
+    },
+    {
+      "english": {
+        "name": "Botanist's Frenzied Back Attachment",
+        "description": "Adds the Botanist's Frenzied Back Attachment to your body armour. Frenzy Charges attach to a tree that just so happens to be growing out of your back."
+      },
+      "link": "https://www.pathofexile.com/shop/item/BotanistsFrenziedBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9GcmVuemllZFRyZWVCYWNrQXR0YWNobWVudCJ9XQ/ae21a46f91/FrenziedTreeBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 150,
+        "original": 195
+      }
+    },
+    {
+      "english": {
+        "name": "Botanist's Enduring Back Attachment",
+        "description": "Adds the Botanist's Enduring Back Attachment to your body armour. Endurance Charges attach to a tree that just so happens to be growing out of your back."
+      },
+      "link": "https://www.pathofexile.com/shop/item/BotanistsEnduringBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9FbmR1cmluZ1RyZWVCYWNrQXR0YWNobWVudCJ9XQ/f0f6e47c41/EnduringTreeBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 145,
+        "original": 190
       }
     },
     {
@@ -10149,21 +10670,790 @@
       "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Qb3J0YWxzL1JlZ2FsU2hhcmRib3VuZFBvcnRhbEVmZmVjdCJ9XQ/4d95b905ee/RegalShardboundPortalEffect.png",
       "source": "poe1",
       "price": {
-        "discount": 140,
+        "discount": 145,
         "original": 190
       }
     },
     {
       "english": {
-        "name": "Void Emperor Armour Pack",
-        "description": "Contains the Void Emperor Body Armour, Helmet, Boots and Gloves armour skins (at a discounted price)."
+        "name": "Demonic Shardbound Portal Effect",
+        "description": "The Demonic Shardbound Portal pulses hypnotically and scans nearby players to make sure they're suitable for entry."
       },
-      "link": "https://www.pathofexile.com/shop/item/CorruptedEmperorArmourPack",
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvVm9pZEVtcGVyb3JBcm1vdXIifV0/7c331f431b/VoidEmperorArmour.png",
+      "link": "https://www.pathofexile.com/shop/item/DemonicShardboundPortalEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Qb3J0YWxzL0RlbW9uaWNTaGFyZGJvdW5kUG9ydGFsRWZmZWN0In1d/2693cc6bf5/DemonicShardboundPortalEffect.png",
       "source": "poe1",
       "price": {
-        "discount": 300,
-        "original": 420
+        "discount": 130,
+        "original": 175
+      }
+    },
+    {
+      "english": {
+        "name": "Divine Shardbound Portal Effect",
+        "description": "The Divine Shardbound Portal pulses hypnotically and scans nearby players to make sure they're suitable for entry."
+      },
+      "link": "https://www.pathofexile.com/shop/item/DivineShardboundPortalEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Qb3J0YWxzL0RpdmluZVNoYXJkYm91bmRQb3J0YWxFZmZlY3QifV0/52f78da45d/DivineShardboundPortalEffect.png",
+      "source": "poe1",
+      "price": {
+        "discount": 135,
+        "original": 180
+      }
+    },
+    {
+      "english": {
+        "name": "Azure Shardbound Portal Effect",
+        "description": "The Azure Shardbound Portal pulses hypnotically and scans nearby players to make sure they're suitable for entry."
+      },
+      "link": "https://www.pathofexile.com/shop/item/AzureShardboundPortalEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Qb3J0YWxzL0F6dXJlU2hhcmRib3VuZFBvcnRhbEVmZmVjdCJ9XQ/16fa030f0e/AzureShardboundPortalEffect.png",
+      "source": "poe1",
+      "price": {
+        "discount": 125,
+        "original": 170
+      }
+    },
+    {
+      "english": {
+        "name": "Goblin Witchdoctor Weapon Skin",
+        "description": "Replaces the appearance of a Spear, Shield, Buckler, Bow or Quiver with the Goblin Witchdoctor Weapon Skin."
+      },
+      "link": "https://pathofexile2.com/shop/item/goblin-witchdoctor-weapon-skin",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vR29ibGluV2l0Y2hkb2N0b3JXZWFwb25Ta2luIiwicmVhbG0iOiJwb2UyIn1d/1c6ab051b0/GoblinWitchdoctorWeaponSkin.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 135,
+        "original": 175
+      },
+      "twName": "武器外觀：哥布林巫醫",
+      "twDesc": "將你的長矛、盾牌、輕盾、弓或箭袋外觀替換為哥布林巫醫武器外觀。"
+    },
+    {
+      "english": {
+        "name": "Goblin Shaman Weapon Skin",
+        "description": "Replaces the appearance of a Spear, Shield, Buckler, Bow or Quiver with the Goblin Shaman Weapon Skin."
+      },
+      "link": "https://pathofexile2.com/shop/item/goblin-shaman-weapon-skin",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vR29ibGluU2hhbWFuV2VhcG9uU2tpbiIsInJlYWxtIjoicG9lMiJ9XQ/cb215eba1d/GoblinShamanWeaponSkin.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 125,
+        "original": 160
+      },
+      "twName": "武器外觀：哥布林薩滿",
+      "twDesc": "將你的長矛、盾牌、輕盾、弓或箭袋外觀替換為哥布林薩滿武器外觀。"
+    },
+    {
+      "english": {
+        "name": "Black Hole Rare Finisher Effect",
+        "description": "Imbues a weapon with a Black Hole Rare Finisher Effect. It amplifies the deaths of Rare Monsters you kill."
+      },
+      "link": "https://www.pathofexile.com/shop/item/BlackHoleRareFinisherEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vQmxhY2tIb2xlT25LaWxsRWZmZWN0In1d/b9a8e8bf26/BlackHoleOnKillEffect.png",
+      "source": "poe1",
+      "price": {
+        "discount": 125,
+        "original": 160
+      }
+    },
+    {
+      "english": {
+        "name": "Anchor Drop Rare Finisher Effect",
+        "description": "Imbues a weapon with an Anchor Drop Rare Finisher Effect. It amplifies the deaths of Rare Monsters you kill."
+      },
+      "link": "https://www.pathofexile.com/shop/item/AnchorDropRareFinisherEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vQW5jaG9yRHJvcG9uS2lsbEVmZmVjdCJ9XQ/98b507b2c2/AnchorDroponKillEffect.png",
+      "source": "poe1",
+      "price": {
+        "discount": 110,
+        "original": 145
+      }
+    },
+    {
+      "english": {
+        "name": "Necrotic Flames Rare Finisher Effect",
+        "description": "Imbues a weapon with a Necrotic Flames Rare Finisher Effect to any weapon. It amplifies the deaths of Rare Monsters you kill."
+      },
+      "link": "https://www.pathofexile.com/shop/item/NecroticFlamesRareFinisherEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vTmVjcm90aWNGbGFtZXNSYXJlRmluaXNoZXJFZmZlY3QifV0/f1f86ccf5a/NecroticFlamesRareFinisherEffect.png",
+      "source": "poe1",
+      "price": {
+        "discount": 110,
+        "original": 145
+      }
+    },
+    {
+      "english": {
+        "name": "Ashcaller Helmet",
+        "description": "Replaces the appearance of a piece of headgear with the Ashcaller Helmet."
+      },
+      "link": "https://www.pathofexile.com/shop/item/AshcallerHelmet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0FzaFBsYXRlSGVsbWV0In1d/40fa575874/AshPlateHelmet.png",
+      "source": "poe1",
+      "price": {
+        "discount": 105,
+        "original": 135
+      }
+    },
+    {
+      "english": {
+        "name": "Snowcaller Helmet",
+        "description": "Replaces the appearance of a piece of headgear with the Snowcaller Helmet."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SnowcallerHelmet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL1dpbnRlclBsYXRlSGVsbWV0In1d/5a7cea45d1/WinterPlateHelmet.png",
+      "source": "poe1",
+      "price": {
+        "discount": 100,
+        "original": 130
+      }
+    },
+    {
+      "english": {
+        "name": "Consuming Tentacle Rare Finisher Effect",
+        "description": "Imbues a weapon with a Consuming Tentacle Rare Finisher Effect. It amplifies the deaths of Rare Monsters you kill."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ConsumingTentacleRareFinisherEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vVGVudGFjbGVDb25zdW1lT25LaWxsIn1d/690e3b25f2/TentacleConsumeOnKill.png",
+      "source": "poe1",
+      "price": {
+        "discount": 105,
+        "original": 135
+      }
+    },
+    {
+      "english": {
+        "name": "Nethermancer Helmet",
+        "description": "Replaces the appearance of a piece of headgear with the Nethermancer Helmet. Changes the default enemy health bar with one fit for a nethermancer."
+      },
+      "link": "https://pathofexile2.com/shop/item/nethermancer-helmet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL05ldGhlcm1hbmNlckhlbG1ldCIsInJlYWxtIjoicG9lMiJ9XQ/0623bd046f/NethermancerHelmet.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 100,
+        "original": 130
+      },
+      "twName": "頭部外觀：幽冥術士",
+      "twDesc": "將你的頭部外觀替換為幽冥術士。把敵人的生命條替換為幽冥術士的版本。"
+    },
+    {
+      "english": {
+        "name": "Eldritch Monarch Helmet",
+        "description": "Replaces the appearance of a piece of headgear with the Eldritch Monarch Helmet. It displays a rune of sovereignty above you that improves the more auras you have affecting you."
+      },
+      "link": "https://www.pathofexile.com/shop/item/EldritchMonarchHelmet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0VsZHJpdGNoTW9uYXJjaEhlbG1ldCJ9XQ/05e0dacf60/EldritchMonarchHelmet.png",
+      "source": "poe1",
+      "price": {
+        "discount": 105,
+        "original": 135
+      }
+    },
+    {
+      "english": {
+        "name": "Eldritch Royalty Helmet",
+        "description": "Replaces the appearance of a piece of headgear with the Eldritch Royalty Helmet. It displays a rune of sovereignty above you that improves the more auras you have affecting you."
+      },
+      "link": "https://www.pathofexile.com/shop/item/EldritchRoyaltyHelmet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0VsZHJpdGNoUm95YWx0eUhlbG1ldCJ9XQ/093c1cafbc/EldritchRoyaltyHelmet.png",
+      "source": "poe1",
+      "price": {
+        "discount": 100,
+        "original": 130
+      }
+    },
+    {
+      "english": {
+        "name": "Cerulean Crustacean Helmet",
+        "description": "Replaces the appearance of a piece of headgear with the Cerulean Crustacean Helmet."
+      },
+      "link": "https://www.pathofexile.com/shop/item/CeruleanCrustaceanHelmet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0NlcnVsZWFuQ3JhYkhlbG1ldCJ9XQ/779efb4db1/CeruleanCrabHelmet.png",
+      "source": "poe1",
+      "price": {
+        "discount": 100,
+        "original": 130
+      }
+    },
+    {
+      "english": {
+        "name": "Coral Crustacean Helmet",
+        "description": "Replaces the appearance of a piece of headgear with the Coral Crustacean Helmet."
+      },
+      "link": "https://www.pathofexile.com/shop/item/CoralCrustaceanHelmet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0NvcmFsQ3JhYkhlbG1ldCJ9XQ/3b511caf03/CoralCrabHelmet.png",
+      "source": "poe1",
+      "price": {
+        "discount": 105,
+        "original": 135
+      }
+    },
+    {
+      "english": {
+        "name": "Ghoulhunter Back Attachment",
+        "description": "Adds the Ghoulhunter Back Attachment to your character."
+      },
+      "link": "https://pathofexile2.com/shop/item/ghoulhunter-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9XaGl0ZVdpdGNoaHVudGVyQmFja0F0dGFjaG1lbnQiLCJyZWFsbSI6InBvZTIifV0/8f966564eb/WhiteWitchhunterBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 100,
+        "original": 130
+      },
+      "twName": "背飾：活屍獵人",
+      "twDesc": "為你的角色添加活屍獵人背飾。"
+    },
+    {
+      "english": {
+        "name": "Witchhunter Back Attachment",
+        "description": "Adds the Witchhunter Back Attachment to your character."
+      },
+      "link": "https://pathofexile2.com/shop/item/witchhunter-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9XaXRjaGh1bnRlckJhY2tBdHRhY2htZW50IiwicmVhbG0iOiJwb2UyIn1d/72843ff298/WitchhunterBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 115,
+        "original": 150
+      },
+      "twName": "背飾：女巫獵人",
+      "twDesc": "為你的角色添加女巫獵人背飾。"
+    },
+    {
+      "english": {
+        "name": "Immortal Spirit Helmet",
+        "description": "Replaces the appearance of a piece of headgear with the Immortal Spirit Helmet. Its vibrancy changes based on your current percentage of energy shield."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ImmortalSpiritHelmet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0ltbW9ydGFsU3Bpcml0SGVsbWV0In1d/755ed0efe0/ImmortalSpiritHelmet.png",
+      "source": "poe1",
+      "price": {
+        "discount": 100,
+        "original": 130
+      }
+    },
+    {
+      "english": {
+        "name": "Immortal Body Helmet",
+        "description": "Replaces the appearance of a piece of headgear with the Immortal Body Helmet. Its vibrancy changes based on your current percentage of life."
+      },
+      "link": "https://pathofexile2.com/shop/item/immortal-body-helmet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0ltbW9ydGFsQm9keUhlbG1ldCIsInJlYWxtIjoicG9lMiJ9XQ/3027181839/ImmortalBodyHelmet.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 105,
+        "original": 135
+      },
+      "twName": "頭部外觀：永生祭司",
+      "twDesc": "將你的頭部外觀替換為永生祭司。它的亮度會根據你當前生命的百分比改變。"
+    },
+    {
+      "english": {
+        "name": "Scourge Commander Helmet",
+        "description": "Replaces the appearance of a piece of headgear with the Scourge Commander Helmet. Grants an ability to raise your own demon."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ScourgeCommanderHelmet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0JvbmVMZWdpb25Db21tYW5kZXJIZWxtZXQifV0/a1834f32e0/BoneLegionCommanderHelmet.png",
+      "source": "poe1",
+      "price": {
+        "discount": 100,
+        "original": 130
+      }
+    },
+    {
+      "english": {
+        "name": "Legion Commander Helmet",
+        "description": "Replaces the appearance of a piece of headgear with the Legion Commander Helmet. Grants an ability to raise your own demon."
+      },
+      "link": "https://www.pathofexile.com/shop/item/LegionCommanderHelmet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0xlZ2lvbkNvbW1hbmRlckhlbG1ldCJ9XQ/0d8acfea40/LegionCommanderHelmet.png",
+      "source": "poe1",
+      "price": {
+        "discount": 105,
+        "original": 135
+      }
+    },
+    {
+      "english": {
+        "name": "Pillar of Flame Rare Finisher Effect",
+        "description": "Imbues a weapon with the Pillar of Flame Rare Finisher Effect. It amplifies the deaths of Rare Monsters you kill."
+      },
+      "link": "https://www.pathofexile.com/shop/item/PillarOfFlameRareFinisherEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vUGlsbGFyT2ZGbGFtZU9uS2lsbCJ9XQ/1096731e8f/PillarOfFlameOnKill.png",
+      "source": "poe1",
+      "price": {
+        "discount": 100,
+        "original": 130
+      }
+    },
+    {
+      "english": {
+        "name": "Celestial Emperor Rare Finisher Effect",
+        "description": "Imbues a weapon with a Celestial Emperor Rare Finisher Effect to any weapon. It amplifies the deaths of Rare Monsters you kill."
+      },
+      "link": "https://www.pathofexile.com/shop/item/CelestialEmperorRareFinisherEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vQ2VsZXN0aWFsRW1wZXJvclJhcmVGaW5pc2hlckVmZmVjdCJ9XQ/8cdcc43ce7/CelestialEmperorRareFinisherEffect.png",
+      "source": "poe1",
+      "price": {
+        "discount": 100,
+        "original": 130
+      }
+    },
+    {
+      "english": {
+        "name": "Dragon Fire Rare Finisher Effect",
+        "description": "Imbues a weapon with a Dragon Fire Rare Finisher Effect. It amplifies the deaths of Rare Monsters you kill."
+      },
+      "link": "https://www.pathofexile.com/shop/item/DragonFireRareFinisherEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vRHJhZ29uRmlyZU9uS2lsbCJ9XQ/5d3d850eb9/DragonFireOnKill.png",
+      "source": "poe1",
+      "price": {
+        "discount": 95,
+        "original": 125
+      }
+    },
+    {
+      "english": {
+        "name": "Goblin Witchdoctor Back Attachment",
+        "description": "Adds the Goblin Witchdoctor Back Attachment to your body armour."
+      },
+      "link": "https://pathofexile2.com/shop/item/goblin-witchdoctor-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Hb2JsaW5XaXRjaERvY3RvckJhY2tBdHRhY2htZW50IiwicmVhbG0iOiJwb2UyIn1d/6f3331c443/GoblinWitchDoctorBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 85,
+        "original": 110
+      },
+      "twName": "背飾：哥布林巫醫",
+      "twDesc": "在你的背後附加哥布林巫醫背飾。"
+    },
+    {
+      "english": {
+        "name": "Goblin Shaman Back Attachment",
+        "description": "Adds the Goblin Shaman Back Attachment to your body armour."
+      },
+      "link": "https://pathofexile2.com/shop/item/goblin-shaman-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9Hb2JsaW5TaGFtYW5CYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/814f793e0e/GoblinShamanBackAttachment.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 80,
+        "original": 100
+      },
+      "twName": "背飾：哥布林薩滿",
+      "twDesc": "在你的背後附加哥布林薩滿背飾。"
+    },
+    {
+      "english": {
+        "name": "Something Fishy Chest Extra Effect",
+        "description": "The Something Fishy Chest Extra Effect causes chests to explode with smelly fish!"
+      },
+      "link": "https://www.pathofexile.com/shop/item/SomethingFishyChestExtraEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGVzdE9wZW5FeHRyYUZpc2hFZmZlY3QifV0/bbfe62b1f5/ChestOpenExtraFishEffect.png",
+      "source": "poe1",
+      "price": {
+        "discount": 65,
+        "original": 85
+      }
+    },
+    {
+      "english": {
+        "name": "Trapped Wisps Chest Extra Effect",
+        "description": "The Trapped Wisp Chest Extra Effects causes chests to explode with trapped wisps!"
+      },
+      "link": "https://www.pathofexile.com/shop/item/TrappedWispsChestExtraEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGVzdE9wZW5FeHRyYVdpc3BzRWZmZWN0In1d/f788e5bc05/ChestOpenExtraWispsEffect.png",
+      "source": "poe1",
+      "price": {
+        "discount": 70,
+        "original": 90
+      }
+    },
+    {
+      "english": {
+        "name": "Not the Bees! Chest Extra Effect",
+        "description": "The Not the Bees! Chest Extra Effect causes chests to explode with bees!"
+      },
+      "link": "https://www.pathofexile.com/shop/item/NotTheBeesChestExtraEffect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGVzdE9wZW5FeHRyYUJlZXNFZmZlY3QifV0/a14382e585/ChestOpenExtraBeesEffect.png",
+      "source": "poe1",
+      "price": {
+        "discount": 70,
+        "original": 95
+      }
+    },
+    {
+      "english": {
+        "name": "Goblin Witchdoctor Skin",
+        "description": "Replaces your character model wtih a Goblin Witchdoctor Skin."
+      },
+      "link": "https://pathofexile2.com/shop/item/goblin-witchdoctor-skin",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvR29ibGluU2hhbWFuU2tpbldoaXRlIiwicmVhbG0iOiJwb2UyIn1d/732ff65f29/GoblinShamanSkinWhite.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 70,
+        "original": 90
+      },
+      "twName": "外觀：哥布林巫醫",
+      "twDesc": "將你的角色模組替換為哥布林巫醫。"
+    },
+    {
+      "english": {
+        "name": "Goblin Shaman Skin",
+        "description": "Replaces your character model wtih a Goblin Shaman Skin."
+      },
+      "link": "https://pathofexile2.com/shop/item/goblin-shaman-skin",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvR29ibGluU2hhbWFuU2tpbkdyZWVuIiwicmVhbG0iOiJwb2UyIn1d/f54e3091f7/GoblinShamanSkinGreen.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 60,
+        "original": 80
+      },
+      "twName": "外觀：哥布林薩滿",
+      "twDesc": "將你的角色模組替換為哥布林薩滿。"
+    },
+    {
+      "english": {
+        "name": "Ashcaller Gloves",
+        "description": "Replaces the appearance of a pair of gloves with the Ashcaller Gloves."
+      },
+      "link": "https://www.pathofexile.com/shop/item/AshcallerGloves",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9nbG92ZXMvQXNoUGxhdGVHbG92ZXMifV0/c98b0fe36b/AshPlateGloves.png",
+      "source": "poe1",
+      "price": {
+        "discount": 65,
+        "original": 85
+      }
+    },
+    {
+      "english": {
+        "name": "Snowcaller Gloves",
+        "description": "Replaces the appearance of a pair of gloves with the Snowcaller Gloves."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SnowcallerGloves",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9nbG92ZXMvV2ludGVyUGxhdGVHbG92ZXMifV0/8e9ffee876/WinterPlateGloves.png",
+      "source": "poe1",
+      "price": {
+        "discount": 60,
+        "original": 80
+      }
+    },
+    {
+      "english": {
+        "name": "Nethermancer Gloves",
+        "description": "Replaces the appearance of a pair of gloves with the Nethermancer Gloves."
+      },
+      "link": "https://pathofexile2.com/shop/item/nethermancer-gloves",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9nbG92ZXMvTmV0aGVybWFuY2VyR2xvdmVzIiwicmVhbG0iOiJwb2UyIn1d/3f723e7362/NethermancerGloves.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 60,
+        "original": 80
+      },
+      "twName": "手部外觀：幽冥術士",
+      "twDesc": "將你的手部外觀替換為幽冥術士。"
+    },
+    {
+      "english": {
+        "name": "Cerulean Crustacean Boots",
+        "description": "Replaces the appearance of a pair of boots with the Cerulean Crustacean Boots."
+      },
+      "link": "https://www.pathofexile.com/shop/item/CeruleanCrustaceanBoots",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9zaG9lcy9DZXJ1bGVhbkNyYWJCb290cyJ9XQ/0f4c757589/CeruleanCrabBoots.png",
+      "source": "poe1",
+      "price": {
+        "discount": 60,
+        "original": 80
+      }
+    },
+    {
+      "english": {
+        "name": "Coral Crustacean Boots",
+        "description": "Replaces the appearance of a pair of boots with the Coral Crustacean Boots."
+      },
+      "link": "https://www.pathofexile.com/shop/item/CoralCrustaceanBoots",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9zaG9lcy9Db3JhbENyYWJCb290cyJ9XQ/951178df0f/CoralCrabBoots.png",
+      "source": "poe1",
+      "price": {
+        "discount": 65,
+        "original": 85
+      }
+    },
+    {
+      "english": {
+        "name": "Scourge Commander Gloves",
+        "description": "Replaces the appearance of a pair of gloves with the Scourge Commander Gloves. Grants an ability to raise your own demon."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ScourgeCommanderGloves",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9nbG92ZXMvQm9uZUxlZ2lvbkNvbW1hbmRlckdsb3ZlcyJ9XQ/91ee189e63/BoneLegionCommanderGloves.png",
+      "source": "poe1",
+      "price": {
+        "discount": 60,
+        "original": 80
+      }
+    },
+    {
+      "english": {
+        "name": "Legion Commander Gloves",
+        "description": "Replaces the appearance of a pair of gloves with the Legion Commander Gloves. Grants an ability to raise your own demon."
+      },
+      "link": "https://www.pathofexile.com/shop/item/LegionCommanderGloves",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9nbG92ZXMvTGVnaW9uQ29tbWFuZGVyR2xvdmVzIn1d/8c68781dc2/LegionCommanderGloves.png",
+      "source": "poe1",
+      "price": {
+        "discount": 65,
+        "original": 85
+      }
+    },
+    {
+      "english": {
+        "name": "Ashcaller Boots",
+        "description": "Replaces the appearance of a pair of boots with the Ashcaller Boots."
+      },
+      "link": "https://www.pathofexile.com/shop/item/AshcallerBoots",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9zaG9lcy9Bc2hQbGF0ZUJvb3RzIn1d/3a016f4220/AshPlateBoots.png",
+      "source": "poe1",
+      "price": {
+        "discount": 65,
+        "original": 85
+      }
+    },
+    {
+      "english": {
+        "name": "Snowcaller Boots",
+        "description": "Replaces the appearance of a pair of boots with the Snowcaller Boots."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SnowcallerBoots",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9zaG9lcy9XaW50ZXJQbGF0ZUJvb3RzIn1d/01ca8fe1ec/WinterPlateBoots.png",
+      "source": "poe1",
+      "price": {
+        "discount": 60,
+        "original": 80
+      }
+    },
+    {
+      "english": {
+        "name": "Immortal Spirit Gloves",
+        "description": "Replaces the appearance of a pair of gloves with the Immortal Spirit Gloves. Its vibrancy changes based on your current percentage of energy shield."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ImmortalSpiritGloves",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9nbG92ZXMvSW1tb3J0YWxTcGlyaXRHbG92ZXMifV0/84a7d00234/ImmortalSpiritGloves.png",
+      "source": "poe1",
+      "price": {
+        "discount": 60,
+        "original": 80
+      }
+    },
+    {
+      "english": {
+        "name": "Immortal Body Gloves",
+        "description": "Replaces the appearance of a pair of gloves with the Immortal Body Gloves. Its vibrancy changes based on your current percentage of life."
+      },
+      "link": "https://pathofexile2.com/shop/item/immortal-body-gloves",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9nbG92ZXMvSW1tb3J0YWxCb2R5R2xvdmVzIiwicmVhbG0iOiJwb2UyIn1d/368f4a7e8d/ImmortalBodyGloves.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 65,
+        "original": 85
+      },
+      "twName": "手部外觀：永生祭司",
+      "twDesc": "將你的手部外觀替換為永生祭司。它的亮度會根據你當前生命的百分比改變。"
+    },
+    {
+      "english": {
+        "name": "Immortal Spirit Boots",
+        "description": "Replaces the appearance of a pair of boots with the Immortal Spirit Boots. Its vibrancy changes based on your current percentage of energy shield."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ImmortalSpiritBoots",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9zaG9lcy9JbW1vcnRhbFNwaXJpdEJvb3RzIn1d/ded8713b75/ImmortalSpiritBoots.png",
+      "source": "poe1",
+      "price": {
+        "discount": 60,
+        "original": 80
+      }
+    },
+    {
+      "english": {
+        "name": "Immortal Body Boots",
+        "description": "Replaces the appearance of a pair of boots with the Immortal Body Boots. Its vibrancy changes based on your current percentage of life."
+      },
+      "link": "https://pathofexile2.com/shop/item/immortal-body-boots",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9zaG9lcy9JbW1vcnRhbEJvZHlCb290cyIsInJlYWxtIjoicG9lMiJ9XQ/bed9477e55/ImmortalBodyBoots.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 65,
+        "original": 85
+      },
+      "twName": "腳部外觀：永生祭司",
+      "twDesc": "將你的腳部外觀替換為永生祭司。它的亮度會根據你當前生命的百分比改變。"
+    },
+    {
+      "english": {
+        "name": "Nethermancer Boots",
+        "description": "Replaces the appearance of a pair of boots with the Nethermancer Boots."
+      },
+      "link": "https://pathofexile2.com/shop/item/nethermancer-boots",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9zaG9lcy9OZXRoZXJtYW5jZXJBcm1vdXJCb290cyIsInJlYWxtIjoicG9lMiJ9XQ/bbfc071ccb/NethermancerArmourBoots.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 60,
+        "original": 80
+      },
+      "twName": "腳部外觀：幽冥術士",
+      "twDesc": "將你的腳部外觀替換為幽冥術士。"
+    },
+    {
+      "english": {
+        "name": "Eldritch Monarch Gloves",
+        "description": "Replaces the appearance of a pair of gloves with the Eldritch Monarch Gloves."
+      },
+      "link": "https://www.pathofexile.com/shop/item/EldritchMonarchGloves",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9nbG92ZXMvRWxkcml0Y2hNb25hcmNoR2xvdmVzIn1d/1c1caf62c4/EldritchMonarchGloves.png",
+      "source": "poe1",
+      "price": {
+        "discount": 65,
+        "original": 85
+      }
+    },
+    {
+      "english": {
+        "name": "Eldritch Royalty Gloves",
+        "description": "Replaces the appearance of a pair of gloves with the Eldritch Royalty Gloves."
+      },
+      "link": "https://www.pathofexile.com/shop/item/EldritchRoyaltyGloves",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9nbG92ZXMvRWxkcml0Y2hSb3lhbHR5R2xvdmVzIn1d/3208062abf/EldritchRoyaltyGloves.png",
+      "source": "poe1",
+      "price": {
+        "discount": 60,
+        "original": 80
+      }
+    },
+    {
+      "english": {
+        "name": "Eldritch Monarch Boots",
+        "description": "Replaces the appearance of a pair of boots with the Eldritch Monarch Boots."
+      },
+      "link": "https://www.pathofexile.com/shop/item/EldritchMonarchBoots",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9zaG9lcy9FbGRyaXRjaE1vbmFyY2hCb290cyJ9XQ/8fac140ec8/EldritchMonarchBoots.png",
+      "source": "poe1",
+      "price": {
+        "discount": 65,
+        "original": 85
+      }
+    },
+    {
+      "english": {
+        "name": "Eldritch Royalty Boots",
+        "description": "Replaces the appearance of a pair of boots with the Eldritch Royalty Boots."
+      },
+      "link": "https://www.pathofexile.com/shop/item/EldritchRoyaltyBoots",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9zaG9lcy9FbGRyaXRjaFJveWFsdHlCb290cyJ9XQ/b58b2d9ff8/EldritchRoyaltyBoots.png",
+      "source": "poe1",
+      "price": {
+        "discount": 60,
+        "original": 80
+      }
+    },
+    {
+      "english": {
+        "name": "Cerulean Crustacean Gloves",
+        "description": "Replaces the appearance of a pair of gloves with the Cerulean Crustacean Gloves."
+      },
+      "link": "https://www.pathofexile.com/shop/item/CeruleanCrustaceanGloves",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9nbG92ZXMvQ2VydWxlYW5DcmFiR2xvdmVzIn1d/03ea6a3199/CeruleanCrabGloves.png",
+      "source": "poe1",
+      "price": {
+        "discount": 60,
+        "original": 80
+      }
+    },
+    {
+      "english": {
+        "name": "Coral Crustacean Gloves",
+        "description": "Replaces the appearance of a pair of gloves with the Coral Crustacean Gloves."
+      },
+      "link": "https://www.pathofexile.com/shop/item/CoralCrustaceanGloves",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9nbG92ZXMvQ29yYWxDcmFiR2xvdmVzIn1d/6249424d84/CoralCrabGloves.png",
+      "source": "poe1",
+      "price": {
+        "discount": 65,
+        "original": 85
+      }
+    },
+    {
+      "english": {
+        "name": "Scourge Commander Boots",
+        "description": "Replaces the appearance of a pair of boots with the Scourge Commander Boots. Grants an ability to raise your own demon."
+      },
+      "link": "https://www.pathofexile.com/shop/item/ScourgeCommanderBoots",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9zaG9lcy9Cb25lTGVnaW9uQ29tbWFuZGVyQm9vdHMifV0/628e45a3eb/BoneLegionCommanderBoots.png",
+      "source": "poe1",
+      "price": {
+        "discount": 60,
+        "original": 80
+      }
+    },
+    {
+      "english": {
+        "name": "Legion Commander Boots",
+        "description": "Replaces the appearance of a pair of boots with the Legion Commander Boots. Grants an ability to raise your own demon."
+      },
+      "link": "https://www.pathofexile.com/shop/item/LegionCommanderBoots",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9zaG9lcy9MZWdpb25Db21tYW5kZXJCb290cyJ9XQ/09bf4d927a/LegionCommanderBoots.png",
+      "source": "poe1",
+      "price": {
+        "discount": 65,
+        "original": 85
+      }
+    },
+    {
+      "english": {
+        "name": "Sulphite Shockburst Rounds Effect",
+        "description": "Replaces the standard effect on a Shockburst Rounds gem with a sulphite version."
+      },
+      "link": "https://pathofexile2.com/shop/item/sulphite-shockburst-rounds-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9TdWxwaGl0ZVNob2NrYnVyc3RSb3VuZHNFZmZlY3QiLCJyZWFsbSI6InBvZTIifV0/2628b89b68/SulphiteShockburstRoundsEffect.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 70,
+        "original": 90
+      }
+    },
+    {
+      "english": {
+        "name": "Sulphite Galvanic Shards Effect",
+        "description": "Replaces the standard effect on a Galvanic Shards gem with a sulphite version."
+      },
+      "link": "https://pathofexile2.com/shop/item/sulphite-galvanic-shards-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9TdWxwaGl0ZUdhbHZhbmljU2hhcmRzRWZmZWN0IiwicmVhbG0iOiJwb2UyIn1d/ee068667cb/SulphiteGalvanicShardsEffect.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 65,
+        "original": 85
+      }
+    },
+    {
+      "english": {
+        "name": "Thaumaturge's Galvanic Shards Effect",
+        "description": "Replaces the standard effect on a Galvanic Shards gem with a thaumaturge's version."
+      },
+      "link": "https://pathofexile2.com/shop/item/thaumaturges-galvanic-shards-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9UaGF1bWF0dXJnZUdhbHZhbmljU2hhcmRzIiwicmVhbG0iOiJwb2UyIn1d/2771c20763/ThaumaturgeGalvanicShards.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 65,
+        "original": 85
+      }
+    },
+    {
+      "english": {
+        "name": "Thaumaturge's Shockburst Rounds Effect",
+        "description": "Replaces the standard effect on a Shockburst Rounds gem with a thaumaturge's version."
+      },
+      "link": "https://pathofexile2.com/shop/item/thaumaturges-shockburst-rounds-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9UaGF1bWF0dXJnZVNob2NrYnVyc3RSb3VuZHMiLCJyZWFsbSI6InBvZTIifV0/01e3f97f4c/ThaumaturgeShockburstRounds.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 70,
+        "original": 90
       }
     }
   ]
