@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13 22:48:18",
+  "date": "2026-12-14 15:35:41",
   "items": [
     {
       "english": {
@@ -938,6 +938,23 @@
     },
     {
       "english": {
+        "name": "Tree of Souls Map Device",
+        "description": "Adds a Tree of Souls Map Device decoration to your personal Hideout. It keeps track of the number of White, Yellow and Red Waystones you have completed."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1RyZWVvZlNvdWxzTWFwRGV2aWNlIiwicmVhbG0iOiJwb2UyIn1d/ff8bfad30f/TreeofSoulsMapDevice.webp",
+      "link": "https://pathofexile2.com/shop/item/tree-of-souls-map-device",
+      "source": "poe2_normal",
+      "kind": "discount",
+      "price": {
+        "original": 265,
+        "discount": 195
+      },
+      "specialEnd": "2026-12-15T00:00:00+00:00",
+      "twName": "裝飾物：攝魂之樹地圖裝置",
+      "twDesc": "為你的藏身處添加一個攝魂之樹地圖裝置。會記錄你已完成的白色、黃色和紅色換界石數量。"
+    },
+    {
+      "english": {
         "name": "Abyssal Ice Nova Effect",
         "description": "Replaces the standard effect on an Ice Nova gem with an abyssal version."
       },
@@ -1241,6 +1258,40 @@
       "specialEnd": "2026-12-15T00:00:00+00:00",
       "twName": "破碎鏡像倉庫組合包",
       "twDesc": "包含了破碎鏡像倉庫及破碎鏡像公會倉庫裝飾物。會開啟至設定為譫妄相容性的倉庫頁面。"
+    },
+    {
+      "english": {
+        "name": "Transcendent Hideout",
+        "description": "Adds the Transcendent Hideout to your account."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1RyYW5zY2VuZGVudEhpZGVvdXQiLCJyZWFsbSI6InBvZTIifV0/b328bd0697/TranscendentHideout.webp",
+      "link": "https://pathofexile2.com/shop/item/transcendent-hideout",
+      "source": "poe2_normal",
+      "kind": "discount",
+      "price": {
+        "original": 330,
+        "discount": 245
+      },
+      "specialEnd": "2026-12-15T00:00:00+00:00",
+      "twName": "藏身處：超凡",
+      "twDesc": "新增藏身處：超凡至你的帳號。"
+    },
+    {
+      "english": {
+        "name": "Transcendent Hideout (Guild)",
+        "description": "Adds the Transcendent Hideout to your Guild."
+      },
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1RyYW5zY2VuZGVudEhpZGVvdXQiLCJyZWFsbSI6InBvZTIifV0/b328bd0697/TranscendentHideout.webp",
+      "link": "https://pathofexile2.com/shop/item/transcendent-hideout-guild",
+      "source": "poe2_normal",
+      "kind": "discount",
+      "price": {
+        "original": 330,
+        "discount": 245
+      },
+      "specialEnd": "2026-12-15T00:00:00+00:00",
+      "twName": "藏身處：超凡 (公會)",
+      "twDesc": "為你的公會增添超凡藏身處。"
     },
     {
       "english": {
