@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18 22:44:27",
+  "date": "2026-12-19 06:08:57",
   "items": [
     {
       "english": {
@@ -2934,19 +2934,6 @@
     },
     {
       "english": {
-        "name": "Eternal Revelation Blade",
-        "description": "Changes the appearance of any equipped sword to the Eternal Revelation Blade. The blade has a protective outer layer that shatters as you hit enemies, revealing a core of divine energy."
-      },
-      "link": "https://www.pathofexile.com/shop/item/EternalRevelationBlade",
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vRXRlcm5hbFJldmVsYXRpb25CbGFkZSJ9XQ/a407e58054/EternalRevelationBlade.png",
-      "source": "poe1",
-      "price": {
-        "discount": 170,
-        "original": 240
-      }
-    },
-    {
-      "english": {
         "name": "Ashcaller Body Armour",
         "description": "Replaces the appearance of a piece of body armour with the Ashcaller Body Armour, which causes ash to fall around you."
       },
@@ -2956,6 +2943,19 @@
       "price": {
         "discount": 205,
         "original": 270
+      }
+    },
+    {
+      "english": {
+        "name": "Eternal Revelation Blade",
+        "description": "Changes the appearance of any equipped sword to the Eternal Revelation Blade. The blade has a protective outer layer that shatters as you hit enemies, revealing a core of divine energy."
+      },
+      "link": "https://www.pathofexile.com/shop/item/EternalRevelationBlade",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vRXRlcm5hbFJldmVsYXRpb25CbGFkZSJ9XQ/a407e58054/EternalRevelationBlade.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 240
       }
     },
     {
@@ -3441,19 +3441,6 @@
     },
     {
       "english": {
-        "name": "Ashcaller Helmet",
-        "description": "Replaces the appearance of a piece of headgear with the Ashcaller Helmet."
-      },
-      "link": "https://www.pathofexile.com/shop/item/AshcallerHelmet",
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0FzaFBsYXRlSGVsbWV0In1d/40fa575874/AshPlateHelmet.png",
-      "source": "poe1",
-      "price": {
-        "discount": 100,
-        "original": 135
-      }
-    },
-    {
-      "english": {
         "name": "Pandemonium Footprints Effect",
         "description": "Imbues a pair of boots with the Pandemonium Footprints Effect."
       },
@@ -3463,6 +3450,19 @@
       "price": {
         "discount": 110,
         "original": 160
+      }
+    },
+    {
+      "english": {
+        "name": "Ashcaller Helmet",
+        "description": "Replaces the appearance of a piece of headgear with the Ashcaller Helmet."
+      },
+      "link": "https://www.pathofexile.com/shop/item/AshcallerHelmet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0FzaFBsYXRlSGVsbWV0In1d/40fa575874/AshPlateHelmet.png",
+      "source": "poe1",
+      "price": {
+        "discount": 100,
+        "original": 135
       }
     },
     {
@@ -3597,11 +3597,11 @@
     },
     {
       "english": {
-        "name": "Ashcaller Boots",
-        "description": "Replaces the appearance of a pair of boots with the Ashcaller Boots."
+        "name": "Ashcaller Gloves",
+        "description": "Replaces the appearance of a pair of gloves with the Ashcaller Gloves."
       },
-      "link": "https://www.pathofexile.com/shop/item/AshcallerBoots",
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9zaG9lcy9Bc2hQbGF0ZUJvb3RzIn1d/3a016f4220/AshPlateBoots.png",
+      "link": "https://www.pathofexile.com/shop/item/AshcallerGloves",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9nbG92ZXMvQXNoUGxhdGVHbG92ZXMifV0/c98b0fe36b/AshPlateGloves.png",
       "source": "poe1",
       "price": {
         "discount": 65,
@@ -3610,11 +3610,11 @@
     },
     {
       "english": {
-        "name": "Ashcaller Gloves",
-        "description": "Replaces the appearance of a pair of gloves with the Ashcaller Gloves."
+        "name": "Ashcaller Boots",
+        "description": "Replaces the appearance of a pair of boots with the Ashcaller Boots."
       },
-      "link": "https://www.pathofexile.com/shop/item/AshcallerGloves",
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9nbG92ZXMvQXNoUGxhdGVHbG92ZXMifV0/c98b0fe36b/AshPlateGloves.png",
+      "link": "https://www.pathofexile.com/shop/item/AshcallerBoots",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9zaG9lcy9Bc2hQbGF0ZUJvb3RzIn1d/3a016f4220/AshPlateBoots.png",
       "source": "poe1",
       "price": {
         "discount": 65,
