@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20 17:46:06",
+  "date": "2026-12-20 22:19:41",
   "items": [
     {
       "english": {
@@ -2870,22 +2870,6 @@
       },
       "twName": "亡焰咒海神秘寶箱包",
       "twDesc": "包含了 5 個亡焰咒海神秘寶箱，每個可隨機獲得 1 個亡焰咒海主題商品。"
-    },
-    {
-      "english": {
-        "name": "Spirit Warden Cloak",
-        "description": "Adds the Spirit Warden Cloak to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvSHVudHJlc3NTcGlyaXRXYWxrZXJCYWNrQXR0YWNobWVudCIsInJlYWxtIjoicG9lMiJ9XQ/be49096c8a/HuntressSpiritWalkerBackAttachment.webp",
-      "link": "https://pathofexile2.com/shop/item/spirit-warden-cloak",
-      "source": "poe2_new",
-      "kind": "new",
-      "price": {
-        "original": 60,
-        "discount": 60
-      },
-      "twName": "背飾：靈魂衛者披風",
-      "twDesc": "在你的背後附加靈魂衛者披風。"
     },
     {
       "english": {
