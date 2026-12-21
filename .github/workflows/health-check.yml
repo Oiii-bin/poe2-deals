@@ -20,7 +20,7 @@ jobs:
 
       - name: Check all sources and the live site
         env:
-          SITE_URL: ${{ vars.SITE_URL || 'https://ce400e38d7244c9089e927ddf.app.workbuddy.link' }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://ce400e38d7244c9089e003969e927ddf.app.workbuddy.link' }}
         run: |
           node -e '
             const SITE = process.env.SITE_URL;
