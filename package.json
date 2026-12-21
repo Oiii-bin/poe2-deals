@@ -5,7 +5,8 @@
   "description": "流放之路2 官方商城即時折扣站（零依賴 Node 服務）",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
   },
   "engines": {
     "node": ">=18"
