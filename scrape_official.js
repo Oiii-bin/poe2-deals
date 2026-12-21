@@ -88,36 +88,43 @@ function extractItemsArray(html) {
 //   • id   ：以 GGG 商品 id 對照（官方源主流程用，精準）
 //   • name ：以英文商品名小寫對照（社群源補漏用，因社群源商品多半沒有 id）
 const TW_MAP_TTL_MS = Number(process.env.TW_MAP_TTL_MS || 30 * 60 * 1000);
-let twMapCache = { ts: 0, map: null };
+let twMapCache = new Map(); // url -> { ts, map }；各源獨立快取，失敗的源下次立即重試
 async function getTwMap(opts) {
-  if (twMapCache.map && Date.now() - twMapCache.ts < TW_MAP_TTL_MS) return twMapCache.map;
   const byId = new Map();
-  const put = (id, name, description) => {
-    if (id && name && !byId.has(id)) byId.set(id, { name: String(name), description: String(description || "") });
-  };
-  const jobs = [
-    request(TW_POE2_API).then((r) => {
-      for (const it of (JSON.parse(r.body).data || [])) {
-        put(it.id, it.name, it.description);
-        for (const v of it.variants || []) put(v.id, v.name || it.name, v.description || it.description);
+  const sources = [[TW_POE2_API, "poe2"]];
+  if (!opts.poe2Only) sources.push([TW_POE1_SPECIALS, "poe1"]);
+  const errors = [];
+  await Promise.all(sources.map(async ([url, kind]) => {
+    const prev = twMapCache.get(url);
+    if (prev && Date.now() - prev.ts < TW_MAP_TTL_MS) {
+      for (const [id, value] of prev.map) if (!byId.has(id)) byId.set(id, value);
+      return;
+    }
+    try {
+      const r = await request(url);
+      const sourceMap = new Map();
+      const sourcePut = (id, name, description) => {
+        if (id && name && !sourceMap.has(id)) sourceMap.set(id, { name: String(name), description: String(description || "") });
+      };
+      const data = kind === "poe2" ? JSON.parse(r.body).data : JSON.parse(extractItemsArray(r.body));
+      if (!Array.isArray(data)) throw new Error("TW 商品資料不是陣列");
+      for (const it of data) {
+        if (!it || typeof it !== "object") continue;
+        sourcePut(it.id, it.name, it.description);
+        for (const v of Array.isArray(it.variants) ? it.variants : []) {
+          sourcePut(v.id, v.name || it.name, v.description || it.description);
+        }
       }
-    }),
-  ];
-  if (!opts.poe2Only) {
-    jobs.push(request(TW_POE1_SPECIALS).then((r) => {
-      for (const it of JSON.parse(extractItemsArray(r.body))) {
-        put(it.id, it.name, it.description);
-        for (const v of it.variants || []) put(v.id, v.name || it.name, v.description || it.description);
-      }
-    }));
-  }
-  const settled = await Promise.allSettled(jobs);
-  if (!settled.some((s) => s.status === "fulfilled")) {
-    throw new Error("TW 繁中源全部失敗：" + settled.map((s) => String((s.reason && s.reason.message) || s.reason)).join(" / "));
-  }
-  const map = { id: byId };
-  twMapCache = { ts: Date.now(), map };
-  return map;
+      for (const [id, value] of sourceMap) if (!byId.has(id)) byId.set(id, value);
+      twMapCache.set(url, { ts: Date.now(), map: sourceMap });
+    } catch (e) {
+      errors.push(url + " → " + String((e && e.message) || e));
+      // 失敗時可沿用舊譯名，但不更新 ts → 下次呼叫立即重試，不會把局部故障鎖定 30 分鐘。
+      if (prev) for (const [id, value] of prev.map) if (!byId.has(id)) byId.set(id, value);
+    }
+  }));
+  if (!byId.size) throw new Error("TW 繁中源全部失敗：" + errors.join(" / "));
+  return { id: byId };
 }
 
 // 社群源（usaginest 等）商品多半沒有 GGG id，只能拿英文商品名去「英文名→臺服譯名」對照表比對。
@@ -164,8 +171,9 @@ const isNewItem = (it, v) => {
 // ---------- PoE2 API ----------
 function fromPoe2Api(json, twMap) {
   const out = [];
-  const data = (json && json.data) || [];
+  const data = json && Array.isArray(json.data) ? json.data : [];
   for (const it of data) {
+    if (!it || typeof it !== "object") continue;
     const end = it.special && it.special.end ? it.special.end : null;
     const tw = (twMap && twMap.id.get(it.id)) || null;
     // 注意：變體的父層常是 forsale=false 的「分組容器」（例如 Toad King Portal Effect Variations），
@@ -189,7 +197,7 @@ function fromPoe2Api(json, twMap) {
       });
     }
     // 變體（同一商品的不同配色）各自有自己的價格與折扣
-    for (const v of it.variants || []) {
+    for (const v of Array.isArray(it.variants) ? it.variants : []) {
       if (!isSellable(v)) continue;
       const vDisc = isDiscounted(v, "cost", "baseCost");
       const vNew = isNewItem(it, v);
@@ -218,6 +226,7 @@ function fromPoe1Html(html, twMap) {
   const arr = JSON.parse(extractItemsArray(html));
   const out = [];
   for (const it of arr) {
+    if (!it || typeof it !== "object") continue;
     // 同上：父層可能是分組容器，仍要展開變體（PoE1 的 Defiled Revelation Blade 就是變體）
     const tw = (twMap && twMap.id.get(it.id)) || null;
     if (isSellable(it) && it.onSpecial === true && isDiscounted(it, "cost", "originalCost")) {
@@ -235,7 +244,7 @@ function fromPoe1Html(html, twMap) {
         ...(tw ? { twName: tw.name, twDesc: tw.description } : {}),
       });
     }
-    for (const v of it.variants || []) {
+    for (const v of Array.isArray(it.variants) ? it.variants : []) {
       if (!isSellable(v)) continue;
       if (v.onSpecial === true && isDiscounted(v, "cost", "originalCost")) {
         const tv = (twMap && (twMap.id.get(v.id) || twMap.id.get(it.id))) || null;
@@ -320,14 +329,15 @@ async function run(opts) {
   // 英文名 → 臺服譯名 對照表：用官方 EN 全目錄（含英文名 + id）join 臺服目錄（中文名 + id）。
   // 社群源商品沒 id，只能靠英文名比對這張表（PoE2 全目錄約 686 件，涵蓋絕大部分折扣/組合包內容物）。
   const enName = new Map();
-  if (tw && enRaw) {
-    for (const it of (enRaw.data || [])) {
+  if (tw && enRaw && Array.isArray(enRaw.data)) {
+    for (const it of enRaw.data) {
+      if (!it || typeof it !== "object") continue;
       const zh = tw.id.get(it.id);
       if (zh && zh.name && !enName.has(String(it.name).toLowerCase())) {
         enName.set(String(it.name).toLowerCase(), { name: zh.name, desc: zh.description });
       }
       // 變體也納入對照（社群源有些商品名對應變體而非父層），以變體 id join 臺服譯名
-      for (const v of it.variants || []) {
+      for (const v of Array.isArray(it.variants) ? it.variants : []) {
         const zv = tw.id.get(v.id);
         const vn = v.name || it.name;
         if (zv && zv.name && !enName.has(String(vn).toLowerCase())) {
