@@ -395,11 +395,14 @@ function render() {
   grid.innerHTML = list.map(cardHTML).join("");
 }
 
+let loading = false;
 async function load() {
+  if (loading) return; // 手動刷新與五分鐘定時重疊時，不重複請求
+  loading = true;
   refreshBtn.disabled = true;
   refreshBtn.textContent = "↻ 刷新中…";
   try {
-    const r = await fetch("/api/items", { cache: "no-store" });
+    const r = await fetch("/api/items", { cache: "no-store", signal: AbortSignal.timeout(45000) });
     if (!r.ok) throw new Error("HTTP " + r.status);
     const data = await r.json();
     ALL = data.items || [];
@@ -433,6 +436,7 @@ async function load() {
     updatedEl.textContent = "來源暫時無法連線，請稍後再試";
     if (!ALL.length) grid.innerHTML = `<div class="empty">📡 暫時無法取得即時資料，請稍後再試。</div>`;
   } finally {
+    loading = false;
     refreshBtn.disabled = false;
     refreshBtn.textContent = "↻ 刷新";
   }
