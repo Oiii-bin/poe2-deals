@@ -46,8 +46,8 @@ jobs:
           node -e "
             const fs = require('fs');
             const j = JSON.parse(fs.readFileSync('fallback.json', 'utf8'));
-            if (!Array.isArray(j.items) || j.items.length === 0) {
-              console.error('❌ fallback.json 沒有 items，放棄提交');
+            if (!Array.isArray(j.items) || j.items.length < 20 || typeof j.date !== 'string' || !j.date.trim()) {
+              console.error('❌ fallback.json 缺 items、少於 20 件或沒有 date，放棄提交');
               process.exit(1);
             }
             // 僅結構性校驗：有名稱 + 價格為數值即可。
