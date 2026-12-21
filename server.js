@@ -267,6 +267,7 @@ function saveTransCache() {
 // 翻譯通道（依序嘗試，任一成功即採用）
 async function mtTranslate(en, signal) {
   const r = await fetch("https://api.mymemory.translated.net/get?q=" + encodeURIComponent(en) + "&langpair=en|zh-TW", { signal });
+  if (!r.ok) throw new Error("HTTP " + r.status);
   const j = await r.json();
   const t = j && j.responseData && j.responseData.translatedText;
   if (!t) throw new Error("empty");
@@ -274,6 +275,7 @@ async function mtTranslate(en, signal) {
 }
 async function gTranslate(en, signal) {
   const r = await fetch("https://translate.googleapis.com/translate_a/single?client=gtx&dt=t&sl=en&tl=zh-TW&q=" + encodeURIComponent(en), { signal });
+  if (!r.ok) throw new Error("HTTP " + r.status);
   const j = await r.json();
   const t = (j[0] || []).map((seg) => seg[0]).join("");
   if (!t) throw new Error("empty");
@@ -284,15 +286,22 @@ const PROVIDERS = [mtTranslate, gTranslate];
 // 單條翻譯：詞庫優先 → 多通道（MyMemory → Google）→ 全部失敗才回英文（不快取，下次重試）
 async function translate(en) {
   if (!en) return en;
+  if (ZH_OVERRIDE[en] || ZH_DESC[en]) {
+    const exact = ZH_OVERRIDE[en] || ZH_DESC[en];
+    if (transCache[en] !== exact) { transCache[en] = exact; saveTransCache(); }
+    return exact;
+  }
   if (transCache[en]) return transCache[en];
-  if (ZH_OVERRIDE[en]) { transCache[en] = ZH_OVERRIDE[en]; saveTransCache(); return transCache[en]; }
-  if (ZH_DESC[en]) { transCache[en] = ZH_DESC[en]; saveTransCache(); return transCache[en]; }
   for (const p of PROVIDERS) {
     try {
       const ctrl = new AbortController();
       const to = setTimeout(() => ctrl.abort(), MT_TIMEOUT_MS);
-      const t = await p(en, ctrl.signal);
-      clearTimeout(to);
+      let t;
+      try {
+        t = await p(en, ctrl.signal);
+      } finally {
+        clearTimeout(to); // 成功、失敗或取消都必須清掉計時器
+      }
       const tt = (t || "").trim();
       // 拒絕非中文回應（如 MyMemory 配額警示字串），避免誤當成功而快取
       if (tt && tt.toLowerCase() !== en.trim().toLowerCase() && /[\u4e00-\u9fff]/.test(tt)) {
@@ -346,13 +355,15 @@ function crossCompat(category, game) {
 //    永遠退回備用快照」。現在改成：新資料立即回傳，翻譯由 kickTranslate() 在背景慢慢補。
 //
 // 翻譯優先順序（2026-09-21 修正「點中文沒翻譯」根因）：
-//   官方臺服繁中 (twName/twDesc) ＞ 機翻快取 (transCache) ＞ 精確詞庫 (ZH_OVERRIDE/ZH_DESC) ＞ 原文。
+//   官方臺服繁中 (twName/twDesc) ＞ 精確詞庫 (ZH_OVERRIDE/ZH_DESC) ＞ 機翻快取 (transCache) ＞ 原文。
 //   官方繁中是 GGG 臺服域 pathofexile.tw 直接給的權威譯名（scrape_official.js 以 id 對照 EN 帶入），
 //   品質遠勝機翻、且符合「絕不偽造翻譯」原則；機翻只作為官方源沒涵蓋時的備援。
 function hasCJK(s) { return typeof s === "string" && /[一-鿿]/.test(s); }
 function normalizeSync(json) {
-  const zh = (t) => (t ? transCache[t] || ZH_OVERRIDE[t] || ZH_DESC[t] || t : t);
-  const items = (json.items || []).map((it) => {
+  const zh = (t) => (t ? ZH_OVERRIDE[t] || ZH_DESC[t] || transCache[t] || t : t);
+  const items = (Array.isArray(json.items) ? json.items : [])
+    .filter((it) => it && typeof it === "object" && typeof it.english?.name === "string")
+    .map((it) => {
     const original = Number(it.price?.original) || 0;
     const discount = Number(it.price?.discount) || 0;
     const pct = original > 0 ? Math.round((1 - discount / original) * 100) : 0;
@@ -415,7 +426,7 @@ function kickTranslate(raw) {
 function loadFallbackRaw() {
   try {
     const raw = JSON.parse(fs.readFileSync(FALLBACK_FILE, "utf8"));
-    if (raw && Array.isArray(raw.items)) return raw;
+    if (raw && Array.isArray(raw.items) && raw.items.length) return raw;
   } catch (e) {}
   return null;
 }
@@ -460,10 +471,16 @@ function unionOfficialAndSocial(official, social) {
   return { date: official.date || social.date, items: [...(official.items || []), ...extra] };
 }
 
+let sourceInFlight = null;
 async function fetchSource() {
   const now = Date.now();
   if (cache.data && now - cache.ts < CACHE_TTL_SEC * 1000) return cache.data;
+  if (sourceInFlight) return sourceInFlight; // 快取過期瞬間的多個請求共用一次抓取
+  sourceInFlight = loadSource(now).finally(() => { sourceInFlight = null; });
+  return sourceInFlight;
+}
 
+async function loadSource(now) {
   // 1) 官方 GGG 商城（主要）
   let official = null, officialErr = null, twMap = null;
   try {
@@ -510,9 +527,13 @@ async function fetchSource() {
   if (fbRaw) {
     const out = normalizeSync(fbRaw);
     out.sourceUrl = "fallback.json（倉庫內快照）";
+    out.stale = true;
+    out.fromFallback = true;
+    out.error = "來源無法連線（" + msg + "），顯示倉庫內備用快照";
+    // 必須保留同一份 raw 身份，否則 kickTranslate 完成時 cache.raw !== fbRaw，背景翻譯永遠寫不進來。
+    cache = { ts: now, data: out, raw: fbRaw, err: out.error };
     kickTranslate(fbRaw);
-    return { ...out, stale: true, fromFallback: true,
-      error: "來源無法連線（" + msg + "），顯示倉庫內備用快照" };
+    return out;
   }
   return { date: null, items: [], stale: false, error: "來源暫時無法連線，請稍後再試" };
 }
@@ -531,12 +552,12 @@ const NO_CACHE = { "Cache-Control": "no-store, must-revalidate", "Pragma": "no-c
 // ===== 診斷端點 /api/diag =====
 // 部署後開啟即可看到「部署環境」能連到哪些外部服務、各花多久。
 // 用途：當站上顯示備用快照時，判斷是「上游掛了」還是「部署環境連不出去」。
-async function diagOne(name, url, wantJson) {
+async function diagOne(name, url, wantJson, timeoutMs = 10000) {
   const t0 = Date.now();
   try {
     const r = await fetch(url, {
       headers: { "User-Agent": "Mozilla/5.0 (compatible; poe2-deals-viewer/1.0)" },
-      signal: AbortSignal.timeout(10000),
+      signal: AbortSignal.timeout(timeoutMs),
     });
     const text = await r.text();
     let note = "";
@@ -560,11 +581,13 @@ async function runDiag() {
     ...DATA_SOURCES.map((u, i) => ["社群源 #" + (i + 1) + (i === 0 ? "（主要）" : "（備援）"), u, true]),
     ["GitHub raw（備援載體）", "https://raw.githubusercontent.com/jquery/jquery/3.7.1/package.json", true],
     ["jsDelivr（備援載體）", "https://cdn.jsdelivr.net/gh/jquery/jquery@3.7.1/package.json", true],
-    ["MyMemory 翻譯", "https://api.mymemory.translated.net/get?q=test&langpair=en|zh-TW", true],
-    ["Google 翻譯", "https://translate.googleapis.com/translate_a/single?client=gtx&dt=t&sl=en&tl=zh-TW&q=test", false],
+    ["MyMemory 翻譯（主）", "https://api.mymemory.translated.net/get?q=test&langpair=en|zh-TW", true],
+    // Google 翻譯是「最佳努力」備援：實際翻譯以 MyMemory 為主，Google 僅在 MyMemory 失敗時兜底，
+    // 且其 gtx 端點在本部署環境偶發逾時。給 4s 快速失敗，失敗不影響站點（回英文即可）。
+    ["Google 翻譯（備援·可失敗）", "https://translate.googleapis.com/translate_a/single?client=gtx&dt=t&sl=en&tl=zh-TW&q=test", false, 4000],
   ];
   const results = [];
-  for (const [name, url, wantJson] of targets) results.push(await diagOne(name, url, wantJson));
+  for (const [name, url, wantJson, timeoutMs] of targets) results.push(await diagOne(name, url, wantJson, timeoutMs));
   return {
     ok: true,
     env: { node: process.version, host: HOST, port: PORT },
@@ -601,7 +624,11 @@ const server = http.createServer((req, res) => {
   });
 });
 
-server.listen(PORT, HOST, () => {
-  console.log(`✅ PoE2 折扣站已啟動 → http://${HOST}:${PORT}`);
-  console.log(`   資料源: ${DATA_SOURCE_URL}`);
-});
+if (require.main === module) {
+  server.listen(PORT, HOST, () => {
+    console.log(`✅ PoE2 折扣站已啟動 → http://${HOST}:${PORT}`);
+    console.log(`   資料源: ${DATA_SOURCE_URL}`);
+  });
+}
+
+module.exports = { fetchSource, normalizeSync, translate };
