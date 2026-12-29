@@ -1,2002 +1,6 @@
 {
-  "date": "2026-12-29 08:17:14",
+  "date": "2026-12-29 20:45:34",
   "items": [
-    {
-      "english": {
-        "name": "Alabaster Seraph Pack",
-        "description": "Contains the Alabaster Seraph Body Armour, Helmet, Boots and Glove armour skins (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvU2VyYXBoQWxhYmFzdGVyIn1d/a3290503f5/SeraphAlabaster.png",
-      "link": "https://www.pathofexile.com/shop/item/AlabasterSeraphPack",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 420,
-        "discount": 210
-      },
-      "twName": "白銀神使組合包",
-      "twDesc": "包含了頭部外觀：白銀神使、身體外觀：白銀神使、腳部外觀：白銀神使 和 手部外觀：白銀神使（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Badge of Mirth",
-        "description": "Replaces the appearance of a shield with the shining Badge of Mirth."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9TaGllbGRzL0JhZGdlb2ZtaXJ0aCJ9XQ/4d08b3349c/Badgeofmirth.png",
-      "link": "https://www.pathofexile.com/shop/item/BadgeofMirth",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 90
-      },
-      "twName": "護盾外觀：歡愉印記",
-      "twDesc": "將你的護盾外觀替換為歡愉印記。"
-    },
-    {
-      "english": {
-        "name": "Elite Armour Pack",
-        "description": "Contains the Elite Body Armour, Elite Helmet, Elite Boots and Elite Gloves armour skins (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvRWxpdGVBcm1vdXIifV0/0ea6e103a3/EliteArmour.png",
-      "link": "https://www.pathofexile.com/shop/item/EliteArmourPack",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 320,
-        "discount": 160
-      },
-      "twName": "菁英神使組合包",
-      "twDesc": "包含了頭部外觀：菁英神使、身體外觀：菁英神使、腳部外觀：菁英神使 和 手部外觀：菁英神使（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Obsidian Seraph Pack",
-        "description": "Contains the Obsidian Seraph Body Armour, Helmet, Boots and Glove armour skins (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvU2VyYXBoT2JzaWRpYW4ifV0/d7c8ac6884/SeraphObsidian.png",
-      "link": "https://www.pathofexile.com/shop/item/ObsidianSeraphPack",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 420,
-        "discount": 210
-      },
-      "twName": "黑岩神使組合包",
-      "twDesc": "包含了頭部外觀：黑岩神使、身體外觀：黑岩神使、腳部外觀：黑岩神使 和 手部外觀：黑岩神使（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Seraph Pack",
-        "description": "Contains the Seraph Body Armour, Seraph Helmet, Seraph Boots and Seraph Gloves armour skins (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvU2VyYXBoQXJtb3VyIn1d/6559dcb01d/SeraphArmour.png",
-      "link": "https://www.pathofexile.com/shop/item/SeraphPack",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 400,
-        "discount": 200
-      },
-      "twName": "聖權神使組合包",
-      "twDesc": "包含了頭部外觀：聖權神使、身體外觀：聖權神使、腳部外觀：聖權神使 和 手部外觀：聖權神使（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Victorious Wings",
-        "description": "Imbues a piece of headgear with a pair of golden, luminous wings."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0dvbGRlbmdsb3d3aW5nIn1d/2ac9bc1bf0/Goldenglowwing.png",
-      "link": "https://www.pathofexile.com/shop/item/VictoriousWings",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 70,
-        "discount": 35
-      },
-      "twName": "頭部特效：勝利之翼",
-      "twDesc": "在你的頭部外觀加上一對勝利之翼。"
-    },
-    {
-      "english": {
-        "name": "Seraph Spectral Throw Effect",
-        "description": "Replaces the standard effect on a Spectral Throw skill gem with a whirling, golden wing."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9ib29tZXJhbmcifV0/25f425920b/boomerang.png",
-      "link": "https://www.pathofexile.com/shop/item/SeraphSpectralThrowEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 95,
-        "discount": 50
-      },
-      "twName": "靈體投擲．聖權",
-      "twDesc": "將技能「靈體投擲」的特效替換成迴旋的金黃色翅膀。"
-    },
-    {
-      "english": {
-        "name": "Seraph Sword",
-        "description": "Replaces the appearance of a One Hand Sword, Mace or Axe with the Seraph Sword."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vU2VyYXBoU3dvcmQifV0/9bbba0f6e2/SeraphSword.png",
-      "link": "https://www.pathofexile.com/shop/item/SeraphSword",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 95
-      },
-      "twName": "武器外觀：聖權神使",
-      "twDesc": "將你的單手劍、單手斧、單手錘或權杖外觀替換為聖權神使之刃。"
-    },
-    {
-      "english": {
-        "name": "Seraph Weapon Effect",
-        "description": "Imbues a weapon with the shining Seraph glow."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vd2VhcG9uX3NlcmFwaCJ9XQ/5be53ee79d/weapon_seraph.png",
-      "link": "https://www.pathofexile.com/shop/item/SeraphWeaponEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 220,
-        "discount": 120
-      },
-      "twName": "武器特效：聖權神使",
-      "twDesc": "為你的武器注入聖權之力，使其被閃耀聖權光芒所環繞。"
-    },
-    {
-      "english": {
-        "name": "Seraph Spirit Wings",
-        "description": "Adds the Seraph Spirit Wings to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TZXJhcGhTcGlyaXRXaW5ncyJ9XQ/28c9a0c4b2/SeraphSpiritWings.png",
-      "link": "https://www.pathofexile.com/shop/item/SeraphSpiritWings",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 320,
-        "discount": 180
-      },
-      "twName": "背飾：幻靈神使之翼",
-      "twDesc": "在你的背後附加一個幻靈神使之翼。"
-    },
-    {
-      "english": {
-        "name": "Radiant Weapon Effect",
-        "description": "Imbues a weapon with the power of the sun, making it glow with shards of bursting sunlight."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vd2VhcG9uX3llbGxvd3N1biJ9XQ/e45eb9ea5a/weapon_yellowsun.png",
-      "link": "https://www.pathofexile.com/shop/item/RadiantWeaponEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 155,
-        "discount": 90
-      },
-      "twName": "武器特效：光采聖記",
-      "twDesc": "為你的武器注入太陽之力，使其綻放神聖光芒。"
-    },
-    {
-      "english": {
-        "name": "Seraph Dagger",
-        "description": "Replaces the appearance of a Dagger or Wand with the Seraph Dagger."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vU2VyYXBoRGFnZ2VyIn1d/d0a5710e32/SeraphDagger.png",
-      "link": "https://www.pathofexile.com/shop/item/SeraphDagger",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 110,
-        "discount": 65
-      }
-    },
-    {
-      "english": {
-        "name": "Radiant Axe",
-        "description": "Replaces the appearance of a One Hand Axe, Sword, Mace, Dagger or Wand with the Radiant Axe."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vUmFkaWFudEF4ZSJ9XQ/662dca3209/RadiantAxe.png",
-      "link": "https://www.pathofexile.com/shop/item/RadiantAxe",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 150,
-        "discount": 90
-      },
-      "twName": "武器外觀：日耀之斧",
-      "twDesc": "將你的單手劍、單手斧、單手錘、權杖、法杖、或匕首外觀替換為日耀之斧。"
-    },
-    {
-      "english": {
-        "name": "Seraph Bow",
-        "description": "Replaces the appearance of a bow with the Seraph Bow."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vc2VyYXBoYm93In1d/3ef4499106/seraphbow.png",
-      "link": "https://www.pathofexile.com/shop/item/SeraphBow",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 150,
-        "discount": 90
-      },
-      "twName": "武器外觀：聖權戰弓",
-      "twDesc": " 將你的弓箭外觀替換為聖權戰弓。"
-    },
-    {
-      "english": {
-        "name": "Seraph Wings",
-        "description": "Adds the ornate Seraph Wings to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TZXJhcGhXaW5nIn1d/5937228081/SeraphWing.png",
-      "link": "https://www.pathofexile.com/shop/item/SeraphWings",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 300,
-        "discount": 185
-      },
-      "twName": "背飾：聖權神使",
-      "twDesc": "在你的背後附加一對聖潔天使之翼。"
-    },
-    {
-      "english": {
-        "name": "Radiant Armour Pack",
-        "description": "Contains the Radiant Body Armour, Helmet, Boots and Gloves armour skins (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvUmFkaWFudEFybW91ciJ9XQ/c550374e4d/RadiantArmour.png",
-      "link": "https://www.pathofexile.com/shop/item/RadiantArmourPack",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 420,
-        "discount": 260
-      }
-    },
-    {
-      "english": {
-        "name": "Gold Hooded Cloak",
-        "description": "Adds a Gold Hooded Cloak to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9ZZWxsb3dIb29kZWRDbG9hayJ9XQ/f849182058/YellowHoodedCloak.png",
-      "link": "https://www.pathofexile.com/shop/item/GoldHoodedCloak",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 150,
-        "discount": 95
-      },
-      "twName": "背飾：壕金兜風",
-      "twDesc": "在你的背後附加壕金兜風。"
-    },
-    {
-      "english": {
-        "name": "Adder's Claw",
-        "description": "Replaces the appearance of a Claw or Dagger with the Adder's Claw."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vQWRkZXJzQ2xhd1NraW4ifV0/c0f0299263/AddersClawSkin.png",
-      "link": "https://www.pathofexile.com/shop/item/AddersClaw",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 160,
-        "discount": 110
-      },
-      "twName": "武器外觀：鴛鴦勾環爪",
-      "twDesc": "將你的爪或匕首外觀替換為鴛鴦勾環爪。"
-    },
-    {
-      "english": {
-        "name": "Ivory Arc of Courage",
-        "description": "Replaces the appearance of a bow with the Ivory Arc of Courage."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vSXZvcnlBcmNPZkNvdXJhZ2VTa2luIn1d/22ff98b6e7/IvoryArcOfCourageSkin.png",
-      "link": "https://www.pathofexile.com/shop/item/IvoryArcofCourage",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 130
-      },
-      "twName": "武器外觀：象印之勇",
-      "twDesc": " 將你的弓箭外觀替換為象印之勇。"
-    },
-    {
-      "english": {
-        "name": "Pure Light Weapon Effect",
-        "description": "Imbues a weapon with a pure light effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vd2VhcG9uX3B1cmVsaWdodCJ9XQ/915c5c8f01/weapon_purelight.png",
-      "link": "https://www.pathofexile.com/shop/item/PureLightWeaponEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 130
-      },
-      "twName": "武器特效：淨光",
-      "twDesc": "為你的武器注入淨光，使其被聖光所環繞。"
-    },
-    {
-      "english": {
-        "name": "Divine Blink and Mirror Arrow Effect",
-        "description": "Replaces the standard effect on a Blink or Mirror Arrow skill gem with a divine glow."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaGl0ZUJsaW5rQXJyb3cifV0/2b7054a24c/WhiteBlinkArrow.png",
-      "link": "https://www.pathofexile.com/shop/item/DivineBlinkandMirrorArrowEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 110,
-        "discount": 80
-      },
-      "twName": "魅影閃現射擊．皎白",
-      "twDesc": "你的魅影射擊和閃現射擊技能充滿了皎白特效。"
-    },
-    {
-      "english": {
-        "name": "Divine Lightning Arrow Effect",
-        "description": "Replaces the standard effect on a Lightning Arrow gem with a divine version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZpbmVMaWdodG5pbmdBcnJvd0VmZmVjdCJ9XQ/8d93ecb40a/DivineLightningArrowEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/DivineLightningArrowEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 130,
-        "discount": 95
-      },
-      "twName": "閃電箭矢．聖光",
-      "twDesc": "將技能「閃電箭矢」的特效替換為聖光。"
-    },
-    {
-      "english": {
-        "name": "Divine Molten Shell Effect",
-        "description": "Replaces the standard effect on a Molten Shell gem with a divine version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZpbmVNb2x0ZW5TaGVsbEVmZmVjdCJ9XQ/1d6d4f4b93/DivineMoltenShellEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/DivineMoltenShellEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 130,
-        "discount": 95
-      },
-      "twName": "熔岩護盾．聖光",
-      "twDesc": "將技能「熔岩護盾」的特效替換為聖光。"
-    },
-    {
-      "english": {
-        "name": "Seraph Battle Wings",
-        "description": "Adds the Seraph Battle Wings to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TZXJhcGhCYXR0bGVXaW5ncyJ9XQ/38fb424471/SeraphBattleWings.png",
-      "link": "https://www.pathofexile.com/shop/item/SeraphBattleWings",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 335,
-        "discount": 245
-      },
-      "twName": "背飾：聖權戰翼",
-      "twDesc": "在你的背後附加一個聖權戰翼。"
-    },
-    {
-      "english": {
-        "name": "Golden Angel Portal Effect",
-        "description": "Replaces the standard effect on portals you create with the Golden Angel Portal Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Qb3J0YWxzL0dvbGRlbkFuZ2VsUG9ydGFsIn1d/c99f5a297d/GoldenAngelPortal.png",
-      "link": "https://www.pathofexile.com/shop/item/GoldenAngelPortalEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 150,
-        "discount": 110
-      },
-      "twName": "時空之門．紅門金使",
-      "twDesc": "將你所開啟傳送門替換為紅門金使的時空之門。"
-    },
-    {
-      "english": {
-        "name": "Radiant Flash Grenade Effect",
-        "description": "Replaces the standard effect on an Flash Grenade gem with an radiant version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZpbmVGbGFzaEdyZW5hZGUiLCJyZWFsbSI6InBvZTIifV0/727c54f967/DivineFlashGrenade.webp",
-      "link": "https://pathofexile2.com/shop/item/radiant-flash-grenade-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 75,
-        "discount": 55
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "閃光擲彈．光采聖記",
-      "twDesc": "將技能「閃光擲彈」的特效替換為光采聖記。"
-    },
-    {
-      "english": {
-        "name": "Sentinel Portal Effect",
-        "description": "Replaces the standard effect on portals you create with the Sentinel Portal Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Qb3J0YWxzL1NlbnRpbmVsUG9ydGFsIn1d/48c04ab25b/SentinelPortal.png",
-      "link": "https://www.pathofexile.com/shop/item/SentinelPortalEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 150,
-        "discount": 110
-      },
-      "twName": "時空之門．哨兵之捷",
-      "twDesc": "將你所開啟傳送門替換為哨兵之捷的時空之門。"
-    },
-    {
-      "english": {
-        "name": "Seraph Portal Effect",
-        "description": "Replaces the standard effect on portals you create with the Seraph Portal Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Qb3J0YWxzL1NlcmFwaFBvcnRhbCJ9XQ/9c8a260bf2/SeraphPortal.png",
-      "link": "https://www.pathofexile.com/shop/item/SeraphPortalEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 150,
-        "discount": 110
-      },
-      "twName": "時空之門．聖權神使",
-      "twDesc": "將你所開啟傳送門替換為聖權神使的時空之門。"
-    },
-    {
-      "english": {
-        "name": "Temple Portal Effect",
-        "description": "Replaces the standard effect on portals you create with the Temple Portal Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Qb3J0YWxzL1RlbXBsZVBvcnRhbEVmZmVjdCJ9XQ/b9455787d1/TemplePortalEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/TemplePortalEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 150,
-        "discount": 110
-      },
-      "twName": "時空之門．聖殿祭祀",
-      "twDesc": "將你所開啟的傳送門替換為聖殿祭祀的時空之門。"
-    },
-    {
-      "english": {
-        "name": "Toad Idol of Chaos Hideout Decoration",
-        "description": "Creates an object in your hideout. Tracks how many Chaos Orbs you have used."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1ZhYWxGcm9nQ29ycnVwdGlvbkNvdW50ZXJCbGFjayIsInJlYWxtIjoicG9lMiJ9XQ/7e83acf93b/VaalFrogCorruptionCounterBlack.webp",
-      "link": "https://pathofexile2.com/shop/item/toad-idol-of-chaos-hideout-decoration",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 75,
-        "discount": 55
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "裝飾物：混沌之蟾雕偶",
-      "twDesc": "在你的藏身處放置一個擺設。記錄你已使用的混沌石數量。"
-    },
-    {
-      "english": {
-        "name": "Pure Light Wings",
-        "description": "Adds the Pure Light Wings to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9QdXJlTGlnaHRXaW5ncyJ9XQ/b23df5ddc1/PureLightWings.png",
-      "link": "https://www.pathofexile.com/shop/item/PureLightWings",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 320,
-        "discount": 235
-      },
-      "twName": "背飾：淨光羽翼",
-      "twDesc": "在你的背後附加淨光羽翼。"
-    },
-    {
-      "english": {
-        "name": "Radiant Character Effect",
-        "description": "Adds the Radiant Character Effect to your character."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvUmFkaWFudENoYXJhY3RlckVmZmVjdCJ9XQ/2af2dcede0/RadiantCharacterEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/RadiantCharacterEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 190,
-        "discount": 140
-      },
-      "twName": "角色特效：光采聖記",
-      "twDesc": "為你的角色添加光采聖記特效。"
-    },
-    {
-      "english": {
-        "name": "Radiant Lightning Bolt Effect",
-        "description": "Replaces the standard effect on a Lighting Bolt gem with a radiant version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Ib2x5UmFkaWFudExpZ2h0bmluZ0JvbHQiLCJyZWFsbSI6InBvZTIifV0/cc867398d9/HolyRadiantLightningBolt.webp",
-      "link": "https://pathofexile2.com/shop/item/radiant-lightning-bolt-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 95,
-        "discount": 70
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "雷彈．光采聖記",
-      "twDesc": "你的雷彈特效替換為光采聖記。"
-    },
-    {
-      "english": {
-        "name": "Radiant Sword",
-        "description": "Replaces the appearance of a Two Hand Sword, Axe or Mace with the Radiant Sword"
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vUmFkaWFudFdlYXBvblNraW4ifV0/d86a9c7e32/RadiantWeaponSkin.png",
-      "link": "https://www.pathofexile.com/shop/item/RadiantSword",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 190,
-        "discount": 140
-      }
-    },
-    {
-      "english": {
-        "name": "Bleached Demon King Armour Pack",
-        "description": "Contains the Bleached Demon King Body Armour, Helmet, Boots and Gloves armour skins (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvQm9uZUFybW91ciJ9XQ/fd827736b3/BoneArmour.png",
-      "link": "https://www.pathofexile.com/shop/item/BleachedDemonKingArmourPack",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 420,
-        "discount": 310
-      },
-      "twName": "鏽白領主組合包",
-      "twDesc": "包含了身體外觀：鏽白領主、頭部外觀：鏽白領主、腳部外觀：鏽白領主，和手部外觀：鏽白領主（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Divine Arcane Wings",
-        "description": "Adds the Divine Arcane Wings to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9EaXZpbmVBcmNhbmVXaW5ncyJ9XQ/30a874ec73/DivineArcaneWings.png",
-      "link": "https://www.pathofexile.com/shop/item/DivineArcaneWings",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 210,
-        "discount": 155
-      },
-      "twName": "背飾：神聖奧術之翼",
-      "twDesc": "在你的背後附加神聖奧術之翼。"
-    },
-    {
-      "english": {
-        "name": "Golden Character Effect",
-        "description": "Adds the Golden Character Effect to your character."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvR29sZGVuQ2hhcmFjdGVyRWZmZWN0In1d/ed012e61d3/GoldenCharacterEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/GoldenCharacterEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 210,
-        "discount": 155
-      },
-      "twName": "角色特效：金碧輝煌",
-      "twDesc": "為你的角色添加金碧輝煌。"
-    },
-    {
-      "english": {
-        "name": "Manticore Shield",
-        "description": "Replaces the appearance of a shield with the Manticore Shield."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9TaGllbGRzL01hbnRpY29yZVNoaWVsZCJ9XQ/a2ebc0b74c/ManticoreShield.png",
-      "link": "https://www.pathofexile.com/shop/item/ManticoreShield",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 210,
-        "discount": 155
-      },
-      "twName": "護盾外觀：獅身幻獸",
-      "twDesc": "將你的護盾外觀替換為獅身幻獸。"
-    },
-    {
-      "english": {
-        "name": "Pure Light Armour Pack",
-        "description": "Contains the Pure Light Body Armour, Helmet, Boots and Gloves armour skins (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvUHVyZUxpZ2h0QXJtb3VyIn1d/a4ad80c549/PureLightArmour.png",
-      "link": "https://www.pathofexile.com/shop/item/PureLightArmourPack",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 420,
-        "discount": 310
-      },
-      "twName": "淨光組合包",
-      "twDesc": "包含了身體外觀：淨光、頭部外觀：淨光、腳部外觀：淨光以、手部外觀：淨光（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Pure Light Character Effect",
-        "description": "Adds the Pure Light Character effect to your character."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvUHVyZUxpZ2h0RWZmZWN0In1d/a758df71c7/PureLightEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/PureLightCharacterEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 210,
-        "discount": 155
-      },
-      "twName": "角色特效：淨光",
-      "twDesc": "為你的角色添加淨光特效。"
-    },
-    {
-      "english": {
-        "name": "Temple Armour Pack",
-        "description": "Contains the Temple Body Armour, Gloves, Boots and Helmet armour skins (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvVGVtcGxlQXJtb3VyU2V0In1d/1296cc46a4/TempleArmourSet.png",
-      "link": "https://www.pathofexile.com/shop/item/TempleArmourPack",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 420,
-        "discount": 310
-      },
-      "twName": "聖殿祭祀組合包",
-      "twDesc": "包含了身體外觀：聖殿祭祀、頭部外觀：聖殿祭祀、腳部外觀：聖殿祭祀和手部外觀：聖殿祭祀（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Temple Character Effect",
-        "description": "Adds the Temple Character Effect to your character."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvVGVtcGxlQ2hhcmFjdGVyRWZmZWN0In1d/fafc0a35be/TempleCharacterEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/TempleCharacterEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 210,
-        "discount": 155
-      },
-      "twName": "角色特效：聖殿祭祀",
-      "twDesc": "為你的角色添加聖殿祭祀。"
-    },
-    {
-      "english": {
-        "name": "Zenith Armour Pack",
-        "description": "Contains the Zenith Body Armour, Helmet, Boots and Gloves armour skins (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvWmVuaXRoQXJtb3VyIn1d/7cd0902aea/ZenithArmour.png",
-      "link": "https://www.pathofexile.com/shop/item/ZenithArmourPack",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 420,
-        "discount": 310
-      },
-      "twName": "極盛之尊組合包",
-      "twDesc": "包含了身體外觀：極盛之尊、頭部外觀：極盛之尊、腳部外觀：極盛之尊和手部外觀：極盛之尊（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Zenith Back Attachment",
-        "description": "Adds the Zenith Back Attachment to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9aZW5pdGhCYWNrQXR0YWNobWVudCJ9XQ/e9e82d0379/ZenithBackAttachment.png",
-      "link": "https://www.pathofexile.com/shop/item/ZenithBackAttachment",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 210,
-        "discount": 155
-      },
-      "twName": "背飾：極盛之尊",
-      "twDesc": "在你的背後附加一個極盛之尊。"
-    },
-    {
-      "english": {
-        "name": "Zenith Character Effect",
-        "description": "Adds the Zenith Character Effect to your character."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvWmVuaXRoQ2hhcmFjdGVyRWZmZWN0In1d/d1ea6a17a2/ZenithCharacterEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/ZenithCharacterEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 210,
-        "discount": 155
-      },
-      "twName": "角色特效：極盛之尊",
-      "twDesc": "為你的角色添加極盛之尊特效。"
-    },
-    {
-      "english": {
-        "name": "Divine Sigil of Power Effect",
-        "description": "Replaces the standard effect on a Sigil of Power gem with a divine version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZpbmVTaWdpbE9mUG93ZXJFZmZlY3QifV0/83e62d48ae/DivineSigilOfPowerEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/DivineSigilofPowerEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 115,
-        "discount": 85
-      },
-      "twName": "咒符之力．聖能",
-      "twDesc": "你的咒符之力特效替換為聖能。"
-    },
-    {
-      "english": {
-        "name": "Pure Light Cloak",
-        "description": "Adds the Pure Light Cloak to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9QdXJlTGlnaHRDYXBlIn1d/3811a20651/PureLightCape.png",
-      "link": "https://www.pathofexile.com/shop/item/PureLightCloak",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 230,
-        "discount": 170
-      },
-      "twName": "背飾：淨光披風",
-      "twDesc": "在你的背後附加淨光披風。"
-    },
-    {
-      "english": {
-        "name": "Seraph Banner Back Attachment",
-        "description": "Adds the Seraph Banner Back Attachment to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TZXJhcGhCYW5uZXJCYWNrQXR0YWNobWVudCJ9XQ/16c65451a4/SeraphBannerBackAttachment.png",
-      "link": "https://www.pathofexile.com/shop/item/SeraphBannerBackAttachment",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 230,
-        "discount": 170
-      },
-      "twName": "背飾：聖權旗幟",
-      "twDesc": "在你的背後附加聖權旗幟。"
-    },
-    {
-      "english": {
-        "name": "Celestial Emperor Wings",
-        "description": "Adds the Celestial Emperor Wings to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9DZWxlc3RpYWxFbXBlcm9yV2luZ3MifV0/d689581c85/CelestialEmperorWings.png",
-      "link": "https://www.pathofexile.com/shop/item/CelestialEmperorWings",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 250,
-        "discount": 185
-      },
-      "twName": "背飾：眾星帝王之翼",
-      "twDesc": "在你的背後附加至眾星帝王之翼。"
-    },
-    {
-      "english": {
-        "name": "Seraph Character Effect",
-        "description": "Adds the Seraph Character Effect to your character."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9DaGFyYWN0ZXIvU2VyYXBoQ2hhcmFjdGVyRWZmZWN0In1d/c39fe39607/SeraphCharacterEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/SeraphCharacterEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 250,
-        "discount": 185
-      },
-      "twName": "角色特效：聖權神使",
-      "twDesc": "為你的角色添加聖權神使特效。"
-    },
-    {
-      "english": {
-        "name": "Sphinx Wings",
-        "description": "Adds the Sphinx Wings to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TcGhpbnhXaW5ncyJ9XQ/3d5059b0e5/SphinxWings.png",
-      "link": "https://www.pathofexile.com/shop/item/SphinxWings",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 310,
-        "discount": 230
-      },
-      "twName": "背飾：獅身人面之翼",
-      "twDesc": "在你的背後附加獅身人面之翼。"
-    },
-    {
-      "english": {
-        "name": "Temple Wings",
-        "description": "Adds the Temple Wings to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9UZW1wbGVXaW5ncyJ9XQ/2ef39ac45e/TempleWings.png",
-      "link": "https://www.pathofexile.com/shop/item/TempleWings",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 310,
-        "discount": 230
-      },
-      "twName": "背飾：聖殿祭祀之翼",
-      "twDesc": "在你的背後附加聖殿祭祀之翼。"
-    },
-    {
-      "english": {
-        "name": "Marble Gargoyle Portal Effect",
-        "description": "Replaces the standard effect on portals you create with the Marble Gargoyle Portal Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9jaGFyYWN0ZXItZWZmZWN0cy9NYXJibGVHYXJnb3lsZVBvcnRhbEVmZmVjdCIsInJlYWxtIjoicG9lMiJ9XQ/8575ace711/MarbleGargoylePortalEffect.webp",
-      "link": "https://pathofexile2.com/shop/item/marble-gargoyle-portal-effect",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 195,
-        "discount": 145
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "時空之門特效：黃金石像·大理石",
-      "twDesc": "將你所開啟的傳送門替換為大理石石像的時空之門。"
-    },
-    {
-      "english": {
-        "name": "Silver-plated Dovecaller Wings",
-        "description": "Adds the Silver-plated Dovecaller Wings to any equipped body armour, causing you to discover silver doves inside chest and barrels."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvU2lsdmVycGxhdGVkZG92ZWNhbGxlcndpbmdzIiwicmVhbG0iOiJwb2UyIn1d/344338ad48/Silverplateddovecallerwings.webp",
-      "link": "https://pathofexile2.com/shop/item/silver-plated-dovecaller-wings",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 335,
-        "discount": 250
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "背飾：和平喚鴿．鍍銀",
-      "twDesc": "在你的背後附加和平喚鴿．鍍銀。當你擊破木桶或開啟保險箱時，一群鍍銀鴿子會展翅而飛。"
-    },
-    {
-      "english": {
-        "name": "Bronze-plated Dovecaller Wings",
-        "description": "Adds the Bronze-plated Dovecaller Wings to any equipped body armour, causing you to discover bronze doves inside chest and barrels."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvYnJvbnplcGxhdGVkZG92ZWNhbGxlcndpbmdzIiwicmVhbG0iOiJwb2UyIn1d/b944b5b62b/bronzeplateddovecallerwings.webp",
-      "link": "https://pathofexile2.com/shop/item/bronze-plated-dovecaller-wings",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 320,
-        "discount": 240
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "背飾：和平喚鴿．鍍銅",
-      "twDesc": "在你的背後附加和平喚鴿．鍍銅。當你擊破木桶或開啟保險箱時，一群鍍銅鴿子會展翅而飛。"
-    },
-    {
-      "english": {
-        "name": "Divine Infernal Axe",
-        "description": "Replaces the appearance of a Two Hand Axe or Two Hand Mace with the Divine Infernal Axe."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vRGl2aW5lSW5mZXJuYWxBeGVTa2luIn1d/7b0cb65134/DivineInfernalAxeSkin.png",
-      "link": "https://www.pathofexile.com/shop/item/DivineInfernalAxe",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 200,
-        "discount": 150
-      },
-      "twName": "武器外觀：神聖煉獄魔斧",
-      "twDesc": "將你的雙手斧或雙手錘外觀替換為神聖煉獄魔斧。"
-    },
-    {
-      "english": {
-        "name": "Divine Stygian Armour Pack",
-        "description": "Contains the Divine Stygian Body Armour, Gloves, Boots and Helmet armour skins (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvRGl2aW5lU3R5Z2lhbkFybW91clNldCJ9XQ/a01df46573/DivineStygianArmourSet.png",
-      "link": "https://www.pathofexile.com/shop/item/DivineStygianArmourPack",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 420,
-        "discount": 315
-      },
-      "twName": "神聖冥河組合包",
-      "twDesc": "包含了身體外觀：神聖冥河、頭部外觀：神聖冥河、腳部外觀：神聖冥河和手部外觀：神聖冥河（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Ghoulhunter Armour Pack",
-        "description": "Contains the Ghoulhunter Helmet, Boots, Gloves and Body Armour (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvV2hpdGVXaXRjaGh1bnRlckFybW91clNldCIsInJlYWxtIjoicG9lMiJ9XQ/235805e6c5/WhiteWitchhunterArmourSet.webp",
-      "link": "https://pathofexile2.com/shop/item/ghoulhunter-armour-pack",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 380,
-        "discount": 285
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "活屍獵人組合包",
-      "twDesc": "包含了頭部外觀：活屍獵人頭盔、腳部外觀：活屍獵人長靴、手部外觀：活屍獵人手套，和身體外觀：活屍獵人護甲（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Gold Fluttering Scarab Shield",
-        "description": "Replaces the appearance of a shield with the Gold Fluttering Scarab Shield. A swarm of scarabs circle around you whenever you block."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvR29sZEZsdXR0ZXJpbmdTY2FyYWJTaGllbGQiLCJyZWFsbSI6InBvZTIifV0/743bd4fd04/GoldFlutteringScarabShield.webp",
-      "link": "https://pathofexile2.com/shop/item/gold-fluttering-scarab-shield",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 240,
-        "discount": 180
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "護盾外觀：黃金飛舞聖甲蟲",
-      "twDesc": "將你的護盾外觀替換為黃金飛舞聖甲蟲。每當你格擋時就會有一群聖甲蟲在你身邊飛舞。"
-    },
-    {
-      "english": {
-        "name": "Gold-plated Dovecaller Wings",
-        "description": "Adds the Gold-plated Dovecaller Wings to any equipped body armour, causing you to discover gold doves inside chest and barrels."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvR29sZHBsYXRlZGRvdmVjYWxsZXJ3aW5ncyIsInJlYWxtIjoicG9lMiJ9XQ/46e36c3733/Goldplateddovecallerwings.webp",
-      "link": "https://pathofexile2.com/shop/item/gold-plated-dovecaller-wings",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 340,
-        "discount": 255
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "背飾：和平喚鴿．鍍金",
-      "twDesc": "在你的背後附加和平喚鴿．鍍金。當你擊破木桶或開啟保險箱時，一群鍍金鴿子會展翅而飛。"
-    },
-    {
-      "english": {
-        "name": "Merchant Armour Pack",
-        "description": "Contains the Merchant Body Armour, Gloves, Boots and Helmet armour skins (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvTWVyY2hhbnRBcm1vdXIifV0/7fcfeb4a25/MerchantArmour.png",
-      "link": "https://www.pathofexile.com/shop/item/MerchantArmourPack",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 420,
-        "discount": 315
-      },
-      "twName": "大盤商組合包",
-      "twDesc": "包含了身體外觀：大盤商、頭部外觀：大盤商、腳部外觀：大盤商和手部外觀：大盤商（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Merchant Aura Effect",
-        "description": "Replaces the standard effect on an Aura gem with a merchant version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9BdXJhcy9NZXJjaGFudEF1cmFFZmZlY3QifV0/30e2e35930/MerchantAuraEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/MerchantAuraEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 120,
-        "discount": 90
-      },
-      "twName": "光環效果．大盤商",
-      "twDesc": "你的光環特效替換為大盤商。"
-    },
-    {
-      "english": {
-        "name": "Merchant Cloak",
-        "description": "Adds the Merchant Cloak to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9NZXJjaGFudEJhY2tBdHRhY2htZW50In1d/79abcae09b/MerchantBackAttachment.png",
-      "link": "https://www.pathofexile.com/shop/item/MerchantCloak",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 135
-      },
-      "twName": "背飾：大盤商披風",
-      "twDesc": "在你的背後附加大盤商披風。"
-    },
-    {
-      "english": {
-        "name": "Merchant Weapon",
-        "description": "Replaces the appearance of a Dagger, Wand, Claw, Sword, One Hand Axe or One Hand Mace with the Merchant Weapon."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vTWVyY2hhbnRXZWFwb25Ta2luIn1d/6d93c2ccf6/MerchantWeaponSkin.png",
-      "link": "https://www.pathofexile.com/shop/item/MerchantWeapon",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 200,
-        "discount": 150
-      },
-      "twName": "武器外觀：大盤商",
-      "twDesc": "將你的匕首、法杖、爪、劍、單手斧或單手錘外觀替換為大盤商。"
-    },
-    {
-      "english": {
-        "name": "Plummeting Chaos Rare Finisher Effect",
-        "description": "Imbues a weapon with the Plummeting Chaos Rare Finisher Effect. It amplifies the deaths of Rare Monsters you kill."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvQ2hhb3NPcmJGaW5pc2hlciIsInJlYWxtIjoicG9lMiJ9XQ/74517324b0/ChaosOrbFinisher.webp",
-      "link": "https://pathofexile2.com/shop/item/plummeting-chaos-rare-finisher-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 140,
-        "discount": 105
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "稀有終結特效：墮落混沌",
-      "twDesc": "為你的武器注入稀有終結特效：墮落混沌。會增幅你擊殺稀有怪物的死亡效果。"
-    },
-    {
-      "english": {
-        "name": "Pure Light Shield",
-        "description": "Replaces the appearance of a shield with the Pure Light Shield."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9TaGllbGRzL1B1cmVMaWdodFNoaWVsZCJ9XQ/be0f687c50/PureLightShield.png",
-      "link": "https://www.pathofexile.com/shop/item/PureLightShield",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 135
-      },
-      "twName": "護盾外觀：淨光",
-      "twDesc": "將你的護盾外觀替換為淨光。"
-    },
-    {
-      "english": {
-        "name": "Radiant Explosive Grenade Effect",
-        "description": "Replaces the standard effect on an Explosive Grenade gem with an radiant version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZpbmVFeHBsb3NpdmVHcmVuYWRlIiwicmVhbG0iOiJwb2UyIn1d/5b7d0f8dff/DivineExplosiveGrenade.webp",
-      "link": "https://pathofexile2.com/shop/item/radiant-explosive-grenade-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 80,
-        "discount": 60
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "爆炸擲彈．光采聖記",
-      "twDesc": "將技能「爆炸擲彈」的特效替換為光采聖記。"
-    },
-    {
-      "english": {
-        "name": "Radiant Thunderstorm Effect",
-        "description": "Replaces the standard effect on a Thunderstorm gem with a radiant version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Ib2x5UmFkaWFudFRodW5kZXJzdG9ybSIsInJlYWxtIjoicG9lMiJ9XQ/f6cd9bb287/HolyRadiantThunderstorm.webp",
-      "link": "https://pathofexile2.com/shop/item/radiant-thunderstorm-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 100,
-        "discount": 75
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "閃電風暴．光采聖記",
-      "twDesc": "將技能「閃電風暴」的特效替換為光采聖記。"
-    },
-    {
-      "english": {
-        "name": "Radiant Tornado Effect",
-        "description": "Replaces the standard effect on a Tornado gem with a radiant version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Ib2x5UmFkaWFudFRvcm5hZG8iLCJyZWFsbSI6InBvZTIifV0/8e36e4aa0d/HolyRadiantTornado.webp",
-      "link": "https://pathofexile2.com/shop/item/radiant-tornado-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 100,
-        "discount": 75
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "龍捲風．光采聖記",
-      "twDesc": "將技能「龍捲風」的特效替換為光采聖記。"
-    },
-    {
-      "english": {
-        "name": "Seraph Grace Wings",
-        "description": "Adds the Seraph Grace Wings to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TZXJhcGhHcmFjZVdpbmdzIn1d/eba7aac58d/SeraphGraceWings.png",
-      "link": "https://www.pathofexile.com/shop/item/SeraphGraceWings",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 320,
-        "discount": 240
-      },
-      "twName": "背飾：典雅聖權羽翼",
-      "twDesc": "在你的背後附加一個典雅聖權羽翼。"
-    },
-    {
-      "english": {
-        "name": "Sunprism Cloak",
-        "description": "Adds the Sunprism Cloak to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdW5QcmlzbUNsb2FrIn1d/5d4f56cf95/SunPrismCloak.png",
-      "link": "https://www.pathofexile.com/shop/item/SunprismCloak",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 220,
-        "discount": 165
-      },
-      "twName": "背飾：烈陽稜石披風",
-      "twDesc": "在你的背後附加烈陽稜石披風。"
-    },
-    {
-      "english": {
-        "name": "Sunprism Shield",
-        "description": "Replaces the appearance of a shield with the Sunprism Shield."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9TaGllbGRzL1N1bnByaXNtU2hpZWxkIn1d/10bfb9ee52/SunprismShield.png",
-      "link": "https://www.pathofexile.com/shop/item/SunprismShield",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 135
-      },
-      "twName": "護盾外觀：烈陽稜石",
-      "twDesc": "將你的護盾外觀替換為烈陽稜石。"
-    },
-    {
-      "english": {
-        "name": "Sunprism Weapon",
-        "description": "Replaces the appearance of any equipped Sword, Axe, Mace or Staff to the Sunprism Weapon."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vU3VucHJpc21XZWFwb24ifV0/b24507498f/SunprismWeapon.png",
-      "link": "https://www.pathofexile.com/shop/item/SunprismWeapon",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 135
-      },
-      "twName": "武器外觀：烈陽稜劍",
-      "twDesc": "將你的劍、斧、錘或長杖外觀替換為烈陽稜劍。"
-    },
-    {
-      "english": {
-        "name": "Sunprism Wings",
-        "description": "Adds the Sunprism Wings to your body armour."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdW5wcmlzbVdpbmdzIn1d/8be21ce5f9/SunprismWings.png",
-      "link": "https://www.pathofexile.com/shop/item/SunprismWings",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 320,
-        "discount": 240
-      },
-      "twName": "背飾：烈陽稜石之翼",
-      "twDesc": "在你的背後附加烈陽稜石之翼。"
-    },
-    {
-      "english": {
-        "name": "Temple Lancing Steel Effect",
-        "description": "Replaces the standard effect on a Lancing Steel gem with a temple version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9UZW1wbGVMYW5jaW5nU3RlZWwifV0/570e8e112e/TempleLancingSteel.png",
-      "link": "https://www.pathofexile.com/shop/item/TempleLancingSteelEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 120,
-        "discount": 90
-      },
-      "twName": "鋼之突刺．聖殿祭祀",
-      "twDesc": "你的鋼之突刺特效替換為聖殿祭祀。"
-    },
-    {
-      "english": {
-        "name": "Temple Shattering Steel Effect",
-        "description": "Replaces the standard effect on a Shattering Steel gem with a temple version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9UZW1wbGVTaGF0dGVyaW5nU3RlZWxFZmZlY3QifV0/c0d48ae1e9/TempleShatteringSteelEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/TempleShatteringSteelEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 120,
-        "discount": 90
-      },
-      "twName": "鋼之碎擊．聖殿祭祀",
-      "twDesc": "你的鋼之碎擊特效替換為聖殿祭祀。"
-    },
-    {
-      "english": {
-        "name": "Temple Weapon",
-        "description": "Replaces the appearance of a Sword, Axe, Two Hand Mace or Staff with the Temple Weapon."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vVGVtcGxlV2VhcG9uU2tpbiJ9XQ/6a0f2b2250/TempleWeaponSkin.png",
-      "link": "https://www.pathofexile.com/shop/item/TempleWeapon",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 135
-      },
-      "twName": "武器外觀：聖殿祭祀",
-      "twDesc": "將你的劍、斧、雙手錘或長杖外觀替換為聖殿祭祀。"
-    },
-    {
-      "english": {
-        "name": "Temple Weapon Effect",
-        "description": "Imbues a weapon with the Temple Weapon Effect."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vd2VhcG9uX1RlbXBsZVdlYXBvbkVmZmVjdCJ9XQ/724c199387/weapon_TempleWeaponEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/TempleWeaponEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 135
-      },
-      "twName": "武器特效：聖殿祭祀",
-      "twDesc": "為你的武器注入聖殿祭祀。"
-    },
-    {
-      "english": {
-        "name": "Toad Idol of Alchemy Hideout Decoration",
-        "description": "Creates an object in your hideout. Tracks how many Orbs of Alchemy you have used."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1ZhYWxGcm9nQ29ycnVwdGlvbkNvdW50ZXJHb2xkIiwicmVhbG0iOiJwb2UyIn1d/9ee505ffbc/VaalFrogCorruptionCounterGold.webp",
-      "link": "https://pathofexile2.com/shop/item/toad-idol-of-alchemy-hideout-decoration",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 80,
-        "discount": 60
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "裝飾物：點金之蟾雕偶",
-      "twDesc": "在你的藏身處放置一個擺設。記錄你已使用的點金石數量。"
-    },
-    {
-      "english": {
-        "name": "Tumbling Chaos Orb Pet",
-        "description": "The Tumbling Chaos Orb Pet glows when there is currency of a matching type on the ground, letting out a shockwave when that currency is picked up."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9wZXRzL0NoYW9zT3JiUGV0IiwicmVhbG0iOiJwb2UyIn1d/afdfc089cf/ChaosOrbPet.webp",
-      "link": "https://pathofexile2.com/shop/item/tumbling-chaos-orb-pet",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 135
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "寵物：滾動混沌石",
-      "twDesc": "當地面上有混沌石時，它會發光，當撿起此通貨時會釋放出一個震波。"
-    },
-    {
-      "english": {
-        "name": "Valkyrie Primal Strikes Effect",
-        "description": "Replaces the standard effect on a Primal Strikes gem with a valkyrie version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9WYWxreXJpZVByaW1hbFN0cmlrZXMiLCJyZWFsbSI6InBvZTIifV0/1aadc968d8/ValkyriePrimalStrikes.webp",
-      "link": "https://pathofexile2.com/shop/item/valkyrie-primal-strikes-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 100,
-        "discount": 75
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "原始打擊．女武神",
-      "twDesc": "你的原始打擊特效替換為女武神。"
-    },
-    {
-      "english": {
-        "name": "Valkyrie Storm Lance Effect",
-        "description": "Replaces the standard effect on a Storm Lance gem with a valkyrie version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9WYWxreXJpZVN0b3JtTGFuY2UiLCJyZWFsbSI6InBvZTIifV0/be0da5e89f/ValkyrieStormLance.webp",
-      "link": "https://pathofexile2.com/shop/item/valkyrie-storm-lance-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 100,
-        "discount": 75
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "風暴之槍．女武神",
-      "twDesc": "你的風暴之槍特效替換為女武神。"
-    },
-    {
-      "english": {
-        "name": "Valkyrie Thunderous Leap Effect",
-        "description": "Replaces the standard effect on a Thunderous Leap gem with a valkyrie version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9WYWxreXJpZVRodW5kZXJvdXNMZWFwIiwicmVhbG0iOiJwb2UyIn1d/0085bb1684/ValkyrieThunderousLeap.webp",
-      "link": "https://pathofexile2.com/shop/item/valkyrie-thunderous-leap-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 100,
-        "discount": 75
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "雷霆跳躍．女武神",
-      "twDesc": "你的雷霆跳躍特效替換為女武神。"
-    },
-    {
-      "english": {
-        "name": "White Warp Rune Hideout Decoration",
-        "description": "Adds a White Warp Rune Hideout Decoration to your personal Hideout, allowing you to warp to a destination in your hideout that you can place separately."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1dhcnBSdW5lc0hpZGVvdXREZWNvcmF0aW9uV2hpdGUiLCJyZWFsbSI6InBvZTIifV0/275d9164ad/WarpRunesHideoutDecorationWhite.webp",
-      "link": "https://pathofexile2.com/shop/item/white-warp-rune-hideout-decoration",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 60,
-        "discount": 45
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "裝飾物：白色傳送符紋",
-      "twDesc": "為你的藏身處添加一個白色傳送符紋，讓你可以在藏身處中傳送。"
-    },
-    {
-      "english": {
-        "name": "White Warp Rune Hideout Decoration (Guild)",
-        "description": "Adds a White Warp Rune Hideout Decoration to your Guild Hideout, allowing you to warp to a destination in your hideout that you can place separately."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1dhcnBSdW5lc0hpZGVvdXREZWNvcmF0aW9uV2hpdGUiLCJyZWFsbSI6InBvZTIifV0/275d9164ad/WarpRunesHideoutDecorationWhite.webp",
-      "link": "https://pathofexile2.com/shop/item/white-warp-rune-hideout-decoration-guild",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 60,
-        "discount": 45
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "裝飾物：白色傳送符紋 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
-    },
-    {
-      "english": {
-        "name": "Wings of the Valkyrie Level-up Extra Effect",
-        "description": "Adds a wings of the valkyrie effect when you level up."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvV2luZ3NWYWxreXJpZUxldmVsVXBFZmZlY3QiLCJyZWFsbSI6InBvZTIifV0/5da2990066/WingsValkyrieLevelUpEffect.webp",
-      "link": "https://pathofexile2.com/shop/item/wings-of-the-valkyrie-level-up-extra-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 100,
-        "discount": 75
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "升級額外效果：女武神之翼",
-      "twDesc": "升級時增添一個女武神之翼效果。"
-    },
-    {
-      "english": {
-        "name": "Witchhunter Armour Pack",
-        "description": "Contains the Witchhunter Helmet, Boots, Gloves and Body Armour (at a discounted price)."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvV2l0Y2hodW50ZXJBcm1vdXJTZXQiLCJyZWFsbSI6InBvZTIifV0/268d91920b/WitchhunterArmourSet.webp",
-      "link": "https://pathofexile2.com/shop/item/witchhunter-armour-pack",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 400,
-        "discount": 300
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "女巫獵人組合包",
-      "twDesc": "包含了頭部外觀：女巫獵人頭盔、腳部外觀：女巫獵人長靴、手部外觀：女巫獵人手套，和身體外觀：女巫獵人護甲（這是優惠組合）。"
-    },
-    {
-      "english": {
-        "name": "Witchhunter Crossbow Skin",
-        "description": "Replaces the appearance of a crossbow with the Witchhunter Crossbow."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvV2l0Y2hodW50ZXJDcm9zc2JvdyIsInJlYWxtIjoicG9lMiJ9XQ/8b4f7bde82/WitchhunterCrossbow.webp",
-      "link": "https://pathofexile2.com/shop/item/witchhunter-crossbow-skin",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 100,
-        "discount": 75
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "十字弓外觀：女巫獵人",
-      "twDesc": "將你的十字弓外觀替換為女巫獵人十字弓。"
-    },
-    {
-      "english": {
-        "name": "Yellow Warp Rune Hideout Decoration",
-        "description": "Adds a Yellow Warp Rune Hideout Decoration to your personal Hideout, allowing you to warp to a destination in your hideout that you can place separately."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1dhcnBSdW5lc0hpZGVvdXREZWNvcmF0aW9uWWVsbG93IiwicmVhbG0iOiJwb2UyIn1d/6890104f7d/WarpRunesHideoutDecorationYellow.webp",
-      "link": "https://pathofexile2.com/shop/item/yellow-warp-rune-hideout-decoration",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 60,
-        "discount": 45
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "裝飾物：黃色傳送符紋",
-      "twDesc": "為你的藏身處添加一個黃色傳送符紋，讓你可以在藏身處中傳送。"
-    },
-    {
-      "english": {
-        "name": "Yellow Warp Rune Hideout Decoration (Guild)",
-        "description": "Adds a Yellow Warp Rune Hideout Decoration to your Guild Hideout, allowing you to warp to a destination in your hideout that you can place separately."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1dhcnBSdW5lc0hpZGVvdXREZWNvcmF0aW9uWWVsbG93IiwicmVhbG0iOiJwb2UyIn1d/6890104f7d/WarpRunesHideoutDecorationYellow.webp",
-      "link": "https://pathofexile2.com/shop/item/yellow-warp-rune-hideout-decoration-guild",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 60,
-        "discount": 45
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "裝飾物：黃色傳送符紋 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
-    },
-    {
-      "english": {
-        "name": "Zenith Shield",
-        "description": "Replaces the appearance of a shield with the Zenith Shield."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9TaGllbGRzL1doaXRlTGFjcXVlcmVkU2hpZWxkIn1d/3406eb0cb5/WhiteLacqueredShield.png",
-      "link": "https://www.pathofexile.com/shop/item/ZenithShield",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 135
-      },
-      "twName": "護盾外觀：極盛之尊",
-      "twDesc": "將你的護盾外觀替換為極盛之尊。"
-    },
-    {
-      "english": {
-        "name": "Zenith Weapon",
-        "description": "Replaces the appearance of any equipped Sword, Axe, Mace or Staff to the Zenith Weapon."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vV2hpdGVMYWNxdWVyZWRTd29yZCJ9XQ/723d86e029/WhiteLacqueredSword.png",
-      "link": "https://www.pathofexile.com/shop/item/ZenithWeapon",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 135
-      },
-      "twName": "武器外觀：極盛之尊",
-      "twDesc": "將你的劍、斧、錘、權杖或長杖外觀替換為極盛之尊。"
-    },
-    {
-      "english": {
-        "name": "Gold Timekeeper's Map Device",
-        "description": "Adds a Gold Timekeeper's Map Device decoration to your personal Hideout. This map device tracks how long you've been in an area."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1RpbWVrZWVwZXJzTWFwRGV2aWNlR29sZCIsInJlYWxtIjoicG9lMiJ9XQ/f3e320fe02/TimekeepersMapDeviceGold.webp",
-      "link": "https://pathofexile2.com/shop/item/gold-timekeepers-map-device",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 290,
-        "discount": 220
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "地圖裝置：時間旅人．金",
-      "twDesc": "為你的藏身處添加一個時間旅人．金。此地圖裝置會記錄你在該區域的時間。"
-    },
-    {
-      "english": {
-        "name": "Gold Timekeeper's Map Device (Guild)",
-        "description": "Adds a Gold Timekeeper's Map Device decoration to your Guild Hideout. This map device tracks how long you've been in an area."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1RpbWVrZWVwZXJzTWFwRGV2aWNlR29sZCIsInJlYWxtIjoicG9lMiJ9XQ/f3e320fe02/TimekeepersMapDeviceGold.webp",
-      "link": "https://pathofexile2.com/shop/item/gold-timekeepers-map-device-guild",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 290,
-        "discount": 220
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "地圖裝置：時間旅人．金 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
-    },
-    {
-      "english": {
-        "name": "Plummeting Exalted Rare Finisher Effect",
-        "description": "Imbues a weapon with the Plummeting Exalted Rare Finisher Effect. It amplifies the deaths of Rare Monsters you kill."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvRXhhbHRlZE9yYkZpbmlzaGVyIiwicmVhbG0iOiJwb2UyIn1d/b1f61f6527/ExaltedOrbFinisher.webp",
-      "link": "https://pathofexile2.com/shop/item/plummeting-exalted-rare-finisher-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 145,
-        "discount": 110
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "稀有終結特效：墮落崇高",
-      "twDesc": "為你的武器注入稀有終結特效：墮落崇高。會增幅你擊殺稀有怪物的死亡效果。"
-    },
-    {
-      "english": {
-        "name": "Pure Mana Tank Back Attachment",
-        "description": "Adds the Pure Mana Tank Back Attachment to your body armour. Its effect scales with your percentage of current mana."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvUHVyZU1hbmFUYW5rIiwicmVhbG0iOiJwb2UyIn1d/c870e6da76/PureManaTank.webp",
-      "link": "https://pathofexile2.com/shop/item/pure-mana-tank-back-attachment",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 145,
-        "discount": 110
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "背飾：魔能靈罐．純淨",
-      "twDesc": "在你的背後附加魔能靈罐．純淨。效果受你當前魔力的百分比影響。"
-    },
-    {
-      "english": {
-        "name": "Sunprism Alchemist's Mark Effect",
-        "description": "Replaces the standard effect on an Alchemist's Mark gem with a sunprism version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9TdW5wcmlzbUFsY2hlbWlzdHNNYXJrU2tpbGxFZmZlY3QifV0/8ec04e5e0e/SunprismAlchemistsMarkSkillEffect.png",
-      "link": "https://www.pathofexile.com/shop/item/SunprismAlchemistsMarkEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 145,
-        "discount": 110
-      },
-      "twName": "煉金術士印記．烈陽稜石",
-      "twDesc": "將技能「煉金術士印記」的特效替換為烈陽稜石。"
-    },
-    {
-      "english": {
-        "name": "Bronze Timekeeper's Map Device",
-        "description": "Adds a Bronze Timekeeper's Map Device decoration to your personal Hideout. This map device tracks how long you've been in an area."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1RpbWVrZWVwZXJzTWFwRGV2aWNlQnJvbnplIiwicmVhbG0iOiJwb2UyIn1d/dc77198561/TimekeepersMapDeviceBronze.webp",
-      "link": "https://pathofexile2.com/shop/item/bronze-timekeepers-map-device",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 270,
-        "discount": 205
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "地圖裝置：時間旅人．銅",
-      "twDesc": "為你的藏身處添加一個時間旅人．銅。此地圖裝置會記錄你在該區域的時間。"
-    },
-    {
-      "english": {
-        "name": "Bronze Timekeeper's Map Device (Guild)",
-        "description": "Adds a Bronze Timekeeper's Map Device decoration to your Guild Hideout. This map device tracks how long you've been in an area."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1RpbWVrZWVwZXJzTWFwRGV2aWNlQnJvbnplIiwicmVhbG0iOiJwb2UyIn1d/dc77198561/TimekeepersMapDeviceBronze.webp",
-      "link": "https://pathofexile2.com/shop/item/bronze-timekeepers-map-device-guild",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 270,
-        "discount": 205
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "地圖裝置：時間旅人．銅 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
-    },
-    {
-      "english": {
-        "name": "Bone Aura Character Effect",
-        "description": "Adds the Bone Aura Character effect to your character."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9BdXJhcy9Cb25lQXVyYSJ9XQ/eceec8b43f/BoneAura.png",
-      "link": "https://www.pathofexile.com/shop/item/BoneAuraCharacterEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 125,
-        "discount": 95
-      },
-      "twName": "角色特效：骸骨領域",
-      "twDesc": "為你的角色添加骸骨領域特效。"
-    },
-    {
-      "english": {
-        "name": "Sunprism Herald Effect",
-        "description": "Replaces the standard effect on a Herald gem with a sunprism version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9TdW5wcmlzbUhlcmFsZCJ9XQ/1d23ec223a/SunprismHerald.png",
-      "link": "https://www.pathofexile.com/shop/item/SunprismHeraldEffect",
-      "source": "poe1",
-      "kind": "discount",
-      "price": {
-        "original": 125,
-        "discount": 95
-      },
-      "twName": "捷光環．烈陽稜石",
-      "twDesc": "你的捷光環技能充滿了烈陽稜石效果。"
-    },
-    {
-      "english": {
-        "name": "Tumbling Exalted Orb Pet",
-        "description": "The Tumbling Exalted Orb Pet glows when there is currency of a matching type on the ground, letting out a shockwave when that currency is picked up."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9wZXRzL0V4YWx0ZWRPcmJQZXQiLCJyZWFsbSI6InBvZTIifV0/d2524d2052/ExaltedOrbPet.webp",
-      "link": "https://pathofexile2.com/shop/item/tumbling-exalted-orb-pet",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 210,
-        "discount": 160
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "寵物：滾動崇高石",
-      "twDesc": "當地面上有崇高石時，它會發光，當撿起此通貨時會釋放出一個震波。"
-    },
-    {
-      "english": {
-        "name": "Radiant Cluster Grenade Efect",
-        "description": "Replaces the standard effect on an Cluster Grenade gem with an radiant version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZpbmVDbHVzdGVyR3JlbmFkZSIsInJlYWxtIjoicG9lMiJ9XQ/c45f997bba/DivineClusterGrenade.webp",
-      "link": "https://pathofexile2.com/shop/item/radiant-cluster-grenade-efect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 85,
-        "discount": 65
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "集束擲彈．光采聖記",
-      "twDesc": "將技能「集束擲彈」的特效替換為光采聖記。"
-    },
-    {
-      "english": {
-        "name": "Radiant Oil Grenade Effect",
-        "description": "Replaces the standard effect on an Oil Grenade gem with an radiant version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZpbmVPaWxHcmVuYWRlIiwicmVhbG0iOiJwb2UyIn1d/dfba84eba1/DivineOilGrenade.webp",
-      "link": "https://pathofexile2.com/shop/item/radiant-oil-grenade-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 85,
-        "discount": 65
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "燃油擲彈．光采聖記",
-      "twDesc": "將技能「燃油擲彈」的特效替換為光采聖記。"
-    },
-    {
-      "english": {
-        "name": "Stormborne Weapon Skin",
-        "description": "Replaces the appearance of any equipped Spear, Quarterstaff, Shield, Buckler, Bow or Quiver to the Stormborne Weapon Skin."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvU3Rvcm1ib3JuZUh1bnRyZXNzV2VhcG9uU2tpbiIsInJlYWxtIjoicG9lMiJ9XQ/3ef6bce4d8/StormborneHuntressWeaponSkin.webp",
-      "link": "https://pathofexile2.com/shop/item/stormborne-weapon-skin",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 150,
-        "discount": 115
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "武器外觀：起源風暴",
-      "twDesc": "將任何已裝備的長矛、細杖、盾牌、輕盾、弓、或箭袋的武器外觀替換為起源風暴。"
-    },
-    {
-      "english": {
-        "name": "Silver Timekeeper's Map Device",
-        "description": "Adds a Silver Timekeeper's Map Device decoration to your personal Hideout. This map device tracks how long you've been in an area."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1RpbWVrZWVwZXJzTWFwRGV2aWNlU2lsdmVyIiwicmVhbG0iOiJwb2UyIn1d/952d1656a8/TimekeepersMapDeviceSilver.webp",
-      "link": "https://pathofexile2.com/shop/item/silver-timekeepers-map-device",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 280,
-        "discount": 215
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "地圖裝置：時間旅人．銀",
-      "twDesc": "為你的藏身處添加一個時間旅人．銀。此地圖裝置會記錄你在該區域的時間。"
-    },
-    {
-      "english": {
-        "name": "Silver Timekeeper's Map Device (Guild)",
-        "description": "Adds a Silver Timekeeper's Map Device decoration to your Guild Hideout. This map device tracks how long you've been in an area."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L1RpbWVrZWVwZXJzTWFwRGV2aWNlU2lsdmVyIiwicmVhbG0iOiJwb2UyIn1d/952d1656a8/TimekeepersMapDeviceSilver.webp",
-      "link": "https://pathofexile2.com/shop/item/silver-timekeepers-map-device-guild",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 280,
-        "discount": 215
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "地圖裝置：時間旅人．銀 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
-    },
-    {
-      "english": {
-        "name": "Exalted Peddler's Rain (Guild)",
-        "description": "Adds an Exalted Peddler's Rain decoration to your Guild Hideout. Completing a trade causes currency to rain from above."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L0V4YWx0ZWRQZWRkbGVyc1JhaW4iLCJyZWFsbSI6InBvZTIifV0/f2484cb11d/ExaltedPeddlersRain.webp",
-      "link": "https://pathofexile2.com/shop/item/exalted-peddlers-rain-guild",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 110,
-        "discount": 85
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "裝飾物：攤販祈雨．崇高 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
-    },
-    {
-      "english": {
-        "name": "Exalted Peddler's Rain Hideout Decoration",
-        "description": "Adds an Exalted Peddler's Rain decoration to your personal Hideout. Completing a trade causes currency to rain from above."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9IaWRlb3V0L0V4YWx0ZWRQZWRkbGVyc1JhaW4iLCJyZWFsbSI6InBvZTIifV0/f2484cb11d/ExaltedPeddlersRain.webp",
-      "link": "https://pathofexile2.com/shop/item/exalted-peddlers-rain-hideout-decoration",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 110,
-        "discount": 85
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "裝飾物：攤販祈雨．崇高",
-      "twDesc": "為你的藏身處增添一個攤販祈雨．崇高。完成交易後通貨會從天而降。"
-    },
-    {
-      "english": {
-        "name": "Radiant Volcano Effect",
-        "description": "Replaces the standard effect on a Volcano gem with a radiant version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Ib2x5UmFkaWFudFZvbGNhbm8iLCJyZWFsbSI6InBvZTIifV0/4879f2600b/HolyRadiantVolcano.webp",
-      "link": "https://pathofexile2.com/shop/item/radiant-volcano-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 110,
-        "discount": 85
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "火山．光采聖記",
-      "twDesc": "將技能「火山」的特效替換為光采聖記。"
-    },
-    {
-      "english": {
-        "name": "Valkyrie Herald of Thunder Effect",
-        "description": "Replaces the standard effect on a Herald of Thunder gem with a valkyrie version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9WYWxreXJpZUhlcmFkb2ZUaHVuZGVyIiwicmVhbG0iOiJwb2UyIn1d/e1b9e5e230/ValkyrieHeradofThunder.webp",
-      "link": "https://pathofexile2.com/shop/item/valkyrie-herald-of-thunder-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 110,
-        "discount": 85
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "閃電之捷．女武神",
-      "twDesc": "你的閃電之捷特效替換為女武神。"
-    },
-    {
-      "english": {
-        "name": "Valkyrie Lightning Spear Effect",
-        "description": "Replaces the standard effect on a Lightning Spear gem with a valkyrie version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9WYWxreXJpZUxpZ2h0bmluZ1NwZWFyIiwicmVhbG0iOiJwb2UyIn1d/3d5d650279/ValkyrieLightningSpear.webp",
-      "link": "https://pathofexile2.com/shop/item/valkyrie-lightning-spear-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 110,
-        "discount": 85
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "閃電長矛．女武神",
-      "twDesc": "你的閃電長矛特效替換為女武神。"
-    },
-    {
-      "english": {
-        "name": "Divine Artillery Strike Rare Finisher Effect",
-        "description": "Imbues a weapon with the Divine Artillery Strike Rare Finisher Effect. It amplifies the deaths of Rare Monsters you kill."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvRGl2aW5lQXJ0aWxsZXJ5U3RyaWtlUmFyZUZpbmlzaGVyIiwicmVhbG0iOiJwb2UyIn1d/8ee2e7854c/DivineArtilleryStrikeRareFinisher.webp",
-      "link": "https://pathofexile2.com/shop/item/divine-artillery-strike-rare-finisher-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 135,
-        "discount": 105
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "稀有終結特效：神聖火砲之擊",
-      "twDesc": "為你的武器注入稀有終結特效：神聖火砲之擊。會增幅你擊殺稀有怪物的死亡效果。"
-    },
-    {
-      "english": {
-        "name": "Ghoulhunter Crossbow Skin",
-        "description": "Replaces the appearance of a crossbow with the Ghoulhunter Crossbow."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvR2hvdWxodW50ZXJDcm9zc2JvdyIsInJlYWxtIjoicG9lMiJ9XQ/60847fc361/GhoulhunterCrossbow.webp",
-      "link": "https://pathofexile2.com/shop/item/ghoulhunter-crossbow-skin",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 90,
-        "discount": 70
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "十字弓外觀：活屍獵人",
-      "twDesc": "將你的十字弓外觀替換為活屍獵人十字弓。"
-    },
-    {
-      "english": {
-        "name": "Solar Paladin Portal Effect",
-        "description": "The Solar Paladin Portal Effect calls forth a holy warrior who summons a portal from their sword as you approach. When their services are not required, they spend their time practising their swordplay."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9jaGFyYWN0ZXItZWZmZWN0cy9Tb2xhclBhbGFkaW5Qb3J0YWxFZmZlY3QiLCJyZWFsbSI6InBvZTIifV0/accac6ac4f/SolarPaladinPortalEffect.webp",
-      "link": "https://pathofexile2.com/shop/item/solar-paladin-portal-effect",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 140
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "時空之門．聖騎士．日耀",
-      "twDesc": "將你所開啟的傳送門替換為聖騎士．日耀。召喚一名聖騎士，當你靠近時，會從他們的劍中召喚出一個傳送門。"
-    },
-    {
-      "english": {
-        "name": "Radiant Voltaic Grenade Effect",
-        "description": "Replaces the standard effect on a Voltaic Grenade gem with an radiant version."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZpbmVWb2x0YWljR3JlbmFkZSIsInJlYWxtIjoicG9lMiJ9XQ/f219dc3232/DivineVoltaicGrenade.webp",
-      "link": "https://pathofexile2.com/shop/item/radiant-voltaic-grenade-effect",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 70,
-        "discount": 55
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00"
-    },
-    {
-      "english": {
-        "name": "Exile's Pedometer Ring",
-        "description": "The Exile's Pedometer Ring tracks the number of steps your character has taken."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvVHJhY2tpbmdTdGVwUmluZyIsInJlYWxtIjoicG9lMiJ9XQ/b49b837418/TrackingStepRing.webp",
-      "link": "https://pathofexile2.com/shop/item/exiles-pedometer-ring",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 120,
-        "discount": 95
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "戒指外觀：流亡者的計步器",
-      "twDesc": "紀錄你的角色走過的步數。"
-    },
-    {
-      "english": {
-        "name": "Exile's Pilfering Ring",
-        "description": "The Exile's Pilfering Ring tracks amount of currency your character has picked up off of the floor."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvVHJhY2tpbmdDdXJyZW5jeVJpbmciLCJyZWFsbSI6InBvZTIifV0/92fe9f2b25/TrackingCurrencyRing.webp",
-      "link": "https://pathofexile2.com/shop/item/exiles-pilfering-ring",
-      "source": "poe2_normal",
-      "kind": "discount",
-      "price": {
-        "original": 120,
-        "discount": 95
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "戒指外觀：流亡者的盜竊",
-      "twDesc": "紀錄你從地面上撿起的通貨數量。"
-    },
-    {
-      "english": {
-        "name": "Divine Tinker's Waypoint Decoration",
-        "description": "Adds a Divine Tinker's Waypoint decoration to your personal Hideout. The waypoint whirs into action whenever a player uses it."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvRGl2aW5lVGlua2Vyc1dheXBvaW50IiwicmVhbG0iOiJwb2UyIn1d/9893b97446/DivineTinkersWaypoint.webp",
-      "link": "https://pathofexile2.com/shop/item/divine-tinkers-waypoint-decoration",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 50,
-        "discount": 40
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "裝飾物：神聖匠師傳送點",
-      "twDesc": "為你的藏身處添加一個神聖匠師傳送點。每當玩家使用該傳送點時，它就會立即啟動。"
-    },
-    {
-      "english": {
-        "name": "Divine Tinker's Waypoint Decoration (Guild)",
-        "description": "Adds a Divine Tinker's Waypoint decoration to your Guild Hideout."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9pdGVtLWVmZmVjdHMvRGl2aW5lVGlua2Vyc1dheXBvaW50IiwicmVhbG0iOiJwb2UyIn1d/9893b97446/DivineTinkersWaypoint.webp",
-      "link": "https://pathofexile2.com/shop/item/divine-tinkers-waypoint-decoration-guild",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 50,
-        "discount": 40
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "裝飾物：神聖匠師傳送點 (公會)",
-      "twDesc": "為你的公會增添此裝飾物。"
-    },
-    {
-      "english": {
-        "name": "Gilded Explosion Level-up Extra Effect",
-        "description": "Adds a gilded explosion effect when you level up."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9hbHRlcm5hdGUtc2tpbGwtZWZmZWN0cy9FeHBsb2RpbmdHaWxkZWRMZXZlbFVwRWZmZWN0IiwicmVhbG0iOiJwb2UyIn1d/438b12425f/ExplodingGildedLevelUpEffect.webp",
-      "link": "https://pathofexile2.com/shop/item/gilded-explosion-level-up-extra-effect",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 100,
-        "discount": 80
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "升級額外效果：鍍金爆炸",
-      "twDesc": "升級時增添一個鍍金爆炸效果。"
-    },
-    {
-      "english": {
-        "name": "Suspicious Gold Rock Pet",
-        "description": "The Suspicious Gold Rock Pet is totally a rock and not at all an imp in a disguise. Rumours that this pet throws pebbles at others are unsubstantiated."
-      },
-      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1Nob3AvaXRlbS9wZXRzL1N1c3BpY2lvdXNHb2xkUm9ja1BldCIsInJlYWxtIjoicG9lMiJ9XQ/7abe1f4276/SuspiciousGoldRockPet.webp",
-      "link": "https://pathofexile2.com/shop/item/suspicious-gold-rock-pet",
-      "source": "poe2_variant",
-      "kind": "discount",
-      "price": {
-        "original": 180,
-        "discount": 145
-      },
-      "specialEnd": "2026-12-29T13:00:00+00:00",
-      "twName": "寵物：奇石．黃金",
-      "twDesc": "召喚你的寵物。當你放置時，它會持續向其他人扔鵝卵石。"
-    },
     {
       "english": {
         "name": "Abyssal Cluster Grenade Effect",
@@ -2655,6 +659,21 @@
     },
     {
       "english": {
+        "name": "Marble Gargoyle Portal Effect",
+        "description": "Replaces the standard effect on portals you create with the Marble Gargoyle Portal Effect."
+      },
+      "link": "https://pathofexile2.com/shop/item/marble-gargoyle-portal-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Qb3J0YWxzL01hcmJsZUdhcmdveWxlUG9ydGFsRWZmZWN0IiwicmVhbG0iOiJwb2UyIn1d/e63b9e5b98/MarbleGargoylePortalEffect.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 145,
+        "original": 195
+      },
+      "twName": "時空之門特效：黃金石像·大理石",
+      "twDesc": "將你所開啟的傳送門替換為大理石石像的時空之門。"
+    },
+    {
+      "english": {
         "name": "Alabaster Gargoyle Wings",
         "description": "The Alabaster Gargoyle Wings make you move like a real bat out of hell, leaving a wide trail behind you while you have an active speed boosting buff."
       },
@@ -2694,6 +713,36 @@
     },
     {
       "english": {
+        "name": "Solar Paladin Portal Effect",
+        "description": "The Solar Paladin Portal Effect calls forth a holy warrior who summons a portal from their sword as you approach. When their services are not required, they spend their time practising their swordplay."
+      },
+      "link": "https://pathofexile2.com/shop/item/solar-paladin-portal-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Qb3J0YWxzL1NvbGFyUGFsYWRpblBvcnRhbEVmZmVjdCIsInJlYWxtIjoicG9lMiJ9XQ/eb0acab689/SolarPaladinPortalEffect.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 140,
+        "original": 180
+      },
+      "twName": "時空之門．聖騎士．日耀",
+      "twDesc": "將你所開啟的傳送門替換為聖騎士．日耀。召喚一名聖騎士，當你靠近時，會從他們的劍中召喚出一個傳送門。"
+    },
+    {
+      "english": {
+        "name": "Pure Mana Tank Back Attachment",
+        "description": "Adds the Pure Mana Tank Back Attachment to your body armour. Its effect scales with your percentage of current mana."
+      },
+      "link": "https://pathofexile2.com/shop/item/pure-mana-tank-back-attachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9QdXJlTWFuYVRhbmsiLCJyZWFsbSI6InBvZTIifV0/4957ba9d14/PureManaTank.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 110,
+        "original": 145
+      },
+      "twName": "背飾：魔能靈罐．純淨",
+      "twDesc": "在你的背後附加魔能靈罐．純淨。效果受你當前魔力的百分比影響。"
+    },
+    {
+      "english": {
         "name": "Cleansed Revelation Blade",
         "description": "Changes the appearance of any equipped sword to the Cleansed Revelation Blade. The blade has a protective outer layer that shatters as you hit enemies, revealing a core of divine energy."
       },
@@ -2704,6 +753,358 @@
         "discount": 190,
         "original": 250
       }
+    },
+    {
+      "english": {
+        "name": "Silver-plated Dovecaller Wings",
+        "description": "Adds the Silver-plated Dovecaller Wings to any equipped body armour, causing you to discover silver doves inside chest and barrels."
+      },
+      "link": "https://pathofexile2.com/shop/item/silver-plated-dovecaller-wings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9TaWx2ZXJwbGF0ZWRkb3ZlY2FsbGVyd2luZ3MiLCJyZWFsbSI6InBvZTIifV0/8159da5e86/Silverplateddovecallerwings.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 250,
+        "original": 335
+      },
+      "twName": "背飾：和平喚鴿．鍍銀",
+      "twDesc": "在你的背後附加和平喚鴿．鍍銀。當你擊破木桶或開啟保險箱時，一群鍍銀鴿子會展翅而飛。"
+    },
+    {
+      "english": {
+        "name": "Gold-plated Dovecaller Wings",
+        "description": "Adds the Gold-plated Dovecaller Wings to any equipped body armour, causing you to discover gold doves inside chest and barrels."
+      },
+      "link": "https://pathofexile2.com/shop/item/gold-plated-dovecaller-wings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Hb2xkcGxhdGVkZG92ZWNhbGxlcndpbmdzIiwicmVhbG0iOiJwb2UyIn1d/3760895879/Goldplateddovecallerwings.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 255,
+        "original": 340
+      },
+      "twName": "背飾：和平喚鴿．鍍金",
+      "twDesc": "在你的背後附加和平喚鴿．鍍金。當你擊破木桶或開啟保險箱時，一群鍍金鴿子會展翅而飛。"
+    },
+    {
+      "english": {
+        "name": "Bronze-plated Dovecaller Wings",
+        "description": "Adds the Bronze-plated Dovecaller Wings to any equipped body armour, causing you to discover bronze doves inside chest and barrels."
+      },
+      "link": "https://pathofexile2.com/shop/item/bronze-plated-dovecaller-wings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9icm9uemVwbGF0ZWRkb3ZlY2FsbGVyd2luZ3MiLCJyZWFsbSI6InBvZTIifV0/07b9393aad/bronzeplateddovecallerwings.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 240,
+        "original": 320
+      },
+      "twName": "背飾：和平喚鴿．鍍銅",
+      "twDesc": "在你的背後附加和平喚鴿．鍍銅。當你擊破木桶或開啟保險箱時，一群鍍銅鴿子會展翅而飛。"
+    },
+    {
+      "english": {
+        "name": "Celestial Emperor Wings",
+        "description": "Adds the Celestial Emperor Wings to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/CelestialEmperorWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9DZWxlc3RpYWxFbXBlcm9yV2luZ3MifV0/d689581c85/CelestialEmperorWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 185,
+        "original": 250
+      }
+    },
+    {
+      "english": {
+        "name": "Sunprism Cloak",
+        "description": "Adds the Sunprism Cloak to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SunprismCloak",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdW5QcmlzbUNsb2FrIn1d/5d4f56cf95/SunPrismCloak.png",
+      "source": "poe1",
+      "price": {
+        "discount": 165,
+        "original": 220
+      }
+    },
+    {
+      "english": {
+        "name": "Sunprism Wings",
+        "description": "Adds the Sunprism Wings to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SunprismWings",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TdW5wcmlzbVdpbmdzIn1d/8be21ce5f9/SunprismWings.png",
+      "source": "poe1",
+      "price": {
+        "discount": 240,
+        "original": 320
+      }
+    },
+    {
+      "english": {
+        "name": "Seraph Banner Back Attachment",
+        "description": "Adds the Seraph Banner Back Attachment to your body armour."
+      },
+      "link": "https://www.pathofexile.com/shop/item/SeraphBannerBackAttachment",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5ncy9TZXJhcGhCYW5uZXJCYWNrQXR0YWNobWVudCJ9XQ/16c65451a4/SeraphBannerBackAttachment.png",
+      "source": "poe1",
+      "price": {
+        "discount": 170,
+        "original": 230
+      }
+    },
+    {
+      "english": {
+        "name": "Exile's Pilfering Ring",
+        "description": "The Exile's Pilfering Ring tracks amount of currency your character has picked up off of the floor."
+      },
+      "link": "https://pathofexile2.com/shop/item/exiles-pilfering-ring",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9KZXdlbGxlcnkvSXRlbVRyYWNraW5nQ3VycmVuY3lSaW5nIiwicmVhbG0iOiJwb2UyIn1d/83bc66889b/ItemTrackingCurrencyRing.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 95,
+        "original": 120
+      },
+      "twName": "戒指外觀：流亡者的盜竊",
+      "twDesc": "紀錄你從地面上撿起的通貨數量。"
+    },
+    {
+      "english": {
+        "name": "Exile's Pedometer Ring",
+        "description": "The Exile's Pedometer Ring tracks the number of steps your character has taken."
+      },
+      "link": "https://pathofexile2.com/shop/item/exiles-pedometer-ring",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9KZXdlbGxlcnkvSXRlbVRyYWNraW5nU3RlcFJpbmciLCJyZWFsbSI6InBvZTIifV0/da590d74ca/ItemTrackingStepRing.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 95,
+        "original": 120
+      },
+      "twName": "戒指外觀：流亡者的計步器",
+      "twDesc": "紀錄你的角色走過的步數。"
+    },
+    {
+      "english": {
+        "name": "Divine Tinker's Waypoint Decoration",
+        "description": "Adds a Divine Tinker's Waypoint decoration to your personal Hideout. The waypoint whirs into action whenever a player uses it."
+      },
+      "link": "https://pathofexile2.com/shop/item/divine-tinkers-waypoint",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9EaXZpbmVUaW5rZXJzV2F5cG9pbnQiLCJyZWFsbSI6InBvZTIifV0/e46ac89b57/DivineTinkersWaypoint.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 40,
+        "original": 50
+      },
+      "twName": "裝飾物：神聖匠師傳送點",
+      "twDesc": "為你的藏身處添加一個神聖匠師傳送點。每當玩家使用該傳送點時，它就會立即啟動。"
+    },
+    {
+      "english": {
+        "name": "White Warp Rune Hideout Decoration",
+        "description": "Adds a White Warp Rune Hideout Decoration to your personal Hideout, allowing you to warp to a destination in your hideout that you can place separately."
+      },
+      "link": "https://pathofexile2.com/shop/item/white-warp-rune",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9XYXJwUnVuZXNIaWRlb3V0RGVjb3JhdGlvbldoaXRlIiwicmVhbG0iOiJwb2UyIn1d/ca3e5e4021/WarpRunesHideoutDecorationWhite.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 45,
+        "original": 60
+      },
+      "twName": "裝飾物：白色傳送符紋",
+      "twDesc": "為你的藏身處添加一個白色傳送符紋，讓你可以在藏身處中傳送。"
+    },
+    {
+      "english": {
+        "name": "Yellow Warp Rune Hideout Decoration",
+        "description": "Adds a Yellow Warp Rune Hideout Decoration to your personal Hideout, allowing you to warp to a destination in your hideout that you can place separately."
+      },
+      "link": "https://pathofexile2.com/shop/item/yellow-warp-rune",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9XYXJwUnVuZXNIaWRlb3V0RGVjb3JhdGlvblllbGxvdyIsInJlYWxtIjoicG9lMiJ9XQ/3ff7af44c4/WarpRunesHideoutDecorationYellow.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 45,
+        "original": 60
+      },
+      "twName": "裝飾物：黃色傳送符紋",
+      "twDesc": "為你的藏身處添加一個黃色傳送符紋，讓你可以在藏身處中傳送。"
+    },
+    {
+      "english": {
+        "name": "Suspicious Gold Rock Pet",
+        "description": "The Suspicious Gold Rock Pet is totally a rock and not at all an imp in a disguise. Rumours that this pet throws pebbles at others are unsubstantiated."
+      },
+      "link": "https://pathofexile2.com/shop/item/suspicious-gold-rock-pet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvUGV0cy9TdXNwaWNpb3VzR29sZFJvY2tQZXQiLCJyZWFsbSI6InBvZTIifV0/f7316607eb/SuspiciousGoldRockPet.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 145,
+        "original": 180
+      },
+      "twName": "寵物：奇石．黃金",
+      "twDesc": "召喚你的寵物。當你放置時，它會持續向其他人扔鵝卵石。"
+    },
+    {
+      "english": {
+        "name": "Exalted Peddler's Rain Hideout Decoration",
+        "description": "Adds an Exalted Peddler's Rain decoration to your personal Hideout. Completing a trade causes currency to rain from above."
+      },
+      "link": "https://pathofexile2.com/shop/item/exalted-peddlers-rain",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9IaWRlb3V0RXhhbHRlZFBlZGRsZXJzUmFpbiIsInJlYWxtIjoicG9lMiJ9XQ/4384c79c29/HideoutExaltedPeddlersRain.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 85,
+        "original": 110
+      },
+      "twName": "裝飾物：攤販祈雨．崇高",
+      "twDesc": "為你的藏身處增添一個攤販祈雨．崇高。完成交易後通貨會從天而降。"
+    },
+    {
+      "english": {
+        "name": "Toad Idol of Alchemy Hideout Decoration",
+        "description": "Creates an object in your hideout. Tracks how many Orbs of Alchemy you have used."
+      },
+      "link": "https://pathofexile2.com/shop/item/toad-idol-of-alchemy-hideout-decoration",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9WYWFsRnJvZ0NvcnJ1cHRpb25Db3VudGVyR29sZCIsInJlYWxtIjoicG9lMiJ9XQ/d84186805b/VaalFrogCorruptionCounterGold.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 60,
+        "original": 80
+      },
+      "twName": "裝飾物：點金之蟾雕偶",
+      "twDesc": "在你的藏身處放置一個擺設。記錄你已使用的點金石數量。"
+    },
+    {
+      "english": {
+        "name": "Toad Idol of Chaos Hideout Decoration",
+        "description": "Creates an object in your hideout. Tracks how many Chaos Orbs you have used."
+      },
+      "link": "https://pathofexile2.com/shop/item/toad-idol-of-chaos-hideout-decoration",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9WYWFsRnJvZ0NvcnJ1cHRpb25Db3VudGVyQmxhY2siLCJyZWFsbSI6InBvZTIifV0/9d24575b3a/VaalFrogCorruptionCounterBlack.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 55,
+        "original": 75
+      },
+      "twName": "裝飾物：混沌之蟾雕偶",
+      "twDesc": "在你的藏身處放置一個擺設。記錄你已使用的混沌石數量。"
+    },
+    {
+      "english": {
+        "name": "Gilded Explosion Level-up Extra Effect",
+        "description": "Adds a gilded explosion effect when you level up."
+      },
+      "link": "https://pathofexile2.com/shop/item/gilded-explosion-levelup-extra-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9FeHBsb2RpbmdHaWxkZWRMZXZlbFVwRWZmZWN0IiwicmVhbG0iOiJwb2UyIn1d/fdcdbee1d6/ExplodingGildedLevelUpEffect.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 80,
+        "original": 100
+      },
+      "twName": "升級額外效果：鍍金爆炸",
+      "twDesc": "升級時增添一個鍍金爆炸效果。"
+    },
+    {
+      "english": {
+        "name": "Gold Fluttering Scarab Shield",
+        "description": "Replaces the appearance of a shield with the Gold Fluttering Scarab Shield. A swarm of scarabs circle around you whenever you block."
+      },
+      "link": "https://pathofexile2.com/shop/item/gold-fluttering-scarab-shield",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9TaGllbGRzL0dvbGRGbHV0dGVyaW5nU2NhcmFiU2hpZWxkIiwicmVhbG0iOiJwb2UyIn1d/58b408d9d6/GoldFlutteringScarabShield.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 180,
+        "original": 240
+      },
+      "twName": "護盾外觀：黃金飛舞聖甲蟲",
+      "twDesc": "將你的護盾外觀替換為黃金飛舞聖甲蟲。每當你格擋時就會有一群聖甲蟲在你身邊飛舞。"
+    },
+    {
+      "english": {
+        "name": "Gold Timekeeper's Map Device",
+        "description": "Adds a Gold Timekeeper's Map Device decoration to your personal Hideout. This map device tracks how long you've been in an area."
+      },
+      "link": "https://pathofexile2.com/shop/item/gold-timekeepers-map-device",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9UaW1la2VlcGVyc01hcERldmljZUdvbGQiLCJyZWFsbSI6InBvZTIifV0/525e54f1bc/TimekeepersMapDeviceGold.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 220,
+        "original": 290
+      },
+      "twName": "地圖裝置：時間旅人．金",
+      "twDesc": "為你的藏身處添加一個時間旅人．金。此地圖裝置會記錄你在該區域的時間。"
+    },
+    {
+      "english": {
+        "name": "Silver Timekeeper's Map Device",
+        "description": "Adds a Silver Timekeeper's Map Device decoration to your personal Hideout. This map device tracks how long you've been in an area."
+      },
+      "link": "https://pathofexile2.com/shop/item/silver-timekeepers-map-device",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9UaW1la2VlcGVyc01hcERldmljZVNpbHZlciIsInJlYWxtIjoicG9lMiJ9XQ/2a12144baa/TimekeepersMapDeviceSilver.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 215,
+        "original": 280
+      },
+      "twName": "地圖裝置：時間旅人．銀",
+      "twDesc": "為你的藏身處添加一個時間旅人．銀。此地圖裝置會記錄你在該區域的時間。"
+    },
+    {
+      "english": {
+        "name": "Bronze Timekeeper's Map Device",
+        "description": "Adds a Bronze Timekeeper's Map Device decoration to your personal Hideout. This map device tracks how long you've been in an area."
+      },
+      "link": "https://pathofexile2.com/shop/item/bronze-timekeepers-map-device",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvSGlkZW91dC9UaW1la2VlcGVyc01hcERldmljZUJyb256ZSIsInJlYWxtIjoicG9lMiJ9XQ/bb44b6b61b/TimekeepersMapDeviceBronze.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 205,
+        "original": 270
+      },
+      "twName": "地圖裝置：時間旅人．銅",
+      "twDesc": "為你的藏身處添加一個時間旅人．銅。此地圖裝置會記錄你在該區域的時間。"
+    },
+    {
+      "english": {
+        "name": "Divine Artillery Strike Rare Finisher Effect",
+        "description": "Imbues a weapon with the Divine Artillery Strike Rare Finisher Effect. It amplifies the deaths of Rare Monsters you kill."
+      },
+      "link": "https://pathofexile2.com/shop/item/divine-artillery-strike-rare-finisher-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vRGl2aW5lQXJ0aWxsZXJ5U3RyaWtlUmFyZUZpbmlzaGVyIiwicmVhbG0iOiJwb2UyIn1d/d51c075472/DivineArtilleryStrikeRareFinisher.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 105,
+        "original": 135
+      },
+      "twName": "稀有終結特效：神聖火砲之擊",
+      "twDesc": "為你的武器注入稀有終結特效：神聖火砲之擊。會增幅你擊殺稀有怪物的死亡效果。"
+    },
+    {
+      "english": {
+        "name": "Plummeting Chaos Rare Finisher Effect",
+        "description": "Imbues a weapon with the Plummeting Chaos Rare Finisher Effect. It amplifies the deaths of Rare Monsters you kill."
+      },
+      "link": "https://pathofexile2.com/shop/item/plummeting-chaos-rare-finisher-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vQ2hhb3NPcmJGaW5pc2hlciIsInJlYWxtIjoicG9lMiJ9XQ/1ba3cd57a3/ChaosOrbFinisher.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 105,
+        "original": 140
+      },
+      "twName": "稀有終結特效：墮落混沌",
+      "twDesc": "為你的武器注入稀有終結特效：墮落混沌。會增幅你擊殺稀有怪物的死亡效果。"
+    },
+    {
+      "english": {
+        "name": "Plummeting Exalted Rare Finisher Effect",
+        "description": "Imbues a weapon with the Plummeting Exalted Rare Finisher Effect. It amplifies the deaths of Rare Monsters you kill."
+      },
+      "link": "https://pathofexile2.com/shop/item/plummeting-exalted-rare-finisher-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vRXhhbHRlZE9yYkZpbmlzaGVyIiwicmVhbG0iOiJwb2UyIn1d/ba8058ba7f/ExaltedOrbFinisher.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 110,
+        "original": 145
+      },
+      "twName": "稀有終結特效：墮落崇高",
+      "twDesc": "為你的武器注入稀有終結特效：墮落崇高。會增幅你擊殺稀有怪物的死亡效果。"
     },
     {
       "english": {
@@ -2746,6 +1147,36 @@
     },
     {
       "english": {
+        "name": "Tumbling Exalted Orb Pet",
+        "description": "The Tumbling Exalted Orb Pet glows when there is currency of a matching type on the ground, letting out a shockwave when that currency is picked up."
+      },
+      "link": "https://pathofexile2.com/shop/item/tumbling-exalted-orb-pet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvUGV0cy9FeGFsdGVkT3JiUGV0IiwicmVhbG0iOiJwb2UyIn1d/aa1a3ea706/ExaltedOrbPet.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 160,
+        "original": 210
+      },
+      "twName": "寵物：滾動崇高石",
+      "twDesc": "當地面上有崇高石時，它會發光，當撿起此通貨時會釋放出一個震波。"
+    },
+    {
+      "english": {
+        "name": "Tumbling Chaos Orb Pet",
+        "description": "The Tumbling Chaos Orb Pet glows when there is currency of a matching type on the ground, letting out a shockwave when that currency is picked up."
+      },
+      "link": "https://pathofexile2.com/shop/item/tumbling-chaos-orb-pet",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvUGV0cy9DaGFvc09yYlBldCIsInJlYWxtIjoicG9lMiJ9XQ/bb506cb6b2/ChaosOrbPet.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 135,
+        "original": 180
+      },
+      "twName": "寵物：滾動混沌石",
+      "twDesc": "當地面上有混沌石時，它會發光，當撿起此通貨時會釋放出一個震波。"
+    },
+    {
+      "english": {
         "name": "Sunprism Cat Pet",
         "description": "This radiant cosmic kitty will journey alongside you on your travels."
       },
@@ -2756,6 +1187,36 @@
         "discount": 205,
         "original": 275
       }
+    },
+    {
+      "english": {
+        "name": "Witchhunter Armour Pack",
+        "description": "Contains the Witchhunter Helmet, Boots, Gloves and Body Armour (at a discounted price)."
+      },
+      "link": "https://pathofexile2.com/shop/item/witchhunter-armour-pack",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvV2l0Y2hodW50ZXJBcm1vdXJTZXQiLCJyZWFsbSI6InBvZTIifV0/def5f13c17/WitchhunterArmourSet.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 300,
+        "original": 400
+      },
+      "twName": "女巫獵人組合包",
+      "twDesc": "包含了頭部外觀：女巫獵人頭盔、腳部外觀：女巫獵人長靴、手部外觀：女巫獵人手套，和身體外觀：女巫獵人護甲（這是優惠組合）。"
+    },
+    {
+      "english": {
+        "name": "Ghoulhunter Armour Pack",
+        "description": "Contains the Ghoulhunter Helmet, Boots, Gloves and Body Armour (at a discounted price)."
+      },
+      "link": "https://pathofexile2.com/shop/item/ghoulhunter-armour-pack",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Bcm1vdXJTZXQvV2hpdGVXaXRjaGh1bnRlckFybW91clNldCIsInJlYWxtIjoicG9lMiJ9XQ/9ab1dc7ad3/WhiteWitchhunterArmourSet.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 285,
+        "original": 380
+      },
+      "twName": "活屍獵人組合包",
+      "twDesc": "包含了頭部外觀：活屍獵人頭盔、腳部外觀：活屍獵人長靴、手部外觀：活屍獵人手套，和身體外觀：活屍獵人護甲（這是優惠組合）。"
     },
     {
       "english": {
@@ -2786,6 +1247,274 @@
       },
       "twName": "背飾：女巫獵人",
       "twDesc": "為你的角色添加女巫獵人背飾。"
+    },
+    {
+      "english": {
+        "name": "Ghoulhunter Crossbow Skin",
+        "description": "Replaces the appearance of a crossbow with the Ghoulhunter Crossbow."
+      },
+      "link": "https://pathofexile2.com/shop/item/ghoulhunter-crossbow-skin",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vR2hvdWxodW50ZXJDcm9zc2JvdyIsInJlYWxtIjoicG9lMiJ9XQ/60b3de384c/GhoulhunterCrossbow.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 70,
+        "original": 90
+      },
+      "twName": "十字弓外觀：活屍獵人",
+      "twDesc": "將你的十字弓外觀替換為活屍獵人十字弓。"
+    },
+    {
+      "english": {
+        "name": "Witchhunter Crossbow Skin",
+        "description": "Replaces the appearance of a crossbow with the Witchhunter Crossbow."
+      },
+      "link": "https://pathofexile2.com/shop/item/witchhunter-crossbow-skin",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vV2l0Y2hodW50ZXJDcm9zc2JvdyIsInJlYWxtIjoicG9lMiJ9XQ/ca1984f96d/WitchhunterCrossbow.webp",
+      "source": "poe2_variant",
+      "price": {
+        "discount": 75,
+        "original": 100
+      },
+      "twName": "十字弓外觀：女巫獵人",
+      "twDesc": "將你的十字弓外觀替換為女巫獵人十字弓。"
+    },
+    {
+      "english": {
+        "name": "Stormborne Weapon Skin",
+        "description": "Replaces the appearance of any equipped Spear, Quarterstaff, Shield, Buckler, Bow or Quiver to the Stormborne Weapon Skin."
+      },
+      "link": "https://pathofexile2.com/shop/item/stormborne-weapon-skin",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XZWFwb24vU3Rvcm1ib3JuZUh1bnRyZXNzV2VhcG9uU2tpbiIsInJlYWxtIjoicG9lMiJ9XQ/a2616b0446/StormborneHuntressWeaponSkin.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 115,
+        "original": 150
+      },
+      "twName": "武器外觀：起源風暴",
+      "twDesc": "將任何已裝備的長矛、細杖、盾牌、輕盾、弓、或箭袋的武器外觀替換為起源風暴。"
+    },
+    {
+      "english": {
+        "name": "Radiant Cluster Grenade Efect",
+        "description": "Replaces the standard effect on an Cluster Grenade gem with an radiant version."
+      },
+      "link": "https://pathofexile2.com/shop/item/radiant-cluster-grenade-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZpbmVDbHVzdGVyR3JlbmFkZSIsInJlYWxtIjoicG9lMiJ9XQ/c45f997bba/DivineClusterGrenade.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 65,
+        "original": 85
+      },
+      "twName": "集束擲彈．光采聖記",
+      "twDesc": "將技能「集束擲彈」的特效替換為光采聖記。"
+    },
+    {
+      "english": {
+        "name": "Radiant Explosive Grenade Effect",
+        "description": "Replaces the standard effect on an Explosive Grenade gem with an radiant version."
+      },
+      "link": "https://pathofexile2.com/shop/item/radiant-explosive-grenade-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZpbmVFeHBsb3NpdmVHcmVuYWRlIiwicmVhbG0iOiJwb2UyIn1d/5b7d0f8dff/DivineExplosiveGrenade.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 60,
+        "original": 80
+      },
+      "twName": "爆炸擲彈．光采聖記",
+      "twDesc": "將技能「爆炸擲彈」的特效替換為光采聖記。"
+    },
+    {
+      "english": {
+        "name": "Radiant Voltaic Grenade Effect",
+        "description": "Replaces the standard effect on a Voltaic Grenade gem with an radiant version."
+      },
+      "link": "https://pathofexile2.com/shop/item/radiant-voltaic-grenade-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZpbmVWb2x0YWljR3JlbmFkZSIsInJlYWxtIjoicG9lMiJ9XQ/f219dc3232/DivineVoltaicGrenade.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 55,
+        "original": 70
+      }
+    },
+    {
+      "english": {
+        "name": "Radiant Oil Grenade Effect",
+        "description": "Replaces the standard effect on an Oil Grenade gem with an radiant version."
+      },
+      "link": "https://pathofexile2.com/shop/item/radiant-oil-grenade-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZpbmVPaWxHcmVuYWRlIiwicmVhbG0iOiJwb2UyIn1d/dfba84eba1/DivineOilGrenade.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 65,
+        "original": 85
+      },
+      "twName": "燃油擲彈．光采聖記",
+      "twDesc": "將技能「燃油擲彈」的特效替換為光采聖記。"
+    },
+    {
+      "english": {
+        "name": "Radiant Flash Grenade Effect",
+        "description": "Replaces the standard effect on an Flash Grenade gem with an radiant version."
+      },
+      "link": "https://pathofexile2.com/shop/item/radiant-flash-grenade-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9EaXZpbmVGbGFzaEdyZW5hZGUiLCJyZWFsbSI6InBvZTIifV0/727c54f967/DivineFlashGrenade.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 55,
+        "original": 75
+      },
+      "twName": "閃光擲彈．光采聖記",
+      "twDesc": "將技能「閃光擲彈」的特效替換為光采聖記。"
+    },
+    {
+      "english": {
+        "name": "Radiant Tornado Effect",
+        "description": "Replaces the standard effect on a Tornado gem with a radiant version."
+      },
+      "link": "https://pathofexile2.com/shop/item/radiant-tornado-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Ib2x5UmFkaWFudFRvcm5hZG8iLCJyZWFsbSI6InBvZTIifV0/8e36e4aa0d/HolyRadiantTornado.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 75,
+        "original": 100
+      },
+      "twName": "龍捲風．光采聖記",
+      "twDesc": "將技能「龍捲風」的特效替換為光采聖記。"
+    },
+    {
+      "english": {
+        "name": "Radiant Thunderstorm Effect",
+        "description": "Replaces the standard effect on a Thunderstorm gem with a radiant version."
+      },
+      "link": "https://pathofexile2.com/shop/item/radiant-thunderstorm-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Ib2x5UmFkaWFudFRodW5kZXJzdG9ybSIsInJlYWxtIjoicG9lMiJ9XQ/f6cd9bb287/HolyRadiantThunderstorm.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 75,
+        "original": 100
+      },
+      "twName": "閃電風暴．光采聖記",
+      "twDesc": "將技能「閃電風暴」的特效替換為光采聖記。"
+    },
+    {
+      "english": {
+        "name": "Radiant Lightning Bolt Effect",
+        "description": "Replaces the standard effect on a Lighting Bolt gem with a radiant version."
+      },
+      "link": "https://pathofexile2.com/shop/item/radiant-lightning-bolt-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Ib2x5UmFkaWFudExpZ2h0bmluZ0JvbHQiLCJyZWFsbSI6InBvZTIifV0/cc867398d9/HolyRadiantLightningBolt.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 70,
+        "original": 95
+      },
+      "twName": "雷彈．光采聖記",
+      "twDesc": "你的雷彈特效替換為光采聖記。"
+    },
+    {
+      "english": {
+        "name": "Radiant Volcano Effect",
+        "description": "Replaces the standard effect on a Volcano gem with a radiant version."
+      },
+      "link": "https://pathofexile2.com/shop/item/radiant-volcano-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9Ib2x5UmFkaWFudFZvbGNhbm8iLCJyZWFsbSI6InBvZTIifV0/4879f2600b/HolyRadiantVolcano.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 85,
+        "original": 110
+      },
+      "twName": "火山．光采聖記",
+      "twDesc": "將技能「火山」的特效替換為光采聖記。"
+    },
+    {
+      "english": {
+        "name": "Valkyrie Thunderous Leap Effect",
+        "description": "Replaces the standard effect on a Thunderous Leap gem with a valkyrie version."
+      },
+      "link": "https://pathofexile2.com/shop/item/valkyrie-thunderous-leap-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9WYWxreXJpZVRodW5kZXJvdXNMZWFwIiwicmVhbG0iOiJwb2UyIn1d/0085bb1684/ValkyrieThunderousLeap.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 75,
+        "original": 100
+      },
+      "twName": "雷霆跳躍．女武神",
+      "twDesc": "你的雷霆跳躍特效替換為女武神。"
+    },
+    {
+      "english": {
+        "name": "Valkyrie Primal Strikes Effect",
+        "description": "Replaces the standard effect on a Primal Strikes gem with a valkyrie version."
+      },
+      "link": "https://pathofexile2.com/shop/item/valkyrie-primal-strikes-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9WYWxreXJpZVByaW1hbFN0cmlrZXMiLCJyZWFsbSI6InBvZTIifV0/1aadc968d8/ValkyriePrimalStrikes.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 75,
+        "original": 100
+      },
+      "twName": "原始打擊．女武神",
+      "twDesc": "你的原始打擊特效替換為女武神。"
+    },
+    {
+      "english": {
+        "name": "Valkyrie Herald of Thunder Effect",
+        "description": "Replaces the standard effect on a Herald of Thunder gem with a valkyrie version."
+      },
+      "link": "https://pathofexile2.com/shop/item/valkyrie-heraldof-thunder-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9WYWxreXJpZUhlcmFkb2ZUaHVuZGVyIiwicmVhbG0iOiJwb2UyIn1d/e1b9e5e230/ValkyrieHeradofThunder.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 85,
+        "original": 110
+      },
+      "twName": "閃電之捷．女武神",
+      "twDesc": "你的閃電之捷特效替換為女武神。"
+    },
+    {
+      "english": {
+        "name": "Valkyrie Storm Lance Effect",
+        "description": "Replaces the standard effect on a Storm Lance gem with a valkyrie version."
+      },
+      "link": "https://pathofexile2.com/shop/item/valkyrie-storm-lance-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9WYWxreXJpZVN0b3JtTGFuY2UiLCJyZWFsbSI6InBvZTIifV0/be0da5e89f/ValkyrieStormLance.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 75,
+        "original": 100
+      },
+      "twName": "風暴之槍．女武神",
+      "twDesc": "你的風暴之槍特效替換為女武神。"
+    },
+    {
+      "english": {
+        "name": "Valkyrie Lightning Spear Effect",
+        "description": "Replaces the standard effect on a Lightning Spear gem with a valkyrie version."
+      },
+      "link": "https://pathofexile2.com/shop/item/valkyrie-lightning-spear-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9WYWxreXJpZUxpZ2h0bmluZ1NwZWFyIiwicmVhbG0iOiJwb2UyIn1d/3d5d650279/ValkyrieLightningSpear.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 85,
+        "original": 110
+      },
+      "twName": "閃電長矛．女武神",
+      "twDesc": "你的閃電長矛特效替換為女武神。"
+    },
+    {
+      "english": {
+        "name": "Wings of the Valkyrie Level-up Extra Effect",
+        "description": "Adds a wings of the valkyrie effect when you level up."
+      },
+      "link": "https://pathofexile2.com/shop/item/wings-of-the-valkyrie-levelup-extra-effect",
+      "image": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJESXRlbXMvRWZmZWN0cy9XaW5nc1ZhbGt5cmllTGV2ZWxVcEVmZmVjdCIsInJlYWxtIjoicG9lMiJ9XQ/90ee80649b/WingsValkyrieLevelUpEffect.webp",
+      "source": "poe2_normal",
+      "price": {
+        "discount": 75,
+        "original": 100
+      },
+      "twName": "升級額外效果：女武神之翼",
+      "twDesc": "升級時增添一個女武神之翼效果。"
     }
   ]
 }
